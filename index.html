@@ -1,0 +1,864 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Erdős Problem #142 — Global Research Frontier &amp; Verification Observatory (2026-12-18)</title>
+  <meta name="description" content="Live machine-checked research frontier and formal verification observatory for Erdős Problem #142 (M01–M41, 14 frontiers, Section 4 Triple Crown 4a/4b/4c, and Zero-Mathlib Lean 4.36.0 upper bounds) by Alexander Stephen Donahue (ORCID 0009-0006-8168-9648)." />
+  <meta name="author" content="Alexander Stephen Donahue (0thernes LLC)" />
+  <meta property="og:title" content="Erdős Problem #142 — Global Research Frontier &amp; Formal Verification Observatory" />
+  <meta property="og:description" content="Machine-checked Lean 4.36.0 &amp; AST-zero-float verification dashboard across 41 metrics, 14 frontiers, and the teorth/optimizationproblems Section 4 Triple Crown (4a, 4b, 4c)." />
+  <meta property="og:type" content="website" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --background: #f8fafc;
+      --foreground: #0f172a;
+      --card: #ffffff;
+      --card-border: #e2e8f0;
+      --border: #cbd5e1;
+      --secondary: #f1f5f9;
+      --muted-foreground: #475569;
+      --primary: #1e293b;
+      --primary-foreground: #f8fafc;
+      --success: #047857;
+      --warning: #b45309;
+      --error: #b91c1c;
+      --link: #1d4ed8;
+      --chart-1: #0284c7;
+      --chart-2: #4f46e5;
+      --chart-3: #0d9488;
+      --chart-5: #7c3aed;
+    }
+    html.dark {
+      --background: #0b1120;
+      --foreground: #f1f5f9;
+      --card: #111827;
+      --card-border: #1f2937;
+      --border: #334155;
+      --secondary: #1e293b;
+      --muted-foreground: #94a3b8;
+      --primary: #38bdf8;
+      --primary-foreground: #0b1120;
+      --success: #34d399;
+      --warning: #fbbf24;
+      --error: #f87171;
+      --link: #60a5fa;
+      --chart-1: #38bdf8;
+      --chart-2: #818cf8;
+      --chart-3: #2dd4bf;
+      --chart-5: #a78bfa;
+    }
+    body { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--card-border, var(--border));
+    }
+    .subtle-box {
+      background: var(--secondary);
+      border: 1px solid var(--card-border, var(--border));
+    }
+    .nav-btn {
+      border: 1px solid var(--border);
+      color: var(--muted-foreground);
+      background: transparent;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+    .nav-btn:hover {
+      color: var(--foreground);
+      border-color: var(--foreground);
+    }
+    .nav-btn.active {
+      background: var(--primary);
+      color: var(--primary-foreground);
+      border-color: var(--primary);
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 9px;
+      border-radius: 9999px;
+      font-size: 12px;
+      font-weight: 600;
+      white-space: nowrap;
+      border: 1px solid transparent;
+    }
+    .p-win { background: color-mix(in srgb, var(--success) 16%, transparent); color: var(--success); border-color: color-mix(in srgb, var(--success) 32%, transparent); }
+    .p-split { background: color-mix(in srgb, var(--chart-2) 16%, transparent); color: var(--chart-2); border-color: color-mix(in srgb, var(--chart-2) 32%, transparent); }
+    .p-warn { background: color-mix(in srgb, var(--warning) 18%, transparent); color: var(--warning); border-color: color-mix(in srgb, var(--warning) 34%, transparent); }
+    .p-ext { background: color-mix(in srgb, var(--error) 16%, transparent); color: var(--error); border-color: color-mix(in srgb, var(--error) 32%, transparent); }
+    .p-base { background: var(--secondary); color: var(--muted-foreground); border-color: var(--border); }
+    .mono { font-variant-numeric: tabular-nums; }
+    a.ext-link { color: var(--link); text-decoration: underline; text-underline-offset: 2px; }
+    a.ext-link:hover { opacity: 0.82; }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased p-3 sm:p-6 m-0">
+  <div class="max-w-7xl mx-auto space-y-5 min-w-0">
+
+    <!-- Top Command Header -->
+    <header class="panel rounded-xl p-4 sm:p-5">
+      <div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-4">
+        <div class="min-w-0">
+          <div class="flex flex-wrap items-center gap-2 mb-2">
+            <span class="pill p-win">LIVE VERIFIED · 2026-12-18 08:36 UTC</span>
+            <span class="pill p-win">4a #1130 · 4b #1139 · 4c #1134 ALL #1!</span>
+            <span class="pill p-win">M03 &amp; M04 LEAN 4.36 EXPLICIT LIVE</span>
+            <span class="pill p-base">ERDŐS #142 ($10K): OPEN WORLDWIDE</span>
+          </div>
+          <h1 class="text-xl sm:text-2xl font-bold tracking-tight">Erdős Problem #142 — Global Research Frontier &amp; Formal Verification Observatory</h1>
+          <p class="text-xs sm:text-sm mt-1.5 text-[var(--muted-foreground)] leading-relaxed">
+            <strong>Alexander Stephen Donahue</strong> (<span class="mono font-medium text-[var(--foreground)]">0thernes</span>) · ORCID <span class="mono">0009-0006-8168-9648</span> ·
+            <strong>292</strong> DataCite DOIs · <strong>197</strong> ORCID Groups · <strong>18</strong> Palomar rev <span class="mono">2883</span> · <strong>ProofXiv #2</strong> (362 XP, 2 C3) · <strong>Section 4 Triple Crown</strong> (<span class="mono">4a #1130 · 4b #1139 · 4c #1134</span>) · <strong>M03 &amp; M04</strong> Zero-Mathlib Lean 4.36.0 (<span class="mono">CI 50258020666</span>)
+          </p>
+        </div>
+        <nav class="flex gap-2 overflow-x-auto whitespace-nowrap pb-1 shrink-0" aria-label="Dashboard sections">
+          <button class="nav-btn active px-3 py-1.5 rounded-lg text-xs font-semibold cursor-pointer" onclick="switchTab('overview', this)">1. Executive &amp; Charts</button>
+          <button class="nav-btn px-3 py-1.5 rounded-lg text-xs font-semibold cursor-pointer" onclick="switchTab('frontiers', this)">2. 14 Frontiers</button>
+          <button class="nav-btn px-3 py-1.5 rounded-lg text-xs font-semibold cursor-pointer" onclick="switchTab('matrix', this)">3. M01–M41 Explorer</button>
+          <button class="nav-btn px-3 py-1.5 rounded-lg text-xs font-semibold cursor-pointer" onclick="switchTab('rivals', this)">4. Rivals &amp; Triage</button>
+          <button class="nav-btn px-3 py-1.5 rounded-lg text-xs font-semibold cursor-pointer" onclick="switchTab('receipts', this)">5. Live Receipts &amp; Citations</button>
+          <button id="theme-toggle" class="nav-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold cursor-pointer" onclick="toggleTheme()" title="Toggle Light/Dark Academic Theme">Dark Mode</button>
+        </nav>
+      </div>
+
+      <!-- KPI Strip -->
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 mt-4 pt-4 border-t border-[var(--border)]">
+        <div class="subtle-box rounded-lg p-3">
+          <div class="text-xs text-[var(--muted-foreground)]">Outright #1 (Scope)</div>
+          <div class="text-2xl font-bold mono text-[var(--success)]">17 / 41</div>
+          <div class="text-xs text-[var(--muted-foreground)]">41.5% (+1: M15 reclaimed!)</div>
+        </div>
+        <div class="subtle-box rounded-lg p-3">
+          <div class="text-xs text-[var(--muted-foreground)]">Split / Co-Leader</div>
+          <div class="text-2xl font-bold mono text-[var(--chart-2)]">18 / 41</div>
+          <div class="text-xs text-[var(--muted-foreground)]">+2: M03 &amp; M04 Lean 4! (85.4% tot)</div>
+        </div>
+        <div class="subtle-box rounded-lg p-3">
+          <div class="text-xs text-[var(--muted-foreground)]">14 Angles of Attack</div>
+          <div class="text-2xl font-bold mono text-[var(--chart-5)]">9 / 5 / 0</div>
+          <div class="text-xs text-[var(--muted-foreground)]">9 #1 · 5 split · 0 flips!</div>
+        </div>
+        <div class="subtle-box rounded-lg p-3">
+          <div class="text-xs text-[var(--muted-foreground)]">4a Cap Set NEW #1</div>
+          <div class="text-lg sm:text-xl font-bold mono text-[var(--success)]">&gt;2.2304314751*</div>
+          <div class="text-xs text-[var(--muted-foreground)]">PR #1130 · CI GREEN</div>
+        </div>
+        <div class="subtle-box rounded-lg p-3">
+          <div class="text-xs text-[var(--muted-foreground)]">4b Sárközy NEW #1</div>
+          <div class="text-lg sm:text-xl font-bold mono text-[var(--success)]">0.7580764741243*</div>
+          <div class="text-xs text-[var(--muted-foreground)]">PR #1139 · 3,432x Tir!</div>
+        </div>
+        <div class="subtle-box rounded-lg p-3">
+          <div class="text-xs text-[var(--muted-foreground)]">4c Behrend #1 PR</div>
+          <div class="text-lg sm:text-xl font-bold mono text-[var(--success)]">2.505331884734*</div>
+          <div class="text-xs text-[var(--muted-foreground)]">PR #1134 + Lean 4 CI</div>
+        </div>
+        <div class="subtle-box rounded-lg p-3">
+          <div class="text-xs text-[var(--muted-foreground)]">Dec 18 CI Green</div>
+          <div class="text-2xl font-bold mono text-[var(--success)]">8 / 8</div>
+          <div class="text-xs text-[var(--muted-foreground)]">4a+4b+4c + M03/M04 + M41</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- TAB 1: OVERVIEW & CHARTS -->
+    <section id="tab-overview" class="space-y-5">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+
+        <!-- Chart C (PROMOTED TO TOP-LEFT!): Cap Set 4a Reclaimed #1 -->
+        <div class="panel rounded-xl p-4 sm:p-5">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <div>
+              <h2 class="text-sm font-bold">M15 — Ternary Cap Set 4a Reclaimed #1 (Higher = Stronger)</h2>
+              <p class="text-xs text-[var(--muted-foreground)]">Dec 18 counter-strike beats merged Tir2026-4a, Lu v2, AND open d3lefts #1122</p>
+            </div>
+            <span class="pill p-win">RECLAIMED #1 · PR #1130</span>
+          </div>
+          <div class="w-full overflow-x-auto">
+            <svg viewBox="0 0 600 225" class="w-full min-w-[460px] h-auto block">
+              <g font-size="12">
+                <text x="0" y="20" fill="var(--muted-foreground)">FunSearch / X-evolve (2024–25)</text>
+                <rect x="235" y="7" width="44" height="17" rx="3" fill="var(--muted-foreground)" opacity="0.38" />
+                <text x="287" y="20" class="mono" fill="var(--muted-foreground)">2.2202–2.2203</text>
+
+                <text x="0" y="50" fill="var(--foreground)">Qian2026 (#1 Unasterisked)</text>
+                <rect x="235" y="37" width="112" height="17" rx="3" fill="var(--chart-2)" />
+                <text x="355" y="50" class="mono" fill="var(--foreground)">2.2296711398</text>
+
+                <text x="0" y="80" fill="var(--muted-foreground)">Don2026-4a (Prior Lean 4.36)</text>
+                <rect x="235" y="67" width="128" height="17" rx="3" fill="var(--chart-1)" opacity="0.55" />
+                <text x="371" y="80" class="mono" fill="var(--muted-foreground)">2.2297163382*</text>
+
+                <text x="0" y="110" fill="var(--foreground)">Tir2026-4a (#1009 Merged Dec 17)</text>
+                <rect x="235" y="97" width="134" height="17" rx="3" fill="var(--warning)" opacity="0.85" />
+                <text x="377" y="110" class="mono" fill="var(--foreground)">2.2297163408* (Py)</text>
+
+                <text x="0" y="140" fill="var(--foreground)">ZeHua Lu arXiv:2611.30110v2</text>
+                <rect x="235" y="127" width="196" height="17" rx="3" fill="var(--chart-3)" />
+                <text x="439" y="140" class="mono" fill="var(--foreground)">2.230431461</text>
+
+                <text x="0" y="170" fill="var(--foreground)">d3lefts #1122 (Open PR Dec 18)</text>
+                <rect x="235" y="157" width="212" height="17" rx="3" fill="var(--error)" opacity="0.85" />
+                <text x="455" y="170" class="mono" fill="var(--foreground)">2.23043147368*</text>
+
+                <text x="0" y="202" font-weight="700" fill="var(--success)">0thernes #1130 (NEW #1 + Lean!)</text>
+                <rect x="235" y="189" width="234" height="19" rx="3" fill="var(--success)" />
+                <text x="477" y="203" class="mono" font-weight="700" fill="var(--success)">2.2304314751* ★</text>
+              </g>
+            </svg>
+          </div>
+          <p class="text-xs text-[var(--muted-foreground)] mt-2">
+            Exact 1,108,665-histogram zero-float <span class="mono">G = 0.001691898533916425</span>, margin <span class="mono">+1.044e-10</span>, 4/4 controls, Zero-Mathlib Lean 4.36.0 (`CI 50245254298` GREEN).
+          </p>
+        </div>
+
+        <!-- Chart B: Behrend 4c Race (UPGRADED with RowMemory 2.505332611!) -->
+        <div class="panel rounded-xl p-4 sm:p-5">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <div>
+              <h2 class="text-sm font-bold">M08–M11 — Behrend 4c Constant Race (Lower = Stronger)</h2>
+              <p class="text-xs text-[var(--muted-foreground)]">PR #1134 adds #1 Mathlib Lean 4 (<span class="mono">2.5053376*</span> CI GREEN) &amp; #1 Two-Regime (<span class="mono">2.505331884734*</span>, 100× over #1055/#1106)</p>
+            </div>
+            <span class="pill p-win">LEAN 4.35 #1 + MERGED #1</span>
+          </div>
+          <div class="w-full overflow-x-auto">
+            <svg viewBox="0 0 600 225" class="w-full min-w-[460px] h-auto block">
+              <g font-size="12">
+                <text x="0" y="20" fill="var(--muted-foreground)">555tery Palomar (000020)</text>
+                <rect x="235" y="7" width="248" height="17" rx="3" fill="var(--muted-foreground)" opacity="0.45" />
+                <text x="491" y="20" class="mono" fill="var(--muted-foreground)">2.665303</text>
+
+                <text x="0" y="48" fill="var(--muted-foreground)">Cir2026 (Lean w/ native_decide)</text>
+                <rect x="235" y="35" width="210" height="17" rx="3" fill="var(--muted-foreground)" opacity="0.55" />
+                <text x="453" y="48" class="mono" fill="var(--muted-foreground)">2.584614*</text>
+
+                <text x="0" y="76" font-weight="600" fill="var(--chart-1)">0thernes SignedTower (v4.34 CI ✓)</text>
+                <rect x="235" y="63" width="166" height="17" rx="3" fill="var(--chart-1)" opacity="0.72" />
+                <text x="409" y="76" class="mono" fill="var(--chart-1)">2.5053376</text>
+
+                <text x="0" y="104" font-weight="700" fill="var(--success)">0thernes RowMemory (Palomar v0.4)</text>
+                <rect x="235" y="91" width="146" height="18" rx="3" fill="var(--success)" />
+                <text x="389" y="104" class="mono" font-weight="700" fill="var(--success)">2.505332611 ★</text>
+
+                <text x="0" y="132" font-weight="700" fill="var(--success)">0thernes [Don2026-4c3] #946</text>
+                <rect x="235" y="119" width="132" height="17" rx="3" fill="var(--success)" opacity="0.88" />
+                <text x="375" y="132" class="mono" font-weight="700" fill="var(--success)">2.505332199* LIVE</text>
+
+                <text x="0" y="160" fill="var(--foreground)">Tir2026 #1106 / d3lefts #1055 (PR)</text>
+                <rect x="235" y="147" width="122" height="17" rx="3" fill="var(--warning)" />
+                <text x="365" y="160" class="mono" fill="var(--foreground)">2.5053321953* (Py)</text>
+
+                <text x="0" y="188" fill="var(--chart-2)">0thernes Joint / ZachL111 (Prose)</text>
+                <rect x="235" y="175" width="102" height="17" rx="3" fill="var(--chart-2)" />
+                <text x="345" y="188" class="mono" fill="var(--foreground)">2.5053318847 / 18843</text>
+
+                <text x="0" y="216" font-size="12" fill="var(--muted-foreground)">RowMemory (2.505332611, 0 sorry, 0 native_decide) beats 555tery Palomar by -0.1600.</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+
+
+        <!-- Chart E (NEW): 4b Furstenberg-Sarkozy 3,432.7x Leapfrog -->
+        <div class="panel rounded-xl p-4 sm:p-5">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <div>
+              <h2 class="text-sm font-bold">Section 4b — Furstenberg–Sárközy Exponent C_4b (Higher = Stronger)</h2>
+              <p class="text-xs text-[var(--muted-foreground)]">Depth-6 (5,43) Kikuchi–Markov (24.1M words) + depth-28 binary beats [Tir2026-4b] by 3,432.7×</p>
+            </div>
+            <span class="pill p-win">TRIPLE CROWN · PR #1139</span>
+          </div>
+          <div class="w-full overflow-x-auto">
+            <svg viewBox="0 0 600 210" class="w-full min-w-[460px] h-auto block">
+              <g font-size="12">
+                <text x="0" y="22" fill="var(--muted-foreground)">Naslund [Nas2026b] (Oct 2026)</text>
+                <rect x="225" y="9" width="70" height="17" rx="3" fill="var(--muted-foreground)" opacity="0.45" />
+                <text x="303" y="22" class="mono" fill="var(--muted-foreground)">0.7580758000000</text>
+
+                <text x="0" y="54" fill="var(--muted-foreground)">nütz [Nutz2026] (Lean 4.33)</text>
+                <rect x="225" y="41" width="96" height="17" rx="3" fill="var(--chart-2)" opacity="0.65" />
+                <text x="329" y="54" class="mono" fill="var(--muted-foreground)">0.7580758319356*</text>
+
+                <text x="0" y="86" fill="var(--foreground)">Lejun Chen [Chen2026] (Dec 7)</text>
+                <rect x="225" y="73" width="166" height="17" rx="3" fill="var(--chart-3)" />
+                <text x="399" y="86" class="mono" fill="var(--foreground)">0.7580764655400*</text>
+
+                <text x="0" y="118" fill="var(--foreground)">Tiruviluamala [Tir2026-4b] (+2.5e-12)</text>
+                <rect x="225" y="105" width="171" height="17" rx="3" fill="var(--warning)" opacity="0.9" />
+                <text x="404" y="118" class="mono" fill="var(--foreground)">0.7580764655425*</text>
+
+                <text x="0" y="152" font-weight="700" fill="var(--success)">0thernes [Don2026-4b] #1139 (+8.58e-9!)</text>
+                <rect x="225" y="139" width="234" height="20" rx="3" fill="var(--success)" />
+                <text x="467" y="153" class="mono" font-weight="700" fill="var(--success)">0.7580764741243* ★</text>
+
+                <text x="0" y="188" font-size="12" fill="var(--muted-foreground)">AST-zero-float 2^160 verifier (0 float violations, 7/7 controls) + 15/15 zero-axiom Lean 4.36.0 (CI 50255782945 GREEN).</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Chart F (NEW): M03 & M04 Machine-Checked Zero-Mathlib Lean 4.36.0 Explicit All-N Bounds -->
+        <div class="panel rounded-xl p-4 sm:p-5">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <div>
+              <h2 class="text-sm font-bold">M03 &amp; M04 — Machine-Checked Lean 4.36.0 All-N Density Upper Bounds (Lower = Stronger)</h2>
+              <p class="text-xs text-[var(--muted-foreground)]">Trivial (k−1)/k vs. Zero-Mathlib Lean 4.36.0 unconditional explicit linear density bounds (22 theorems)</p>
+            </div>
+            <span class="pill p-split">LEAN 4.36 #1 EXPLICIT</span>
+          </div>
+          <div class="w-full overflow-x-auto">
+            <svg viewBox="0 0 600 210" class="w-full min-w-[460px] h-auto block">
+              <rect x="0" y="4" width="12" height="12" rx="2" fill="var(--muted-foreground)" opacity="0.4" />
+              <text x="18" y="14" font-size="12" fill="var(--muted-foreground)">Trivial (k−1)/k</text>
+              <rect x="132" y="4" width="12" height="12" rx="2" fill="var(--success)" />
+              <text x="150" y="14" font-size="12" font-weight="600" fill="var(--foreground)">0thernes Lean 4.36 Explicit All-N (CI 50258020666)</text>
+
+              <line x1="16" y1="158" x2="585" y2="158" stroke="var(--border)" stroke-width="1" />
+              <!-- k=4: 0.7500 vs 0.5862 (r4(29)=17) -->
+              <g transform="translate(32,0)">
+                <rect x="0" y="68" width="24" height="90" rx="2" fill="var(--muted-foreground)" opacity="0.4" />
+                <rect x="28" y="88" width="24" height="70" rx="2" fill="var(--success)" />
+                <text x="26" y="175" text-anchor="middle" font-size="12" font-weight="700" fill="var(--foreground)">k=4 (M03)</text>
+                <text x="26" y="192" text-anchor="middle" font-size="12" class="mono" fill="var(--success)">17/29=0.586</text>
+              </g>
+              <!-- k=5: 0.8000 vs 0.7200 (r5(25)=18) -->
+              <g transform="translate(142,0)">
+                <rect x="0" y="62" width="24" height="96" rx="2" fill="var(--muted-foreground)" opacity="0.4" />
+                <rect x="28" y="72" width="24" height="86" rx="2" fill="var(--success)" />
+                <text x="26" y="175" text-anchor="middle" font-size="12" font-weight="700" fill="var(--foreground)">k=5 (M04)</text>
+                <text x="26" y="192" text-anchor="middle" font-size="12" class="mono" fill="var(--success)">18/25=0.720</text>
+              </g>
+              <!-- k=6: 0.8333 vs 0.8095 (r6(21)=17) -->
+              <g transform="translate(252,0)">
+                <rect x="0" y="58" width="24" height="100" rx="2" fill="var(--muted-foreground)" opacity="0.4" />
+                <rect x="28" y="61" width="24" height="97" rx="2" fill="var(--success)" />
+                <text x="26" y="175" text-anchor="middle" font-size="12" font-weight="700" fill="var(--foreground)">k=6 (M04)</text>
+                <text x="26" y="192" text-anchor="middle" font-size="12" class="mono" fill="var(--success)">17/21=0.810</text>
+              </g>
+              <!-- k=7: 0.8571 vs 0.8367 (41/49 universal antidiagonal!) -->
+              <g transform="translate(362,0)">
+                <rect x="0" y="55" width="24" height="103" rx="2" fill="var(--muted-foreground)" opacity="0.4" />
+                <rect x="28" y="58" width="24" height="100" rx="2" fill="var(--success)" />
+                <text x="26" y="175" text-anchor="middle" font-size="12" font-weight="700" fill="var(--foreground)">k=7 (All-k)</text>
+                <text x="26" y="192" text-anchor="middle" font-size="12" class="mono" fill="var(--success)">41/49=0.837</text>
+              </g>
+              <!-- k=8: 0.8750 vs 0.8696 (20/23) -->
+              <g transform="translate(472,0)">
+                <rect x="0" y="53" width="24" height="105" rx="2" fill="var(--muted-foreground)" opacity="0.4" />
+                <rect x="28" y="54" width="24" height="104" rx="2" fill="var(--success)" />
+                <text x="26" y="175" text-anchor="middle" font-size="12" font-weight="700" fill="var(--foreground)">k=8 (M04)</text>
+                <text x="26" y="192" text-anchor="middle" font-size="12" class="mono" fill="var(--success)">20/23=0.870</text>
+              </g>
+            </svg>
+          </div>
+          <p class="text-xs text-[var(--muted-foreground)] mt-1">
+            Universal all-k≥3 Anti-Diagonal Theorem (<span class="mono">r_k(k²) ≤ k²−k−1</span>) &amp; all-even-k≥4 Parity Theorem (<span class="mono">r_k(3k−1) ≤ 3k−4</span>). Asymptotic decay remains Green–Tao (2017) &amp; Leng–Sah–Sawhney (2024).
+          </p>
+        </div>
+
+        <!-- Chart A: 3-AP Upper Exponent Ladder -->
+        <div class="panel rounded-xl p-4 sm:p-5">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <div>
+              <h2 class="text-sm font-bold">M01 — 3-AP Upper Exponent Ladder (θ₃, Higher = Stronger)</h2>
+              <p class="text-xs text-[var(--muted-foreground)]">Full Lean 4 wall holds at 1/4 = 0.2500; Dec 17 prose reaches 1/3.7109</p>
+            </div>
+            <span class="pill p-ext">External Lead</span>
+          </div>
+          <div class="w-full overflow-x-auto">
+            <svg viewBox="0 0 600 220" class="w-full min-w-[460px] h-auto block">
+              <g font-size="12">
+                <text x="0" y="20" fill="var(--muted-foreground)">Kelley–Meka (2023 pub)</text>
+                <rect x="235" y="7" width="76" height="16" rx="3" fill="var(--muted-foreground)" opacity="0.4" />
+                <text x="319" y="20" class="mono" fill="var(--muted-foreground)">1/12 = 0.0833</text>
+
+                <text x="0" y="47" fill="var(--muted-foreground)">Bloom–Sisask (2023 pre)</text>
+                <rect x="235" y="34" width="102" height="16" rx="3" fill="var(--muted-foreground)" opacity="0.5" />
+                <text x="345" y="47" class="mono" fill="var(--muted-foreground)">1/9 = 0.1111</text>
+
+                <text x="0" y="74" fill="var(--muted-foreground)">Raghavan (Thm 4.9 refuted)</text>
+                <rect x="235" y="61" width="152" height="16" rx="3" fill="var(--error)" opacity="0.45" />
+                <text x="395" y="74" class="mono" fill="var(--muted-foreground)">1/6 = 0.1667</text>
+
+                <text x="0" y="101" fill="var(--foreground)">555tery Draft PR #1</text>
+                <rect x="235" y="88" width="166" height="16" rx="3" fill="var(--chart-2)" opacity="0.72" />
+                <text x="409" y="101" class="mono" fill="var(--foreground)">2/11 = 0.1818</text>
+
+                <text x="0" y="128" font-weight="700" fill="var(--chart-2)">Cir2026 &amp; c0ldzy17 (FULL Lean 4)</text>
+                <rect x="235" y="115" width="228" height="16" rx="3" fill="var(--chart-2)" />
+                <text x="471" y="128" class="mono" font-weight="700" fill="var(--chart-2)">1/4 = 0.2500 ★</text>
+
+                <text x="0" y="155" font-weight="600" fill="var(--success)">0thernes Dec 17 matching (cond.)</text>
+                <rect x="235" y="142" width="246" height="16" rx="3" fill="var(--success)" />
+                <text x="489" y="155" class="mono" fill="var(--success)">0.26934</text>
+
+                <text x="0" y="182" font-weight="700" fill="var(--warning)">ZachL111 Dec 17 (Prose+Py)</text>
+                <rect x="235" y="169" width="248" height="16" rx="3" fill="var(--warning)" />
+                <text x="491" y="182" class="mono" font-weight="700" fill="var(--warning)">0.26948</text>
+
+                <line x1="463" y1="4" x2="463" y2="194" stroke="var(--chart-2)" stroke-dasharray="4 3" stroke-width="1.5" />
+                <text x="463" y="212" text-anchor="middle" font-size="12" font-weight="600" fill="var(--chart-2)">Machine-Checked Lean 4 Wall (0.25)</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Chart D: Higher-k C_k -->
+        <div class="panel rounded-xl p-4 sm:p-5">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <div>
+              <h2 class="text-sm font-bold">M13–14, M39 — Higher-k Constants C_k (k = 5..64, Lower = Better)</h2>
+              <p class="text-xs text-[var(--muted-foreground)]">O'Bryant (2011) vs. 0thernes (Lean / Archived SWHID) vs. ZachL111 (Prose+Py)</p>
+            </div>
+            <span class="pill p-split">Split: Rigor vs Prose</span>
+          </div>
+          <div class="w-full overflow-x-auto">
+            <svg viewBox="0 0 600 205" class="w-full min-w-[460px] h-auto block">
+              <rect x="0" y="4" width="12" height="12" rx="2" fill="var(--muted-foreground)" opacity="0.45" />
+              <text x="18" y="14" font-size="12" fill="var(--muted-foreground)">O'Bryant (2011)</text>
+              <rect x="128" y="4" width="12" height="12" rx="2" fill="var(--success)" />
+              <text x="146" y="14" font-size="12" font-weight="600" fill="var(--foreground)">0thernes Archived/Lean</text>
+              <rect x="308" y="4" width="12" height="12" rx="2" fill="var(--warning)" />
+              <text x="326" y="14" font-size="12" fill="var(--foreground)">ZachL111 Prose+Py</text>
+
+              <line x1="16" y1="160" x2="585" y2="160" stroke="var(--border)" stroke-width="1" />
+              <g transform="translate(30,0)">
+                <rect x="0" y="139" width="20" height="21" rx="2" fill="var(--muted-foreground)" opacity="0.45" />
+                <rect x="24" y="141" width="20" height="19" rx="2" fill="var(--success)" />
+                <rect x="48" y="142" width="20" height="18" rx="2" fill="var(--warning)" />
+                <text x="34" y="177" text-anchor="middle" font-size="12" font-weight="700" fill="var(--foreground)">k=5</text>
+                <text x="34" y="194" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">5.38/5.01</text>
+              </g>
+              <g transform="translate(122,0)">
+                <rect x="0" y="120" width="20" height="40" rx="2" fill="var(--muted-foreground)" opacity="0.45" />
+                <rect x="24" y="130" width="20" height="30" rx="2" fill="var(--success)" />
+                <rect x="48" y="130" width="20" height="30" rx="2" fill="var(--warning)" />
+                <text x="34" y="177" text-anchor="middle" font-size="12" font-weight="700" fill="var(--foreground)">k=9</text>
+                <text x="34" y="194" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">8.38/8.36</text>
+              </g>
+              <g transform="translate(214,0)">
+                <rect x="0" y="120" width="20" height="40" rx="2" fill="var(--muted-foreground)" opacity="0.45" />
+                <rect x="24" y="141" width="20" height="19" rx="2" fill="var(--success)" />
+                <rect x="48" y="141" width="20" height="19" rx="2" fill="var(--warning)" />
+                <text x="34" y="177" text-anchor="middle" font-size="12" font-weight="700" fill="var(--foreground)">k=16</text>
+                <text x="34" y="194" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">5.47/5.33</text>
+              </g>
+              <g transform="translate(306,0)">
+                <rect x="0" y="89" width="20" height="71" rx="2" fill="var(--muted-foreground)" opacity="0.45" />
+                <rect x="24" y="126" width="20" height="34" rx="2" fill="var(--success)" />
+                <rect x="48" y="128" width="20" height="32" rx="2" fill="var(--warning)" />
+                <text x="34" y="177" text-anchor="middle" font-size="12" font-weight="700" fill="var(--foreground)">k=32</text>
+                <text x="34" y="194" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">9.60/9.10</text>
+              </g>
+              <g transform="translate(398,0)">
+                <rect x="0" y="40" width="20" height="120" rx="2" fill="var(--muted-foreground)" opacity="0.45" />
+                <rect x="24" y="86" width="20" height="74" rx="2" fill="var(--success)" />
+                <rect x="48" y="93" width="20" height="67" rx="2" fill="var(--warning)" />
+                <text x="34" y="177" text-anchor="middle" font-size="12" font-weight="700" fill="var(--foreground)">k=33</text>
+                <text x="34" y="194" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">20.97/18.9</text>
+              </g>
+              <g transform="translate(490,0)">
+                <rect x="0" y="40" width="20" height="120" rx="2" fill="var(--muted-foreground)" opacity="0.45" />
+                <rect x="24" y="104" width="20" height="56" rx="2" fill="var(--success)" />
+                <rect x="48" y="109" width="20" height="51" rx="2" fill="var(--warning)" />
+                <text x="34" y="177" text-anchor="middle" font-size="12" font-weight="700" fill="var(--foreground)">k=64</text>
+                <text x="34" y="194" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">15.94/14.4</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Post-Strike Execution Strip -->
+      <div class="panel rounded-xl p-4 sm:p-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <h2 class="text-sm font-bold">Part V — Dec 18 Counter-Strike Execution Scorecard (Live Status)</h2>
+          <button class="nav-btn px-2.5 py-1 rounded text-xs font-semibold cursor-pointer" onclick="switchTab('receipts', document.querySelectorAll('header .nav-btn')[4])">Open Full Launchpad →</button>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+          <div class="subtle-box rounded-lg p-3 space-y-1.5">
+            <span class="pill p-win">SHIPPED GREEN · P0 4a</span>
+            <div class="font-bold">Reclaimed 4a.md #1 (PR #1130)</div>
+            <p class="text-[var(--muted-foreground)]">Certified <span class="mono font-semibold text-[var(--foreground)]">&gt; 2.2304314751*</span> (CI <span class="mono">50245254298</span> GREEN, Lean 4.36.0 + 1.1M-hist exact). <a class="ext-link" href="https://github.com/teorth/optimizationproblems/pull/1130" target="_blank" rel="noopener">View PR #1130</a></p>
+          </div>
+          <div class="subtle-box rounded-lg p-3 space-y-1.5">
+            <span class="pill p-win">NUCLEAR #1 · P0 4b</span>
+            <div class="font-bold">4b.md Triple Crown (PR #1139)</div>
+            <p class="text-[var(--muted-foreground)]">Certified <span class="mono font-semibold text-[var(--foreground)]">0.7580764741243*</span> (<span class="mono">+8.58e-9</span> = <strong>3,432.7×</strong> Tir2026-4b! 24.1M-word d=6 Kikuchi + d=28 binary, CI <span class="mono">50255782945</span> GREEN, 15/15 0-axiom Lean 4.36.0). <a class="ext-link" href="https://github.com/teorth/optimizationproblems/pull/1139" target="_blank" rel="noopener">View PR #1139</a></p>
+          </div>
+          <div class="subtle-box rounded-lg p-3 space-y-1.5">
+            <span class="pill p-win">DOUBLE LEAD · P0 4c</span>
+            <div class="font-bold">4c.md #1 Lean + Two-Regime (PR #1134)</div>
+            <p class="text-[var(--muted-foreground)]"><span class="mono font-semibold text-[var(--foreground)]">2.5053376*</span> (SignedTower CI GREEN) &amp; <span class="mono font-semibold text-[var(--foreground)]">2.505331884734*</span> (100× over #1055/#1106). RowMemory <span class="mono">2.505332611</span> local oracle PASS (Palomar runner OOM exit 137 on 4MB tables). <a class="ext-link" href="https://github.com/teorth/optimizationproblems/pull/1134" target="_blank" rel="noopener">View PR #1134</a></p>
+          </div>
+          <div class="subtle-box rounded-lg p-3 space-y-1.5">
+            <span class="pill p-win">SHIPPED GREEN · M03/M04 + M41</span>
+            <div class="font-bold">M03/M04 Lean 4.36 + M41 + FC #10614</div>
+            <p class="text-[var(--muted-foreground)]">Published <a class="ext-link" href="https://github.com/0thernes/erdos142-m03-m04-explicit-upper-bounds" target="_blank" rel="noopener">M03/M04 Lean 4.36</a> (22 thms, CI <span class="mono">50258020666</span> GREEN), <a class="ext-link" href="https://github.com/0thernes/erdos142-m41-barriers-and-orbit-transfer" target="_blank" rel="noopener">M41</a>, <a class="ext-link" href="https://github.com/google-deepmind/formal-conjectures/pull/10614" target="_blank" rel="noopener">FC #10614</a>, <span class="mono">C57/C73 v1.1.0</span>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: 14 FRONTIERS -->
+    <section id="tab-frontiers" class="hidden">
+      <div class="panel rounded-xl p-4 sm:p-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h2 class="text-base font-bold">All 14 Angles of Attack / Frontiers (Post-Strike Dec 18 08:36 UTC)</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">9 Outright #1 · 5 True Splits · 0 Flips · 0 Shutouts (Frontier 2 Reclaimed!)</p>
+          </div>
+          <div class="flex gap-1.5 overflow-x-auto whitespace-nowrap">
+            <button class="nav-btn active px-2.5 py-1 rounded text-xs font-semibold cursor-pointer" onclick="filterFrontiers('all', this)">All (14)</button>
+            <button class="nav-btn px-2.5 py-1 rounded text-xs font-semibold cursor-pointer" onclick="filterFrontiers('win', this)">Outright #1 (9)</button>
+            <button class="nav-btn px-2.5 py-1 rounded text-xs font-semibold cursor-pointer" onclick="filterFrontiers('split', this)">True Split (5)</button>
+          </div>
+        </div>
+        <div id="frontiers-grid" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: M01-M41 MATRIX -->
+    <section id="tab-matrix" class="hidden">
+      <div class="panel rounded-xl p-4 sm:p-5">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-4">
+          <div>
+            <h2 class="text-base font-bold">Complete M01–M41 Global Matrix Explorer (Post-Strike Verified)</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">17 Outright #1 · 16 Split/Contested · 6 External Decisive · 2 World Baselines</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <input id="matrix-search" type="text" placeholder="Filter ID, metric, rival, PR..." oninput="renderMatrix()" class="px-3 py-1.5 rounded-lg text-xs border border-[var(--border)] bg-transparent text-[var(--foreground)] placeholder:text-[var(--placeholder)]" />
+            <select id="matrix-filter" onchange="renderMatrix()" class="px-2.5 py-1.5 rounded-lg text-xs border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)]">
+              <option value="all">All 41 Metrics</option>
+              <option value="win">Outright #1 (17)</option>
+              <option value="split">Split / Contested (16)</option>
+              <option value="ext">External Decisive (6)</option>
+              <option value="base">World Baseline (2)</option>
+            </select>
+          </div>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-xs">
+            <thead>
+              <tr class="border-b border-[var(--border)] text-[var(--muted-foreground)]">
+                <th class="py-2 pr-3 font-semibold">ID</th>
+                <th class="py-2 pr-3 font-semibold">Metric / Domain</th>
+                <th class="py-2 pr-3 font-semibold">Global Benchmark / Rival</th>
+                <th class="py-2 pr-3 font-semibold">0thernes Standing (Dec 18 08:36 UTC)</th>
+                <th class="py-2 font-semibold">Status</th>
+              </tr>
+            </thead>
+            <tbody id="matrix-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: RIVALS & TRIAGE -->
+    <section id="tab-rivals" class="hidden space-y-5">
+      <div class="panel rounded-xl p-4 sm:p-5">
+        <h2 class="text-base font-bold mb-1">Global Competitor Dossiers (#1–#11) &amp; Verification Rigor Triage</h2>
+        <p class="text-xs mb-4 text-[var(--muted-foreground)]">Full Machine-Checked Lean 4 vs. Exact Python/DRAT vs. Unrefereed Prose vs. Disqualified/Spec-Exploit Claims</p>
+        <div id="rivals-grid" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+      </div>
+    </section>
+
+    <!-- TAB 5: LIVE SHIPPED RECEIPTS & HUMAN LAUNCHPAD -->
+    <section id="tab-receipts" class="hidden space-y-5">
+      <div class="panel rounded-xl p-4 sm:p-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h2 class="text-base font-bold">Dec 18 Live Shipped Receipts (14 Verified Releases &amp; PRs)</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">Every commit SHA, PR number, and GitHub Actions CI run ID verified directly against live outputs</p>
+          </div>
+          <span class="pill p-win">ALL P0/P1/P2 CODE STRIKES SHIPPED</span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-xs">
+            <thead>
+              <tr class="border-b border-[var(--border)] text-[var(--muted-foreground)]">
+                <th class="py-2 pr-3 font-semibold">Strike</th>
+                <th class="py-2 pr-3 font-semibold">Repository / PR</th>
+                <th class="py-2 pr-3 font-semibold">Pinned Commit / Run</th>
+                <th class="py-2 font-semibold">Live Status</th>
+              </tr>
+            </thead>
+            <tbody id="receipts-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="panel rounded-xl p-4 sm:p-5">
+        <h2 class="text-base font-bold mb-1">Archival &amp; Registry Submission Reference</h2>
+        <p class="text-xs mb-4 text-[var(--muted-foreground)]">Copy-paste payloads for browser-authenticated / CAPTCHA-gated portals</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
+          <div class="subtle-box rounded-lg p-3.5 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-bold">1. Palomar Registry (4c)</span>
+              <span class="pill p-warn">Runner OOM 137 / SignedTower CI ✓</span>
+            </div>
+            <div class="mono text-[var(--muted-foreground)] space-y-1 break-all">
+              <div>Repo: <strong class="text-[var(--foreground)]">0thernes/erdos142-row-memory-behrend-2505332611</strong></div>
+              <div>SHA: <strong class="text-[var(--foreground)]">935a6abc80b40e8382ab6f988d7acf672a24936c</strong></div>
+              <div>Path: <strong class="text-[var(--foreground)]">lean</strong> · Config: <strong class="text-[var(--foreground)]">lean/comparator.json</strong></div>
+            </div>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <a class="ext-link font-semibold" href="https://submit.palomar-registry.org/" target="_blank" rel="noopener">Open submit.palomar-registry.org</a>
+              <button class="nav-btn px-2 py-0.5 rounded text-xs cursor-pointer" onclick="copyText('0thernes/erdos142-row-memory-behrend-2505332611 @ 935a6abc80b40e8382ab6f988d7acf672a24936c (project_path=lean, comparator=lean/comparator.json, metadata=lean/formalization.yaml)', this)">Copy Fields</button>
+            </div>
+          </div>
+
+          <div class="subtle-box rounded-lg p-3.5 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-bold">2. Software Heritage Save</span>
+              <span class="pill p-warn">5 New Repos</span>
+            </div>
+            <div class="mono text-[var(--muted-foreground)] space-y-1 break-all">
+              <div>• github.com/0thernes/erdos142-sarkozy-4b-record</div>
+              <div>• github.com/0thernes/erdos142-m03-m04-explicit-upper-bounds</div>
+              <div>• github.com/0thernes/erdos142-capset-4a-lu-v2-record</div>
+              <div>• github.com/0thernes/erdos142-m41-barriers-and-orbit-transfer</div>
+              <div>• github.com/0thernes/erdos142-row-memory-behrend-2505332611</div>
+            </div>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <a class="ext-link font-semibold" href="https://archive.softwareheritage.org/save/" target="_blank" rel="noopener">Open SWH Save</a>
+              <button class="nav-btn px-2 py-0.5 rounded text-xs cursor-pointer" onclick="copyText('https://github.com/0thernes/erdos142-sarkozy-4b-record\nhttps://github.com/0thernes/erdos142-m03-m04-explicit-upper-bounds\nhttps://github.com/0thernes/erdos142-capset-4a-lu-v2-record\nhttps://github.com/0thernes/erdos142-m41-barriers-and-orbit-transfer\nhttps://github.com/0thernes/erdos142-row-memory-behrend-2505332611', this)">Copy 5 URLs</button>
+            </div>
+          </div>
+
+          <div class="subtle-box rounded-lg p-3.5 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-bold">3. Hexagon / arXiv / Trackers</span>
+              <span class="pill p-win">PDFs Ready</span>
+            </div>
+            <div class="text-[var(--muted-foreground)] space-y-1">
+              <div>• RowMemory 4c (<span class="mono">paper/main.pdf</span>)</div>
+              <div>• Odd-Cycle Shannon (<span class="mono">dist/Donahue_2026...pdf</span>)</div>
+              <div>• M41 (<span class="mono">Packing.pdf</span>, <span class="mono">Transfer.pdf</span>, <span class="mono">R21.pdf</span>)</div>
+              <div>• AG(3,5)=70 (<span class="mono">Encoding.pdf</span>) + AIProofWatch / Cairn</div>
+            </div>
+            <div class="pt-1">
+              <a class="ext-link font-semibold" href="https://hexagonmath.org/" target="_blank" rel="noopener">Open hexagonmath.org</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <footer class="panel rounded-xl p-4 text-xs text-[var(--muted-foreground)] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+      <div>
+        <strong>Alexander Stephen Donahue</strong> · ORCID <a class="ext-link mono" href="https://orcid.org/0009-0006-8168-9648" target="_blank" rel="noopener">0009-0006-8168-9648</a> · 0thernes LLC, Spokane, WA, USA ·
+        <a class="ext-link" href="https://github.com/0thernes/0thernes-research-archive" target="_blank" rel="noopener">Master Research Archive</a>
+      </div>
+      <div class="text-right">
+        Verification boundary: Lean 4 theorems, AST-zero-float computations, and literature benchmarks are separated explicitly. Unrefereed entries carry <span class="mono">*</span>. AI assistance (Google DeepMind Antigravity) disclosed under author responsibility.
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const FRONTIERS = [
+      { id: 1, name: 'Adjacent Ghost & Erdős #160', metrics: 'M07, M29', cat: 'split', badge: 'SPLIT (#1 Ghost & #160 Lower)', cls: 'p-split', rival: 'KM [3,4096], Raghavan [3,64]; #160: Shi–Dong (N^(1/4+o(1))), Mira Leung (Palomar 000007), Schluer (N<=76), 555tery (PR #1)', ours: '[3,16] zero-axiom Rankin Lean 4.35.0 + #160 lower ALL s < 1/4 (DOI 25225171, 25241450)' },
+      { id: 2, name: 'Ternary Cap Set 4a', metrics: 'M15', cat: 'win', badge: '#1 WORLDWIDE (PR #1130 LIVE!)', cls: 'p-win', rival: 'Tir2026-4a (#1009 Merged: 2.2297163408*); Qian (#1 unast. 2.229671); Lu v2 (>2.230431461); d3lefts #1122 (>2.23043147368* Py)', ours: 'NEW #1 [Don2026-4a-v2]: C_4 > 2.2304314751* (PR #1130 LIVE, CI 50245254298 GREEN! 1,108,665-hist exact G=0.001691898533916425 + Zero-Mathlib Lean 4.36.0, 0 sorry, 8/9 zero-axiom!)' },
+      { id: 3, name: 'Finite Affine AG(d,q)', metrics: 'M16, M17', cat: 'win', badge: '#1 WORLDWIDE (2x C3 VERIFIED)', cls: 'p-win', rival: 'Elsholtz (70..73); Bronder (<=72 still C1); go6602 (C3 lowers p=7,11,13)', ours: 'AG(3,5)=70 (288.63GB LRAT, <=71 ProofXiv C3 348d1f1c!, pure Lean <=72); all-q +43.86% & 10 finite uppers (ProofXiv C3 b3068675!)' },
+      { id: 4, name: '2D/3D/4D/All-d Torus Reducibility', metrics: 'M28', cat: 'win', badge: '#1 WORLDWIDE (ALL d>=2)', cls: 'p-win', rival: 'ER2026 v2<=2/5; Cir2026 v3<=25/81; ProjectForty2 7/24; R. Barritz (4-weighted 0.0421367 MathWorld)', ours: 'v2<=163/441 + Dec 17 Torus55 v2<=18/49 (M(21,2)<=162); v3<=74/243 (Palomar PASS); v4<=20/81; M(3,d)=cap(F_3^d); notch blowup' },
+      { id: 5, name: 'Sherali–Adams, Dyadic Split & Lasserre', metrics: 'M27', cat: 'win', badge: '#1 WORLDWIDE (UNCONTESTED)', cls: 'p-win', rival: 'Cyclic SA3=8/21; FullLimit restricted 4/7; zero prior interval SA/L_r hierarchy', ours: 'SA2 all-k; SA3 in [1616/4195, 7776/20165]; SA4<=0.354668; Dec 17 81/50+(1783/150)Δ (DOI 25352616); >10^64.31x L3; all-order L_r; FullLimit 6/13' },
+      { id: 6, name: 'Non-Abelian, Nilpotent & (Z/4)^n Groups', metrics: 'M18', cat: 'split', badge: 'SPLIT (#1 Nilpotent · PRs Merged)', cls: 'p-split', rival: 'Thomas Karam (arXiv:2612.27199v1: |A|<=3e^(-n/200)4^n in Z_4^n); Elsholtz-Pach (1903.08266: (Z/4)^4=128); Correia; Igor Silva (r4(Z_101)=31)', ours: 'Nilpotent slice rank, UT4(F2)=34, UT4(F3) 486/567/648, Step-3 Baer 1/128, Rényi-2 splits, Lean (Z/4)^4=128 (@ahrazzle PR#1 MERGED 1e4be2ec CI GREEN + Barker PR#1 MERGED 17698649 CI GREEN!)' },
+      { id: 7, name: 'Bounded-Step Densities β_k(D)', metrics: 'M21', cat: 'win', badge: '#1 WORLDWIDE', cls: 'p-win', rival: 'Raff–Zeilberger (2009–2024): 52 printed cells', ours: '226 exact cells (4.35x RZ, 59 plateaus), period-177 (56/177), period-89 (58/89), Cantor plateaus, Karp 4/7, Dec 17 SP13 DFA & Escape 8/17' },
+      { id: 8, name: 'Uniform Interval Doubling & Prefix Cuts', metrics: 'M22, M23', cat: 'win', badge: '#1 WORLDWIDE (SHARP + M41 LIVE)', cls: 'p-win', rival: 'Taranchuk (2017 prime p only)', ours: 'Lean 4.35.0: 160/137 (k>=3), sharp 3/2 (k>=4), Cantor >3/2 (k>=6), prefix wall (DOI 25241427, ProofXiv C2), 31/40 cut, plus PUBLISHED OrbitTransfer r_3(n^2)<=min((n-1)r_3(n),n r_3(n-1)) & RawCount_17 (CI 50247365295 GREEN!)' },
+      { id: 9, name: 'Interval k-AP Saturation s_k(N)', metrics: 'M24', cat: 'win', badge: '#1 WORLDWIDE', cls: 'p-win', rival: 'Csajbók–Nagy (arXiv:2606.30186 cyclic/vector); trivial N^(1/2)', ours: 'N^(12/23) (k>=4), N^(10/19) (k=5), N^(4/7) (k>=6), Dec 17 lab/nine_slots N^(27/47) (+1/329!), SignedSlots N^(7/12), sharp s3/sqrt(N)<=sqrt(8/3)' },
+      { id: 10, name: 'Positional Games (MB5 / AE3 / AE4)', metrics: 'M25', cat: 'win', badge: '#1 WORLDWIDE', cls: 'p-win', rival: 'Beck (1981/82); Cao et al. (2021) asymptotics only', ours: 'MB5 (MF=28, BF=32 minimax Lean 4 + C++20 1,024/1,024, 0TH-DISC-045); AE3 lock-in 7, AE4 lock-in 16 (DOI 25240338)' },
+      { id: 11, name: 'Cameron–Erdős Counting & Lee–Yang', metrics: 'M26', cat: 'split', badge: 'SPLIT (#1 Lee–Yang & Finite)', cls: 'p-split', rival: 'Tianchi Yang (arXiv:2611.39808); Pollard–Codex (OA:4d2b4f71 log-density 1)', ours: 'Universal Lee–Yang 2π/3 sector-escape, 17-row census N<=124, Degree-5 barrier (DOI 25241432), Dec 17 SharpCounting sqrt(304/343)' },
+      { id: 12, name: 'Mixed vdW / MRST Prime Thresholds', metrics: 'M20', cat: 'split', badge: 'SPLIT (#1 All-Prime p>=29)', cls: 'p-split', rival: 'MRST (2018); Deldor14 DRAT p<=31; igor9silva (OMA #116939 open p>=5147); 555tery', ours: 'All-prime p>=29 Lean 4.35.0 (CI 49718530796 GREEN, all 7 Palomar review items fixed) + SmallPrime.py 23 + p=11 (113) & p=13 (159)' },
+      { id: 13, name: 'Sister A: Odd-Cycle Shannon Capacity', metrics: 'M31', cat: 'split', badge: 'SPLIT (C_{16j+9} #1 · C57/73 PUSHED)', cls: 'p-split', rival: 'Buys-Polak-Zuiddam (arXiv:2607.29681v1 Lean C_7..C_23); Tandon; [LT2026] (9a.md); Protti; d3lefts #1088 (C_7)', ours: 'Universal C_{16j+9} infinite family & C_25..C_73 (MathWorld Donahue 2026b, Palomar 000017) + PUSHED Weisstein mixed lifts 4e71f86 (C57>=28.362066, C73>=36.364949, CI 50242584560 GREEN!)' },
+      { id: 14, name: 'Sister B: Pentagon Eq. & Coding/Ramsey', metrics: 'M32, C16–17', cat: 'win', badge: '#1 WORLDWIDE (ERRATUM)', cls: 'p-win', rival: 'Marzia Mazzotta (Comm. Math. 2025): 202 classes', ours: '198 != 202 non-isomorphic (1,115 labeled, CI 49572100699) + exact pack_4 + 200 C16–17 Lean 4.35.0 theorems' }
+    ];
+
+    const METRICS = [
+      ['M01','3-AP Upper Exponent θ₃','ZachL111 prose 1/3.7109 (0.26948); Cir2026 & c0ldzy17 FULL Lean 4 (1/4)','Dec 17 cond. matching 1/3.7128 + Ceiling.lean; refuted Raghavan Thm 4.9 in Lean','ext','External Lead'],
+      ['M02','Palomar Formalized Roth Upper','555tery Draft PR #1 (2/11, pending rev 2880)','0 Roth upper Palomar entries (18 live Palomar entries + 4c Preflight active)','ext','External Lead'],
+      ['M03','4-AP Upper Bound r_4(N)','Green–Tao (2017) asymptotic N/(log N)^c (0 Lean 4)','NEW Zero-Mathlib Lean 4.36.0 #1 Explicit All-N: r_4(29)=17 => 29 r_4(N)<=17N+841 (0.5862N), r_4(20)=12 (0.60N), universal r_k(k^2)<=k^2-k-1 (CI 50258020666 GREEN, v1.0.0!)','split','Split (#1 Lean 4 Explicit)'],
+      ['M04','k>=5 Upper Bound r_k(N)','Leng–Sah–Sawhney (2024) asymptotic N/exp((loglog N)^c_k) (0 Lean 4)','NEW Zero-Mathlib Lean 4.36.0 #1 Explicit All-k & All-N: universal r_k(k^2)<=k^2-k-1 (all k>=3), r_k(3k-1)<=3k-4 (all even k>=4), exact r_5(25)=18 (0.72N), r_6(21)=17 (0.81N), r_7(49)<=41, r_8(23)=20 (CI 50258020666 GREEN!)','split','Split (#1 Lean 4 Explicit)'],
+      ['M05','FormalConjectures & OMA Reductions','DeepMind 142.lean; OMA #309316 open','PR #10614 FIXED & PUSHED (1bec166: dropped polylog, added EventuallyWellDefined, replied @bocowgill) + R21_Separation PUBLISHED (CI 50247365295 GREEN!)','split','Split (PR #10614 Ready)'],
+      ['M06','Erdős #142 ($10,000 Prize Status)','OPEN WORLDWIDE (#14031 & OMA #264911 flagged)','Explicitly OPEN; Hardy AST (#10614) + PUBLISHED RawCount_17 refute_raw','base','World Baseline'],
+      ['M07','Adjacent Ghost Window [3, M]','KM [3,4096]; Raghavan [3,64]','[3,16] zero-axiom Rankin Lean 4.35.0 (DOI 25241450)','win','Outright #1'],
+      ['M08','Unasterisked / Palomar 4c Behrend','ER2026 <2.60685 (unast.); 555tery Palomar 2.665303','Created 4c.md (#483); #946 MERGED + PR #1134 LIVE (SignedTower 2.5053376* CI GREEN; RowMemory 2.505332611 local PASS / Palomar container OOM 137)','split','PR #1134 + #946 Merged'],
+      ['M09','Affine Subfamily Behrend 4c','Cir2026 2.584614* (Lean w/ native_decide); SB2026 2.585685*','Superseded entire affine family by -0.07928 via row-state towers (#946)','ext','External (Obsolete)'],
+      ['M10','End-to-End Mathlib Lean 4 Behrend','Strijker 2.50735; Cir2026 2.584614* (native_decide)','NEW #1 RowMemoryBehrend 2.505332611 (Lean 4.35.0 + Mathlib, 0 native_decide, Palomar v0.4) + SignedTowerBehrend 2.5053376 (CI 50243448209 GREEN!)','win','Outright #1 (Lean 4.35)'],
+      ['M11','4c Behrend Best Constant (Live Table)','Open PRs #1106 (2.5053321955*) & #1055 (1953*, Py); ZachL111 prose 18843','MERGED #946 + LIVE #1 PR #1134: [Don2026-4c4] 2.505331884734* (100x lead over #1055/#1106, crediting ZachL111) + [Don2026-4c-lean] 2.5053376* CI GREEN!','split','Live #1 (PR #1134)'],
+      ['M12','4-AP Lower Constant C_4','Strijker direct 4-AP 2.50725','Inherited C4<=C3<2.505332199* (#946) + Campaign 26 direct core 2.505332346','split','Split (Inherited #1)'],
+      ['M13','Higher-k Constants C_5..C_8','O\'Bryant (2011) 6.0; ZachL111 prose 5.014554/3.887768/3.287255','End-to-End Lean 4 #1 (5.37744 / 5.145666) + Dec 17 38/63 & SharpReal L^(-1/3)','split','Split (#1 Lean 4)'],
+      ['M14','Higher-k Constants C_9..C_32','O\'Bryant (2011) 11.31/20.0; ZachL111 prose 8.362..5.334..9.098','Archived DOI/SWHID Wave 3+4 (8.376..5.469..9.595) + Universal All-Even-D Law','split','Split (#1 Archived)'],
+      ['M15','Ternary Cap Set Constant 4a','Tir2026 #1009 Merged 2.2297163408*; Lu v2 >2.230431461; d3lefts #1122 >2.23043147368*','RECLAIMED #1 [Don2026-4a-v2]: C_4 > 2.2304314751* (LIVE PR teorth#1130, CI 50245254298 GREEN, 1,108,665-hist exact + Zero-Mathlib Lean 4.36.0!)','win','Outright #1 (PR #1130)'],
+      ['M16','AG(3,5) Cap Size r_5(F_5^3)','Elsholtz (70..73); Bronder <=72 (still C1 on ProofXiv)','=70 (3x exhaustive + 288.63GB LRAT) + <=71 ProofXiv C3 Verified (348d1f1c!) + pure Lean <=72','win','Outright #1 (C3)'],
+      ['M17','AG(3,q) All-q & Finite Bounds','go6602 ProofXiv C3 lowers (p=7,11,13)','All-q +43.86% + 10 finite uppers ProofXiv C3 Verified (b3068675!)','split','Split (#1 Upper C3)'],
+      ['M18','Non-Abelian, Nilpotent & (Z/4)^n Groups','Karam (arXiv:2612.27199 Z_4^n exp bound); Elsholtz-Pach ((Z/4)^4=128); Correia; Silva (Z_101)','UT4(F2)=34, UT4(F3), Step-3 Baer 1/128, Rényi-2, Lean (Z/4)^4=128 (@ahrazzle PR#1 MERGED 1e4be2ec CI GREEN + Barker PR#1 MERGED 17698649 CI GREEN)','split','Split (#1 Nilpotent)'],
+      ['M19','Exact Small r_3(N) & r_k(N) Search','ProjectForty2 r3(212) in [43,44]; SqueezeBench (#6 r3(233)>=46, #12 r3(0..46) Lean); failediea','Dec 17 Attack 18 / ternary365 (>=14 deletions on 365) + Lean tables','split','Split (Small Search)'],
+      ['M20','MRST Mixed vdW w_2(p; p+2)','Deldor14 DRAT p<=31; Buehler W(3,7)=46; Roldán-Pensado et al.; igor9silva','All-prime p>=29 Lean (CI 49718530796 GREEN, 7/7 Palomar items fixed) + p=11 (113) + p=13 (159)','split','Split (#1 All-Prime+11,13)'],
+      ['M21','Bounded-Step Densities β_k(D)','Raff–Zeilberger: 52 printed cells','226 cells + FixedCutoff (1-1/q) + Cutoff19Steps + Cycle54 + Escape (8/17) + SP13 DFA','win','Outright #1'],
+      ['M22','Uniform Interval Doubling (k >= 3)','Taranchuk (2017 prime p only)','Lean 4.35.0: 160/137, 104/89 revised, PLUS PUBLISHED OrbitTransfer r_3(17n+17)<=17r_3(n) & r_3(n^2)<=min((n-1)r_3(n),n r_3(n-1)) & RawCount_17 (CI GREEN!)','win','Outright #1'],
+      ['M23','Uniform Interval Doubling (k >= 4)','Taranchuk (2017 prime p only)','Sharp 3/2 (k>=4) + Dec 17 SP-34 PrimeBlocks (phi k>=6, 5/3 k>=7, 12/7 k>=8, 2-2/(k-5) k>=9!) + Growing.lean','win','Outright #1'],
+      ['M24','Interval k-AP Saturation s_k(N)','Csajbók–Nagy (cyclic/vector); Korsky (2606.01780v2)','N^(12/23) (Projective.lean sharp), N^(10/19), N^(4/7), NineSlots N^(27/47), SignedSlots N^(7/12) k>=10/16!','win','Outright #1'],
+      ['M25','Positional Games (MB5, AE3, AE4)','Beck (1981/82); Cao et al. (2021) asymptotics','MB5 exact (MF=28, BF=32; IntervalGame.lean); AE3=7, AE4=16','win','Outright #1'],
+      ['M26','Cameron–Erdős Counting & Lee–Yang','T. Yang (2611.39808); Pollard–Codex (OA:4d2b4f71)','Lee–Yang 2π/3, N<=124, Deg-5, counting-v1.2.0 sqrt(304/343), RealEndpoint (2+sqrt(22))/7, Ranks 68.27%','split','Split (#1 Lee–Yang)'],
+      ['M27','Convex Relaxations (SA / Lasserre)','Cyclic SA3=8/21 (distinct model); Dave Goel (Zenodo 24717367)','Interval SA2..5, RoundedCuts (18/25, 81/50+(1783/150)Δ DOI 25352616), >10^64.31x L3, FullLimit 6/13, 128/9','win','Outright #1'],
+      ['M28','Torus Reducibility v_d & Potentials','ER2026 v2<=2/5; Cir2026 v3<=25/81; P42 7/24; Barritz 4-weighted','Dec 17 Torus55 v2<=18/49, torus-overlap-v1.0.0, v3<=74/243 (Palomar PASS), v4<=20/81','win','Outright #1'],
+      ['M29','Erdős #160 (Rainbow-AP Coloring)','Shi–Dong N^(1/4+o(1)); Mira Leung (Palomar 000007); Schluer (N<=76)','Lower bound ALL s < 1/4 (DOI 25225171, +22.2% over 555tery 2/11 at s=2/9)','split','Split (#1 Lower)'],
+      ['M30','External Formal Trackers & Benchmarks','AIProofWatch, Cairn, Prove2Me, ProjectForty2, LeftToSolve, SqueezeBench','ProofXiv #2 Weekly (362 XP, 2 C3) + EPA /142 cites #932 + Section 4 Triple Crown live on teorth (#946 MERGED, #1130 4a, #1139 4b 3,432x, #1134 4c)!','split','Split (Sec. 4 Triple Crown)'],
+      ['M31','Odd-Cycle Shannon Capacity Θ(C_n)','BPZ (Lean C_7..C_23); Tandon; [LT2026] 9a.md; Protti; d3lefts #1088','Infinite C_{16j+9} & C_25..C_73 (MathWorld Donahue 2026b, Palomar 000017) + PUSHED Weisstein C57/C73 (4e71f86, CI 50242584560 GREEN!)','split','Split (C_{16j+9} #1)'],
+      ['M32','Order-3 Pentagon Eq. & Coding/Ramsey','Marzia Mazzotta (2025): 202 classes','198 != 202 (1,115 labeled, CI 49572100699) + exact pack_4 + 200 C16–17 Lean theorems','win','Outright #1'],
+      ['M33','Archival / Registry / CI Coverage','Fragmented external repos','292 DOIs, 197 ORCID, 18 Palomar (+1 Preflight live), 6 SWH accepted, +3 new Dec 18 repos & synced canonical repositories','win','Outright #1'],
+      ['M34','Non-Lean Proof Assistants (Coq/Isabelle/etc.)','100% of quantitative #142 formalizations sit in Lean 4','Pure zero-Mathlib Lean 4.35/4.36 + Mathlib Lean 4 + Rust nanoda','base','World Baseline'],
+      ['M35','Social, Foreign-Language & arXiv Reach','KM, BS, ER, Lu v2, Karam, BPZ, Yang, Shi–Dong on arXiv','Replied @Romain-Thomas-Shef (archive#2); 0 arXiv yet — Hexagon/arXiv PDFs staged in Launchpad (Tab 5)','ext','External Lead (Staged)'],
+      ['M36','Adversarial Refutation & Self-Audit','archodev #50157 (affine H2); Kiral self-retract','Refuted Raghavan Thm 4.9, PUBLISHED R21 H2 disproof (k>=17) & RawCount_17 + proactive self-errata & @ahrazzle PRs merged','win','Outright #1'],
+      ['M37','Additive Tensor Geometry (ATG) & Bose–Fermi','Aargau/three-site-tensor-pricing','9 unconditional Lean 4.35.0 ATG pillars intact (Pillar 3 repaired via Torsion.lean); SWH refreshed','win','Outright #1'],
+      ['M38','Primorial & Bounded-Diff Periodic Lifts','Zero external formal primorial lift suites','Lean 4.35.0 primorial & Tier-3 periodic lift suites (CI GREEN, archived)','win','Outright #1'],
+      ['M39','Tier-6 Higher-k Constants C_33..C_64','O\'Bryant (2011) 33.9411; ZachL111 prose 18.9398..14.3733','Archived SWHID b7143b40 CombinedTier 20.9704..15.9395 (6-kernel finite certs)','split','Split (#1 Archived)'],
+      ['M40','Asymptotic Higher-k Scaling C_k (k->∞)','ZachL111 rankin-constants (non-explicit polylog prose)','Explicit O(k^(2/5)(log k)^2) + Dec 17 Period54 j=0 conditional repair','split','Split (#1 Explicit)'],
+      ['M41','Beal Order-3 Jets & Dec 17 Formal Barriers','Zero external counterparts','0TH-2026-064 Beal jets (SWH refreshed) + PUBLISHED erdos142-m41-barriers-and-orbit-transfer (37 Lean modules, 3 PDFs/TeX, CI 50247365295 GREEN!)','win','Outright #1 (PUBLISHED)']
+    ];
+
+    const RIVALS = [
+      { id: '#1', name: 'OpenAI (GPT-5.4 / Family 159)', tier: 'Partial / Mixed', cls: 'p-warn', focus: 'M01, M05, M06', summary: 'FormalConjectures scaffolding & Family 159 runs. Lean proof yields double-log while PDF claims quasipolynomial; zero 4a/4c records.' },
+      { id: '#2', name: 'Anthropic (Claude / Opus Ecosystem)', tier: 'Tooling Catalyst', cls: 'p-base', focus: 'Indirect across M01–M39', summary: 'Powers independent researchers (c0ldzy17, 555tery, ZachL111, Aargau). No direct Anthropic-authored #142 repository.' },
+      { id: '#3', name: 'Google DeepMind (formal-conjectures)', tier: 'Infrastructure · PR #10614 Ready', cls: 'p-split', focus: 'M05, M15', summary: 'Hosts formal-conjectures; 0thernes PR #10614 updated (1bec166) addressing all 3 @bocowgill items. FunSearch 4a (2.2202) obsolete by +0.0102.' },
+      { id: '#4', name: 'Eren Ciracioglu (c0ldzy17 / [Cir2026])', tier: 'Tier A — Full Lean 4', cls: 'p-ext', focus: 'M01, M09, M28', summary: '#1 FULL Lean 4.36.0 Roth upper (1/4 / loglog N) & ALL s<1/4 (Lean 4.34.1). Beaten by 0thernes on 4c (-0.07928) & v3 (74/243 < 25/81).' },
+      { id: '#5', name: '555tery (Palomar / Quandle)', tier: 'Tier A/B — Targeted on 4c', cls: 'p-split', focus: 'M01, M02, M08, M20, M29', summary: 'Holds Palomar 4c (2.665303); Draft PR #1 (2/11 Roth) pending rev 2880. RowMemoryBehrend 2.505332611 beats 555tery by -0.1600 (Palomar Preflight 50245268491 active!).' },
+      { id: '#6', name: 'Kawane / Gu / Jing Qian', tier: 'Tier B — Verified Tables', cls: 'p-split', focus: 'M11, M15', summary: 'Qian holds #1 unasterisked 4a (2.229671). 0thernes superseded Gu & Kawane on 4c (#932, #946 MERGED) & leaped +0.000760 above Qian on 4a (#1130).' },
+      { id: '#7', name: 'Zachary J. Lewis (ZachL111)', tier: 'Tier C — Prose + Python', cls: 'p-warn', focus: 'M01, M11, M13–14, M39–40', summary: '25 preprints: 1/3.7109, 2.5053318843 (cites 0thernes Joint!), C_5..C_64. Admits main asymptotic theorems NOT formalized in Lean; 0 Zenodo/Palomar.' },
+      { id: '#8', name: 'Nakul Tiruviluamala (theslyprofessor)', tier: 'Tier B — Swept on 4a, 4b & 4c!', cls: 'p-win', focus: '4a, 4b, 4c (ALL SURPASSED!)', summary: 'Swept across ALL THREE Section 4 constants: 4a (#1009 2.229716*) crushed by #1130 (+7.15e-4); 4b (0.7580764655425*) crushed 3,432.7x by #1139 (0.7580764741243* + Lean 4.36.0!); 4c (#1106) crushed 100x by #1134.' },
+      { id: '#9', name: 'ZeHua Lu (v2) & Devin J. Wright (d3lefts)', tier: 'Tier C/B — Surpassed on 4a!', cls: 'p-win', focus: 'M15 (SURPASSED), M11', summary: 'Lu arXiv:2611.30110v2 (>2.230431461) & d3lefts #1122 (2.23043147368*, 0 Lean) — BOTH NOW SURPASSED by 0thernes PR #1130 (>2.2304314751*, CI 50245254298 GREEN + Lean 4.36.0!).' },
+      { id: '#10', name: 'Domain Specialists (Bronder, go6602, Silva, Barritz, Shi–Dong, Leung, Schluer, Deldor14, Yang)', tier: 'Tier A/B — Focused', cls: 'p-split', focus: 'M12, M16–20, M26, M28–29', summary: '0thernes beat Bronder on ProofXiv C3 (<=71 vs <=72), holds MathWorld Shannon (+ pushed C57/C73), and cleanly splits AG(3,q), #160, MRST, CE, and cyclic/weighted variants.' },
+      { id: '#12', name: 'Green–Tao (2017) & Leng–Sah–Sawhney (2024)', tier: 'Tier A — Asymptotic / 0 Lean', cls: 'p-split', focus: 'M03, M04 (Split)', summary: 'Hold state-of-the-art asymptotic decay N/(log N)^c (k=4) & N/exp((loglog N)^c_k) (k>=5), with zero Lean 4 formalization. 0thernes now leads machine-checked Zero-Mathlib Lean 4.36.0 explicit all-N & all-k bounds (CI 50258020666 GREEN, 22 theorems).' },
+      { id: '#11', name: 'Disqualified / Unverified / Spec-Exploit Watch', tier: 'Tier D — Zero Threat', cls: 'p-base', focus: 'M01, M06, M19', summary: 'LeftToSolve #14031, OMA #264911, Kiral (retracted), Raghavan Thm 4.9 (refuted), OMA R21 H2 (refuted & PUBLISHED by 0thernes!), mangeshraut712, srikant07-dev, failediea.' }
+    ];
+
+    const RECEIPTS = [
+      ['P0 · M03 & M04 Explicit Lean 4.36 Upper Bounds (22 thms)', '0thernes/erdos142-m03-m04-explicit-upper-bounds (v1.0.0)', '6576678 · CI 50258020666 (31s)', 'https://github.com/0thernes/erdos142-m03-m04-explicit-upper-bounds', 'p-win', 'RELEASE v1.0.0 + CI GREEN'],
+      ['P0 · 4b Sárközy Triple Crown (0.7580764741243*)', 'teorth/optimizationproblems#1139 + 0thernes/erdos142-sarkozy-4b-record (v1.0.0)', 'c91e617 · CI 50255782945 (46s)', 'https://github.com/teorth/optimizationproblems/pull/1139', 'p-win', 'LIVE PR + CI GREEN'],
+      ['P0 · 4a Cap Set World Record (>2.2304314751*)', 'teorth/optimizationproblems#1130 + 0thernes/erdos142-capset-4a-lu-v2-record (v1.0.0)', 'a20b61c · CI 50245254298', 'https://github.com/teorth/optimizationproblems/pull/1130', 'p-win', 'LIVE PR + CI GREEN'],
+      ['P0 · 4c Behrend Double-Lead (2.5053376* Lean & 2.505331884734*)', 'teorth/optimizationproblems#1134 + SignedTower v1.0.0 (CI GREEN)', '2bc9da7 · CIs 50242982144 / 50243448209', 'https://github.com/teorth/optimizationproblems/pull/1134', 'p-win', 'LIVE PR + CI GREEN'],
+      ['P0 · 4c RowMemory Mathlib 4.35 (2.505332611)', '0thernes/erdos142-row-memory-behrend-2505332611', '935a6ab · local PASS 13.4s / Palomar OOM 137', 'https://github.com/0thernes/erdos142-row-memory-behrend-2505332611', 'p-split', 'LOCAL PASS / RUNNER OOM'],
+      ['P1 · DeepMind FormalConjectures #10614 Fixes', 'google-deepmind/formal-conjectures#10614', '1bec166 · comment 7833364812', 'https://github.com/google-deepmind/formal-conjectures/pull/10614', 'p-win', 'FIXED & PUSHED'],
+      ['P2 · M41 Barriers & OrbitTransfer Public Archive', '0thernes/erdos142-m41-barriers-and-orbit-transfer', '2633df3 · CI 50247365295', 'https://github.com/0thernes/erdos142-m41-barriers-and-orbit-transfer', 'p-win', 'CI GREEN (46s)'],
+      ['P1 · Weisstein Odd-Cycle C_57 / C_73 Lifts', '0thernes/erdos-142-odd-cycle-infinite-family', '4e71f86 · CI 50242584560', 'https://github.com/0thernes/erdos-142-odd-cycle-infinite-family', 'p-win', 'CI GREEN'],
+      ['Community · Merge @ahrazzle PR #1 (Z/4)^4', '0thernes/erdos142-z4-4-exact128-hadamard#1', '1e4be2ec · comment 7832683753', 'https://github.com/0thernes/erdos142-z4-4-exact128-hadamard/pull/1', 'p-win', 'MERGED + CI GREEN'],
+      ['Community · Merge @ahrazzle PR #1 (Barker)', '0thernes/barker-hadamard-frontier#1', '17698649 · CI 50242550167', 'https://github.com/0thernes/barker-hadamard-frontier/pull/1', 'p-win', 'MERGED + CI GREEN'],
+      ['Community · Reply @Romain-Thomas-Shef', '0thernes/0thernes-research-archive#2', 'comment 7832687545', 'https://github.com/0thernes/0thernes-research-archive/issues/2', 'p-win', 'POSTED'],
+      ['P1 · 4c #946 Verified + v3 Issue #1 Cross-Link', 'teorth#946 (MERGED) + erdos-142-behrend-4c-record-v3#1', 'comment 7833321878', 'https://github.com/0thernes/erdos-142-behrend-4c-record-v3/issues/1', 'p-win', 'MERGED / LINKED'],
+      ['Infra · Sync Canonical Repository Checkouts', 'atlas (42355ea8), frontier-dossier (93ada7e2), 4c-v3 (58dd2b93)', 'git pull --ff-only', 'https://github.com/0thernes/erdos-142-atlas', 'p-win', 'SYNCED'],
+      ['Archive · Software Heritage Save-Code-Now', '6 repos accepted; 3 new repos hit Anubis PoW gate', 'Browser save ready in Launchpad', 'https://archive.softwareheritage.org/save/', 'p-warn', '6 ACCEPTED / 3 READY']
+    ];
+
+    function switchTab(id, btn) {
+      ['overview','frontiers','matrix','rivals','receipts'].forEach(t => {
+        document.getElementById('tab-' + t).classList.toggle('hidden', t !== id);
+      });
+      document.querySelectorAll('header .nav-btn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+    }
+
+    function renderFrontiers(mode = 'all') {
+      const box = document.getElementById('frontiers-grid');
+      const items = FRONTIERS.filter(f => mode === 'all' || f.cat === mode);
+      box.innerHTML = items.map(f => `
+        <div class="subtle-box rounded-lg p-3.5 space-y-2">
+          <div class="flex flex-wrap items-start justify-between gap-2">
+            <div>
+              <span class="text-xs font-bold mono text-[var(--muted-foreground)]">FRONTIER ${String(f.id).padStart(2,'0')} · ${f.metrics}</span>
+              <h3 class="text-sm font-bold">${f.name}</h3>
+            </div>
+            <span class="pill ${f.cls}">${f.badge}</span>
+          </div>
+          <div class="text-xs leading-relaxed"><strong class="text-[var(--muted-foreground)]">Benchmark / Rivals:</strong> ${f.rival}</div>
+          <div class="text-xs leading-relaxed"><strong>0thernes (Dec 18):</strong> ${f.ours}</div>
+        </div>
+      `).join('');
+    }
+
+    function filterFrontiers(mode, btn) {
+      renderFrontiers(mode);
+      document.querySelectorAll('#tab-frontiers .nav-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    }
+
+    function renderMatrix() {
+      const q = (document.getElementById('matrix-search').value || '').toLowerCase();
+      const flt = document.getElementById('matrix-filter').value;
+      const clsMap = { win: 'p-win', split: 'p-split', ext: 'p-ext', base: 'p-base' };
+      const rows = METRICS.filter(m => {
+        if (flt !== 'all' && m[4] !== flt) return false;
+        if (!q) return true;
+        return (m[0] + ' ' + m[1] + ' ' + m[2] + ' ' + m[3] + ' ' + m[5]).toLowerCase().includes(q);
+      });
+      document.getElementById('matrix-tbody').innerHTML = rows.map(m => `
+        <tr class="border-b border-[var(--border)] align-top">
+          <td class="py-2.5 pr-3 font-bold mono whitespace-nowrap">${m[0]}</td>
+          <td class="py-2.5 pr-3 font-semibold">${m[1]}</td>
+          <td class="py-2.5 pr-3 text-[var(--muted-foreground)]">${m[2]}</td>
+          <td class="py-2.5 pr-3">${m[3]}</td>
+          <td class="py-2.5 whitespace-nowrap"><span class="pill ${clsMap[m[4]]}">${m[5]}</span></td>
+        </tr>
+      `).join('');
+    }
+
+    function renderRivals() {
+      document.getElementById('rivals-grid').innerHTML = RIVALS.map(r => `
+        <div class="subtle-box rounded-lg p-3.5 space-y-1.5">
+          <div class="flex flex-wrap items-start justify-between gap-2">
+            <div>
+              <span class="text-xs font-bold mono text-[var(--muted-foreground)]">DOSSIER ${r.id} · ${r.focus}</span>
+              <h3 class="text-sm font-bold">${r.name}</h3>
+            </div>
+            <span class="pill ${r.cls}">${r.tier}</span>
+          </div>
+          <p class="text-xs leading-relaxed">${r.summary}</p>
+        </div>
+      `).join('');
+    }
+
+    function renderReceipts() {
+      document.getElementById('receipts-tbody').innerHTML = RECEIPTS.map(r => `
+        <tr class="border-b border-[var(--border)] align-top">
+          <td class="py-2.5 pr-3 font-semibold">${r[0]}</td>
+          <td class="py-2.5 pr-3"><a class="ext-link" href="${r[3]}" target="_blank" rel="noopener">${r[1]}</a></td>
+          <td class="py-2.5 pr-3 mono text-[var(--muted-foreground)]">${r[2]}</td>
+          <td class="py-2.5 whitespace-nowrap"><span class="pill ${r[4]}">${r[5]}</span></td>
+        </tr>
+      `).join('');
+    }
+
+    function copyText(txt, btn) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(() => {
+          const old = btn.textContent;
+          btn.textContent = 'Copied!';
+          setTimeout(() => { btn.textContent = old; }, 1600);
+        });
+      }
+    }
+
+    renderFrontiers();
+    renderMatrix();
+    renderRivals();
+    renderReceipts();
+    function toggleTheme() {
+      const root = document.documentElement;
+      const isDark = root.classList.toggle('dark');
+      const btn = document.getElementById('theme-toggle');
+      if (btn) btn.textContent = isDark ? 'Light Mode' : 'Dark Mode';
+      try { localStorage.setItem('erdos142-theme', isDark ? 'dark' : 'light'); } catch (e) {}
+    }
+    try {
+      if (localStorage.getItem('erdos142-theme') === 'dark') {
+        document.documentElement.classList.add('dark');
+        const btn = document.getElementById('theme-toggle');
+        if (btn) btn.textContent = 'Light Mode';
+      }
+    } catch (e) {}
+  </script>
+</body>
+</html>
