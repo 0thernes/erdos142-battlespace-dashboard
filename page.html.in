@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Alexander Stephen Donahue">
+<title>Erdős #142 · Research Observatory</title>
+<meta name="description" content="Progression-free sets, formal statements and computational certificates. Browse dated Git revisions, check the finite bounds and follow the underlying proofs.">
+<style>
+:root{color-scheme:light;--paper:#f7f6f0;--card:#fffefa;--ink:#162f35;--muted:#49616a;--rule:#ccd5d0;--accent:#086a61;--secondary:#a64528;--wash:#e3efea;--focus:#d27a28}
+html[data-mode=dark]{color-scheme:dark;--paper:#102225;--card:#183136;--ink:#eef6ef;--muted:#b6cac7;--rule:#385357;--accent:#83e0c5;--secondary:#ffb197;--wash:#244746;--focus:#fac15e}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+.wrap{max-width:1240px;margin:auto;padding:0 clamp(16px,4vw,56px)}a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--secondary)}:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+button,select,input{background:var(--card);color:inherit;font:inherit;border:1px solid var(--rule);border-radius:5px;padding:.52em .82em;max-width:100%;min-width:0}
+button,select,summary{cursor:pointer}button:hover{border-color:var(--accent)}header{border-bottom:1px solid var(--rule)}
+header .wrap,nav,.tools,.meta,.row{display:flex;flex-wrap:wrap;align-items:center;gap:14px}header .wrap{padding-block:15px;justify-content:space-between}
+nav{font-size:.88rem}nav a{text-decoration:none;font-weight:600}.brand{font:bold 1.25rem Georgia,serif}.brand i{color:var(--secondary)}
+h1,h2,h3,p,ul{margin:0 0 .65em}h1,h2,.formula,.fig strong,.big{font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1.1;letter-spacing:-.03em}
+h1{font-size:clamp(2.6rem,5.2vw,4.7rem);max-width:15ch;margin:.2em 0 .32em}h2{font-size:clamp(2rem,3.6vw,3rem)}h3{font-size:1.07rem;line-height:1.4}
+p{max-width:74ch}small,.muted,.desc{color:var(--muted)}small{display:block;font-size:.8rem;font-weight:400;margin-top:.3em}
+section{border-top:1px solid var(--rule);padding:clamp(30px,4vw,56px) 0;scroll-margin-top:1em}.hero{border:0}
+.grid{display:grid;grid-template-columns:1.03fr 1fr;gap:clamp(20px,4vw,60px);align-items:center}.grid>*{min-width:0}
+.eyebrow,.code,.tag{color:var(--accent);font:600 .78rem/1.55 ui-monospace,Consolas,monospace;letter-spacing:.08em;text-transform:uppercase}
+.tag{color:var(--secondary);letter-spacing:.035em}time{font-variant-numeric:tabular-nums}.meta{font-size:.89rem;gap:8px 20px}
+.panel{border:1px solid var(--rule);border-radius:12px;background:var(--card);padding:clamp(16px,2.3vw,30px)}.proof{border-top:4px solid var(--accent)}
+.fig{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--rule);margin-top:32px}.fig>div{padding:20px 10px 0 0;color:var(--muted);font-size:.9rem}
+.fig strong{display:block;font-size:2.35rem;color:var(--ink);margin-bottom:4px}.formula{font-size:clamp(1.45rem,2.7vw,2.2rem);margin:.7em 0;line-height:1.32}
+.big{font-size:2.2rem;color:var(--accent);overflow-wrap:anywhere}.tools{font-size:.93rem;margin:20px 0}.tools input[type=search]{flex:1 1 245px}
+.tools output{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--muted)}
+.table{overflow:auto;max-height:70vh;border:1px solid var(--rule);border-radius:8px;background:var(--card)}
+table{border-spacing:0;font-size:.87rem;width:100%;text-align:left}th,td{border-bottom:1px solid var(--rule);padding:14px 12px;vertical-align:top}
+th[scope=row]{min-width:220px;overflow-wrap:anywhere}td:nth-child(2){min-width:164px}td:last-child{overflow-wrap:anywhere;min-width:120px}
+thead th{position:sticky;top:0;background:var(--wash)}.num{font-variant-numeric:tabular-nums;text-align:right}
+tr:last-child>*{border-bottom:0}tr:hover>*{background:var(--wash)}tr[data-state=Failed] td:nth-child(7) a{color:var(--secondary);font-weight:bold}
+details{margin:18px 0}summary{color:var(--accent);font-weight:600}details p{margin-top:1em}.fronts{columns:2;padding-left:1.5rem}.fronts li{break-inside:avoid;margin-bottom:7px}
+.fronts a{font-size:.88rem}article{border-top:1px solid var(--rule);display:grid;gap:16px;grid-template-columns:60px 1fr 95px;padding:20px 12px;scroll-margin-top:8px}
+article p{color:var(--muted);margin:0}article h3{margin-bottom:5px}article:target{background:var(--wash)}article>a{font-size:.91rem;text-align:right}
+aside{border-left:3px solid var(--accent);padding:5px 0 5px 16px;margin-top:20px}.row{margin:10px 0;justify-content:space-between}
+input[type=range]{display:block;width:100%;accent-color:var(--accent)}#size{width:9em;font-variant-numeric:tabular-nums}
+.plot{display:grid;grid-template-columns:repeat(27,1fr);gap:3px;margin:18px 0 8px}.plot span{display:block;aspect-ratio:.57;background:var(--rule);border-radius:2px}
+.plot .hit{background:var(--accent)}.plot span:nth-child(9n+1){border-left:2px solid var(--paper)}
+.bars{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;margin-top:18px}.track{background:var(--wash);height:12px;border-radius:2px;overflow:hidden}
+.track div{height:100%;background:var(--accent)}.track div.alt{background:var(--secondary)}
+.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:22px}.notes p{font-size:.93rem}
+footer{padding:30px 0 55px;border-top:1px solid var(--rule);font-size:.92rem}footer p{max-width:90ch}
+[hidden]{display:none!important}#theme{font-size:.83rem}.skip{position:absolute;left:-1000px}.skip:focus{left:1em;background:var(--card);padding:12px;z-index:9}
+@media(max-width:800px){.grid,.notes{grid-template-columns:1fr}.fig{grid-template-columns:repeat(2,1fr)}.fronts{columns:1}article{grid-template-columns:40px 1fr;padding:18px 0;gap:8px}article>a{grid-column:2;text-align:left}.plot{gap:2px}nav{gap:8px 14px}.tools>*{font-size:.9rem}.table{max-height:62vh}h1{max-width:20ch}}
+@media print{.tools,nav,button,.interactive{display:none}.table{max-height:none;overflow:visible}table{font-size:8pt}th,td{padding:3px!important;min-width:0!important}article,tr{break-inside:avoid}body{background:white;color:black}a{color:black}}
+</style>
+</head>
+<body id="top">
+<a href="#content" class="skip">Skip navigation</a>
+<header><div class="wrap"><div class="brand">Erdős <i>#142</i> &nbsp; / &nbsp; Observatory</div>
+<nav aria-label="Research sections"><a href="#repositories">Repositories</a><a href="#bounds">Finite bounds</a><a href="#topics">41 topics</a><a href="#records">Upstream records</a><button id="theme" type="button">Dark mode</button></nav></div></header>
+<main class="wrap" id="content">
+<section class="hero">
+<div class="grid"><div><div class="eyebrow">Additive combinatorics &nbsp; / &nbsp; Research guide</div>
+<h1>Progression-free sets</h1>
+<p>How large can a subset of the first <i>N</i> integers be if it contains no nonconstant arithmetic progression of length <i>k</i>? The maximum is <i>r</i><sub>k</sub>(<i>N</i>). An asymptotic equivalent for fixed <i>k</i> ≥ 3 remains open here.</p>
+<div class="meta"><a href="https://www.erdosproblems.com/142">Problem statement ↗</a><a href="https://0thernes.github.io/erdos-142-atlas/dossier.html">Research dossier ↗</a><a href="https://0thernes.github.io/erdos-142-atlas/white-paper/ERDOS_142_ATLAS.pdf">Atlas PDF ↗</a></div>
+</div>
+<div class="panel proof"><div class="eyebrow">A finite example &nbsp; · &nbsp; step cutoff 19</div>
+<div class="formula">8 occupied sites in a period of 27</div>
+<div class="plot" id="period" aria-hidden="true"></div>
+<p class="muted">Repeat residues 0, 1, 3, 4, 9, 10, 12 and 13. This avoids every three-term progression of step 1 through 19, even across a join. Step 27 returns to the same site and breaks avoidance.</p>
+<small>The pattern witnesses density 8/27. The <a href="https://github.com/0thernes/erdos-142-atlas/blob/3a25d2384a19d65ab5dbe3529eab4574aba89cd1/lean/Cutoff19Rigidity.lean">Lean argument for the upper bound</a> is separate.</small></div></div>
+<div class="fig"><div><strong>@@repo_count@@</strong>public repositories</div><div><strong>@@lean@@</strong>with Lean sources</div><div><strong>@@tex@@</strong>with TeX sources</div><div><strong>@@pdf@@</strong>with PDF files</div></div>
+</section>
+<section id="repositories" data-list>
+<div class="eyebrow">01 / Source inventory</div><h2>Repositories and releases</h2>
+<p class="meta"><time datetime="@@iso@@">GitHub snapshot · @@date@@</time> <a href="observations.json">GitHub observations</a> <a href="inventory.json">File counts and digests</a></p>
+<p>Each name opens the recorded commit. Counts describe files in that tree. A successful check covers only the jobs configured for that revision. A valid signature authenticates the commit under GitHub’s verification rules. Neither establishes a mathematical claim.</p>
+<details><summary>Coverage and interpretation</summary>
+<p>This catalogue covers public, non-fork repositories owned by 0thernes whose names start with erdos142- or erdos-142-. Related work outside that naming scheme is discussed in the topic guide. The dashboard itself appears at the revision before this snapshot was published.</p>
+<p>GitHub reports check status across contexts. “No rollup” means it supplied no aggregate state. A different release commit can be intentional. Read the release tag and compare its sources before citing it. Counts include drafts, examples and archived materials. They exclude symbolic links and submodule contents. CFF counts the root citation file.</p></details>
+<div class="tools" hidden><input type="search" aria-label="Search repositories" placeholder="Search projects or commits"><select aria-label="Required file type" data-kind><option value="">All source types</option>@@filters@@</select><select aria-label="GitHub check status" data-state><option value="">All check states</option>@@states@@</select><button type="button">Reset</button><output aria-live="polite"></output></div>
+<div class="table" tabindex="0" role="region" aria-label="Repository inventory, horizontally scrollable">
+<table><thead><tr><th scope="col">Repository</th><th scope="col">Commit</th><th scope="col" class="num">Lean</th><th scope="col" class="num">TeX</th><th scope="col" class="num">PDF</th><th scope="col" class="num">Workflows</th><th scope="col">Checks</th><th scope="col">Latest release</th></tr></thead>
+<tbody>@@rows@@</tbody></table></div></section>
+<section id="bounds"><div class="grid">
+<div><div class="eyebrow">02 / M03 &amp; M04</div><h2>What does a slope leave out?</h2>
+<p>For a block of length <i>b</i> with maximum <i>a</i>, the cited Lean inequalities give</p>
+<div class="formula">b r<sub>k</sub>(N) ≤ aN + b².</div>
+<p>For positive <i>N</i>, the density bound is <i>a/b + b/N</i>. Dropping the second term fails already at <i>N</i> = 1. Because the count is an integer and cannot exceed <i>N</i>, the displayed upper bound is the smaller of <i>N</i> and ⌊<i>aN/b</i>⌋ + <i>b</i>.</p>
+<p class="muted">Other bounds can be much smaller. For example, the exact block result gives <i>r</i>₄(29) = 17, even though the general inequality alone allows 29.</p>
+<a href="https://github.com/0thernes/erdos142-m03-m04-explicit-upper-bounds/blob/657667884bb48c924db6e81d41972fb333bad642/lean/CertsM03M04.lean">Inspect the seven statements in Lean ↗</a></div>
+<div class="panel interactive" hidden id="calculator"><label for="case">Block and progression length</label>
+<div class="row"><select id="case" aria-label="Block and progression length"></select></div>
+<div class="row"><label for="size">Interval length <i>N</i></label><input id="size" type="number" min="1" max="1000000" step="1" value="365"></div>
+<input id="scale" type="range" min="1" max="1000" value="365" aria-label="Explore lengths from 1 to 1000">
+<small>Use the number field for lengths up to 1,000,000.</small>
+<div aria-live="polite"><div class="formula" id="relation"></div><div class="big" id="answer"></div><small id="fraction"></small></div>
+<div class="bars"><small>Linear coefficient</small><small id="slope"></small><div class="track"><div id="bar1" class="alt"></div></div><span></span>
+<small>Finite density ceiling</small><small id="density"></small><div class="track"><div id="bar2"></div></div><span></span></div>
+</div></div></section>
+<section id="topics" data-list><div class="eyebrow">03 / M01–M41</div><h2>Research questions and evidence</h2>
+<p>Each entry names the scope of a result or an unresolved question. Source links point to specific revisions. Archive links identify leads from the earlier dashboard that still need primary evidence.</p>
+<details><summary>Browse 14 research themes</summary><ol class="fronts">@@fronts@@</ol></details>
+<div class="tools" hidden><input type="search" aria-label="Search the 41 topics" placeholder="Try “M19”, “saturation” or “Lean”"><select data-kind aria-label="Source type"><option value="">All topics</option><option value="Study">Source linked</option><option value="Archive">Archived leads</option></select><button type="button">Reset</button><output aria-live="polite"></output></div>
+@@topics@@
+</section>
+<section id="records"><div class="eyebrow">04 / External attribution</div><h2>From submission to table entry</h2>
+<p>The three original proposals closed without direct merges. Consolidated pull requests carried their entries into the upstream tables. The starred values below retain the qualification used by the source. A merge records inclusion in a table and does not certify priority or a complete formal proof.</p>
+<div class="notes">
+<div class="panel"><div class="tag">4a · Ternary cap sets</div><p>@@pr1130@@.<br>@@pr1149@@.</p><p>The <a href="https://github.com/teorth/optimizationproblems/blob/e6b350fc6c071aba2dac7634c6885232d4726c52/constants/4a.md">4a table</a> includes Donahue’s 2.2304314751* and Tiruviluamala’s larger 2.2304323250*.</p><a href="https://github.com/teorth/optimizationproblems/pull/1130#issuecomment-7846143277">Consolidation note ↗</a></div>
+<div class="panel"><div class="tag">4b · Square differences</div><p>@@pr1139@@.<br>@@pr1150@@.</p><p>The <a href="https://github.com/teorth/optimizationproblems/blob/e6b350fc6c071aba2dac7634c6885232d4726c52/constants/4b.md">4b table</a> includes 0.7580764741243* and a subsequent 0.758076588229*. The larger exponent gives the stronger lower bound.</p><a href="https://github.com/teorth/optimizationproblems/pull/1139#issuecomment-7846146197">Consolidation note ↗</a></div>
+<div class="panel"><div class="tag">4c · Behrend bounds</div><p>@@pr1134@@.<br>@@pr1151@@.</p><p>The <a href="https://github.com/teorth/optimizationproblems/blob/e6b350fc6c071aba2dac7634c6885232d4726c52/constants/4c.md">4c table</a> distinguishes 2.505331884734* from the Lean project at 2.505332611*. The earlier proposal @@pr946@@.</p><a href="https://github.com/teorth/optimizationproblems/pull/1134#issuecomment-7846149643">Consolidation note ↗</a></div>
+</div>
+<aside>Formal Conjectures · @@pr10614@@ at the snapshot. The expression-language analysis in <a href="#M05">M05</a> concerns a particular proposal.</aside>
+</section></main>
+<footer><div class="wrap"><p><strong>Alexander Stephen Donahue</strong> · Independent researcher · Spokane, Washington · <a href="https://orcid.org/0009-0006-8168-9648">ORCID 0009-0006-8168-9648</a></p>
+<p class="muted">AI-assisted research guide. The <a href="https://github.com/0thernes/erdos142-battlespace-dashboard/blob/@@history@@/index.html">18 December source</a> preserves the original charts, comparisons and receipts. Its rankings and verification labels are superseded. Historical releases have their own dates.</p>
+<div class="meta"><a href="https://github.com/0thernes/erdos142-battlespace-dashboard">Code and reproduction guide</a><a href="topics.json">Topic data</a><a href="SHA256SUMS">Checksums</a><a href="#top">Back to top ↑</a></div></div></footer>
+<script id="arithmetic">
+const blocks = [[4,17,29],[4,12,20],[4,10,15],[5,18,25],[6,17,21],[7,41,49],[8,20,23]];
+const residues = [0,1,3,4,9,10,12,13];
+function ceiling(n, i) {
+  if (!Number.isInteger(n) || n < 1 || n > 1000000 || !Number.isInteger(i) || !blocks[i]) return null;
+  const [k,a,b] = blocks[i];
+  return {k,a,b,n,upper: Math.min(n, Math.floor(a*n/b) + b)};
+}
+</script>
+<script>
+const byId = id => document.getElementById(id);
+for (let i = 0; i < 27; i++) {
+  const el = document.createElement("span");
+  if (residues.includes(i)) el.className = "hit";
+  byId("period").append(el);
+}
+const selector = byId("case"), size = byId("size"), scale = byId("scale");
+blocks.forEach(([k,a,b],i) => selector.add(new Option("k = "+k+"   ·   a = "+a+"   ·   b = "+b,i)));
+function paint() {
+  const row = ceiling(size.valueAsNumber,selector.selectedIndex);
+  const put = (id,text) => {byId(id).textContent=text};
+  if (!row) {
+    put("answer","Enter a whole number from 1 to 1,000,000.");
+    for (const id of ["relation","fraction","slope","density"]) put(id,"");
+    for (const id of ["bar1","bar2"]) byId(id).style.width="0";
+    return;
+  }
+  const {k,a,b,n,upper}=row;
+  scale.value=Math.min(n,1000);
+  put("relation",b+" r"+"₀₁₂₃₄₅₆₇₈₉"[k]+"("+n+") ≤ "+a+" × "+n+" + "+b*b);
+  put("answer","At most "+upper.toLocaleString("en-US")+(upper===1?" site":" sites")+"");
+  put("fraction","Interval fraction "+upper+" / "+n+" · percentages rounded");
+  const percent = x => (100*x).toFixed(2)+"%";
+  put("slope",percent(a/b));put("density",percent(upper/n));
+  byId("bar1").style.width=percent(a/b);byId("bar2").style.width=percent(upper/n);
+}
+scale.addEventListener("input",()=>{size.value=scale.value;paint()});
+size.addEventListener("input",paint);selector.addEventListener("change",paint);
+paint();byId("calculator").hidden=false;
+const fold = s => s.normalize("NFD").replace(/\p{M}/gu,"").toLowerCase();
+for (const section of document.querySelectorAll("[data-list]")) {
+  const tools=section.querySelector(".tools"), input=tools.querySelector("input");
+  const rows=Array.from(section.querySelectorAll("[data-row]"));
+  const kinds=tools.querySelector("select[data-kind]"), states=tools.querySelector("select[data-state]");
+  function filter(){
+    const terms=fold(input.value).trim().split(/\s+/);
+    let shown=0;
+    for(const row of rows){
+      const text=fold(row.textContent+" "+(row.id||""));
+      const show=terms.every(t=>text.includes(t)) && (!kinds.value || row.dataset.kind.split(" ").includes(kinds.value))
+        && (!states || !states.value || row.dataset.state===states.value);
+      row.hidden=!show;
+      if(show) shown++;
+    }
+    tools.querySelector("output").textContent=shown+" of "+rows.length;
+  }
+  function reset(){input.value="";kinds.value="";if(states)states.value="";filter()}
+  tools.querySelector("button").addEventListener("click",reset);
+  input.addEventListener("input",filter);
+  tools.addEventListener("change",filter);
+  if(section.id==="topics")document.querySelectorAll('a[href^="#M"]').forEach(a=>a.addEventListener("click",reset));
+  tools.hidden=false;filter();
+}
+byId("theme").onclick=()=>{
+  const dark=document.documentElement.dataset.mode!=="dark";
+  document.documentElement.dataset.mode=dark?"dark":"light";
+  byId("theme").textContent=dark?"Light mode":"Dark mode";
+};
+</script>
+</body>
+</html>

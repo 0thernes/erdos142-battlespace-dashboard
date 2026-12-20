@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Cite the dashboard revision for its dated observations. Cite the linked research sources separately for mathematical results."
+title: "Erdős #142 Research Observatory"
+type: software
+authors:
+  - given-names: "Alexander Stephen"
+    family-names: "Donahue"
+    orcid: "https://orcid.org/0009-0006-8168-9648"
+repository-code: "https://github.com/0thernes/erdos142-battlespace-dashboard"
+url: "https://0thernes.github.io/erdos142-battlespace-dashboard/"
+license: Apache-2.0

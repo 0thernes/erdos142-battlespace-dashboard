@@ -1,11 +1,55 @@
-# Erdős Problem #142 — Global Research Frontier & Formal Verification Observatory
+# Erdős #142 Research Observatory
 
-Live interactive academic dashboard hosted on GitHub Pages:
+[Open the research guide](https://0thernes.github.io/erdos142-battlespace-dashboard/) · [Atlas](https://github.com/0thernes/erdos-142-atlas) · [Frontier Dossier](https://github.com/0thernes/erdos-142-frontier-dossier) · [Research archive](https://github.com/0thernes/0thernes-research-archive)
 
-**https://0thernes.github.io/erdos142-battlespace-dashboard/**
+For fixed k ≥ 3, how large can a subset of the first N integers be if it contains no nonconstant k-term arithmetic progression? The [asymptotic problem](https://www.erdosproblems.com/142) remains unresolved here. This guide connects 41 research topics and 14 themes to their sources, with a searchable catalogue of Git revisions. The page works offline when saved as a single HTML file. External source links require a connection.
 
-Tracks all 41 quantitative/formal verification metrics (`M01`–`M41`), 14 research frontiers, competitor rigor dossiers, live CI-verified Lean 4 & AST-zero-float releases, and the `teorth/optimizationproblems` Section 4 Additive Combinatorics Triple Crown (`4a` `#1130`, `4b` `#1139`, `4c` `#946` + `#1134`) plus the `M03`/`M04` Zero-Mathlib Lean 4.36.0 explicit upper-bound suite (`CI 50258020666`).
+## How to check an entry
 
-- **Author:** Alexander Stephen Donahue (`0thernes`, ORCID `0009-0006-8168-9648`, 0thernes LLC, Spokane, WA, USA).
-- **Master Research Archive:** https://github.com/0thernes/0thernes-research-archive
-- **License:** Apache-2.0
+1. Open the linked commit and read the exact statement, including its hypotheses. A finite calculation, an analytic implication and an asymptotic formula have different proof obligations.
+2. Inspect the tagged release separately. The latest published tag and the default branch can refer to different commits. The tag link is mutable. The recorded object ID is in [observations.json](observations.json).
+3. Read the workflow and its run logs. A green aggregate applies to the checks GitHub reported. An absent aggregate supplies no verification result. A commit signature concerns provenance. Neither proves the mathematics.
+4. Follow the [topic sources](topics.json) for proof scope. Five archived leads identify gaps in the evidence. The source counts include drafts and examples. They do not count proved results.
+
+## Corrected interpretations
+
+The [18 December snapshot](https://github.com/0thernes/erdos142-battlespace-dashboard/blob/79d31c73134c53274d277fd1e3affb82ce23d9c4/index.html) is preserved for audit. Its rankings, personal comparisons and live-status labels are superseded. The earlier metric counters also disagreed with the underlying rows. This edition generates its counts from the data and links to the supporting records.
+
+- **Finite density.** For the displayed block parameters, the [Lean statements](https://github.com/0thernes/erdos142-m03-m04-explicit-upper-bounds/blob/657667884bb48c924db6e81d41972fb333bad642/lean/CertsM03M04.lean) give b rₖ(N) ≤ aN + b². The coefficient a/b by itself is insufficient at N = 1. The calculator returns min(N, ⌊aN/b⌋ + b). The input range is 1 to 1,000,000. This upper bound need not be sharp.
+- **Submissions.** The proposals [#1130](https://github.com/teorth/optimizationproblems/pull/1130#issuecomment-7846143277), [#1139](https://github.com/teorth/optimizationproblems/pull/1139#issuecomment-7846146197) and [#1134](https://github.com/teorth/optimizationproblems/pull/1134#issuecomment-7846149643) closed without direct merges. The entries passed through [#1149](https://github.com/teorth/optimizationproblems/pull/1149), [#1150](https://github.com/teorth/optimizationproblems/pull/1150) and [#1151](https://github.com/teorth/optimizationproblems/pull/1151). The upstream tables preserve the starred qualifications.
+- **Finite searches.** M19 distinguishes the [two implementations at depth 14](https://github.com/0thernes/erdos-142-atlas/tree/3a25d2384a19d65ab5dbe3529eab4574aba89cd1/lab/attack18) from the [separate depth-15 search](https://github.com/0thernes/erdos-142-frontier-dossier/tree/bf25d5e9db0012b72dc66ac0d3280ca39b691421/lab/ternary365). A 65-point set on 365 sites would need at least 16 deletions and 17 additions relative to the ternary seed. The existence question remains open in these studies.
+
+## Reproduce the snapshot
+
+Use Python 3.11 or newer and Node.js 20 or newer. No third-party Python packages, browser libraries or network requests are required for the following checks.
+
+```sh
+python -B build.py --check
+python -B -m unittest -v
+node test_calc.cjs
+```
+
+The first command checks the exact generated HTML and [SHA256SUMS](SHA256SUMS). The Python tests reject malformed entries and inconsistent evidence. The Node test exercises the shipped arithmetic at all seven million parameter and length combinations. It also checks all nonzero steps of the period-27 example. This verifies the example and calculator, with the upper-bound proofs supplied by their linked sources.
+
+### Verify Git trees independently
+
+With an authenticated GitHub CLI, run `python -B catalogue.py --check` to request each pinned Git tree again. The command rejects truncated responses. Paths and Git blob IDs are sorted by path. For each ordinary file, the digest consumes the lowercase blob ID, a tab, the UTF-8 path and a zero byte. [inventory.json](inventory.json) records the resulting SHA-256 values. On a push to main, CI also requests the pinned trees with read-only access. This tests tree identity, excluding submodule contents, symlinks and file-mode changes. It does not verify LFS payloads, release archives, file semantics or the authorship of each object.
+
+The catalogue includes public non-forks owned by 0thernes with names matching `erdos-?142-[a-z0-9-]+`. Search coverage is date-specific. It excludes related projects with different names, private repositories and upstream forks. The dashboard's own row describes its revision at capture time. It cannot cite a commit containing its own hash.
+
+### Refresh for another edition
+
+```sh
+python -B capture.py
+python -B catalogue.py
+python -B build.py
+python -B build.py --check
+python -B -m unittest -v
+node test_calc.cjs
+```
+
+The capture records a UTC observation interval. Recheck the topic summaries, upstream tables and release status against their primary sources before publishing new observations. Generating the page does not update the mathematical claims automatically. Never place private checkout maps, CLI credentials or cache files in this repository.
+
+## Attribution
+
+Alexander Stephen Donahue · Independent Researcher, Spokane, Washington · [ORCID 0009-0006-8168-9648](https://orcid.org/0009-0006-8168-9648). AI-assisted research and editorial work. See [CITATION.cff](CITATION.cff) and the [Apache-2.0 license notice](LICENSE).

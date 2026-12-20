@@ -1,0 +1,21 @@
+name: Verify observatory
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - run: python3 -B build.py --check
+      - run: python3 -B -m unittest -v
+      - run: node test_calc.cjs
+      - run: sha256sum --check --strict SHA256SUMS
+      - name: Compare the inventory with the pinned public GitHub trees
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B catalogue.py --check

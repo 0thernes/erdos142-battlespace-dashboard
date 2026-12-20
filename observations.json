@@ -1,0 +1,1175 @@
+{
+  "started": "2026-12-20T19:29:49+00:00",
+  "captured": "2026-12-20T19:30:04+00:00",
+  "repositories": [
+    {
+      "name": "erdos-142-100-new-frontier-discoveries",
+      "branch": "main",
+      "commit": "a35721932caa7b8fd4e7abddc54c3094b082cdc7",
+      "date": "2026-12-16T04:42:40Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-16T03:47:37Z",
+        "tagCommit": {
+          "oid": "27abec2c0c67f3e5169dbda7a3876cbdab664cc8"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-all-order-lasserre",
+      "branch": "main",
+      "commit": "1d2c85f78f911673aaf2385c321f24fa713c8ac9",
+      "date": "2026-12-15T18:21:17Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-15T16:00:07Z",
+        "tagCommit": {
+          "oid": "1967f52c5b1f5a5ad24dabb8bf87ed03e443a7d3"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-arithmetic-tensor-geometry",
+      "branch": "main",
+      "commit": "0ca93203d6c91f8384ebb943539c5ff48e5ca103",
+      "date": "2026-12-16T09:43:57Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-16T09:45:24Z",
+        "tagCommit": {
+          "oid": "0ca93203d6c91f8384ebb943539c5ff48e5ca103"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-atlas",
+      "branch": "main",
+      "commit": "3a25d2384a19d65ab5dbe3529eab4574aba89cd1",
+      "date": "2026-12-20T16:52:02Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v0.27.1",
+        "publishedAt": "2026-12-15T15:59:21Z",
+        "tagCommit": {
+          "oid": "40245a946caf833a8db44f5215d552ca2c97790d"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-beal-order3-jet-windows",
+      "branch": "main",
+      "commit": "9da0e5062b89d5c33b458b3ad73bc5e037799666",
+      "date": "2026-12-16T17:10:43Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.2",
+        "publishedAt": "2026-12-16T17:10:55Z",
+        "tagCommit": {
+          "oid": "9da0e5062b89d5c33b458b3ad73bc5e037799666"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-behrend-4c-multitier",
+      "branch": "main",
+      "commit": "e3e0c6b04082400456f443967f1d30f7a664070c",
+      "date": "2026-12-15T18:21:20Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-15T15:59:47Z",
+        "tagCommit": {
+          "oid": "66b9c9b8b3a277dccb0848d0a3d26a540901bae6"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-behrend-4c-record-v3",
+      "branch": "main",
+      "commit": "2d2a4669837e660b36bf4f502f453170e09cba46",
+      "date": "2026-12-20T15:45:11Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.3",
+        "publishedAt": "2026-12-17T17:59:29Z",
+        "tagCommit": {
+          "oid": "785182aff1b6a3ab93450a113e1a50b3d26dbe70"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-behrend-4c-signed-asymmetric",
+      "branch": "main",
+      "commit": "febcccef2cf25cbdfd5fcc5c0aaf8d6cf85f99c0",
+      "date": "2026-12-15T19:14:31Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-16T03:47:01Z",
+        "tagCommit": {
+          "oid": "febcccef2cf25cbdfd5fcc5c0aaf8d6cf85f99c0"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-behrend-4c-world-record",
+      "branch": "main",
+      "commit": "bd1c7751c3d537b6ce3bc846ca22a8060000bacf",
+      "date": "2026-12-16T08:29:38Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-16T03:47:10Z",
+        "tagCommit": {
+          "oid": "ec3620aeea6a6c42e1538142595e5178698dcef6"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-bose-fermi-tensor-frontiers",
+      "branch": "main",
+      "commit": "8cf6635e7c08eba8a17f1f25c8588dbd209980ee",
+      "date": "2026-12-17T17:34:00Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-16T09:24:03Z",
+        "tagCommit": {
+          "oid": "d4e1266a28067de02cabaa0b4036a1ffa1481360"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-capset-deg6-unconditional-closure",
+      "branch": "main",
+      "commit": "623a212bb146ff8b5e0284c12e366c2fc412c834",
+      "date": "2026-12-16T09:38:20Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-16T09:41:13Z",
+        "tagCommit": {
+          "oid": "623a212bb146ff8b5e0284c12e366c2fc412c834"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-cyclotomic-spectral-cascade",
+      "branch": "main",
+      "commit": "bcb9a94e41a972aa3aba7f9c9cd0e2f28fd3fd4f",
+      "date": "2026-12-16T08:02:27Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-16T07:05:12Z",
+        "tagCommit": {
+          "oid": "ede6a0712f47856ae7be2cbbce9aaff32a5645e2"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-direct-k4-signed-asymmetric-tower",
+      "branch": "main",
+      "commit": "1e662cfd2805089ca48cb8655c8b01ca14f8b613",
+      "date": "2026-12-18T07:38:20Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-16T15:17:24Z",
+        "tagCommit": {
+          "oid": "43c44edf300d07d0b8b9856f6970a11a05b66903"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-fifty-omni-frontier-discoveries",
+      "branch": "main",
+      "commit": "e0f913288d1450d7c71da4ac853864976587c86e",
+      "date": "2026-12-15T13:38:54Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-15T16:00:13Z",
+        "tagCommit": {
+          "oid": "e0f913288d1450d7c71da4ac853864976587c86e"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-frontier-dossier",
+      "branch": "main",
+      "commit": "34875620d07319e4835ff25b2aeac09ce30b5881",
+      "date": "2026-12-20T16:45:59Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v2.7.0",
+        "publishedAt": "2026-12-15T13:30:05Z",
+        "tagCommit": {
+          "oid": "2a5940823296d92ea611b0e8f6a508f7e348333d"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-gameproof-oscillation",
+      "branch": "main",
+      "commit": "e69f534839c180a8f2b0b0c8f928d259dbaf270c",
+      "date": "2026-12-15T18:21:22Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-15T15:59:56Z",
+        "tagCommit": {
+          "oid": "e1be4eaf011388dab4167648af1ada0baea2b039"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-grand-attack-reductions-barriers",
+      "branch": "main",
+      "commit": "67e1d89c22bfb3e03c2a63557f15275ff737deaf",
+      "date": "2026-12-16T04:42:38Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.2",
+        "publishedAt": "2026-12-16T03:47:13Z",
+        "tagCommit": {
+          "oid": "7b65e09dde7ff9c34c52e5d8a5455aedfaed0ef6"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-mb5-minimax-lean4",
+      "branch": "main",
+      "commit": "68f6b8f12f60b61eb32edda578ab5b7743fd6463",
+      "date": "2026-12-15T16:35:01Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-16T03:47:04Z",
+        "tagCommit": {
+          "oid": "68f6b8f12f60b61eb32edda578ab5b7743fd6463"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-next-100-frontiers-and-sharper-bounds",
+      "branch": "main",
+      "commit": "ae53805bbe76e70f3122d3d73e9cc0876b4bfe4a",
+      "date": "2026-12-16T04:42:43Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-16T03:47:40Z",
+        "tagCommit": {
+          "oid": "46a5b9b35070807336ebfb4d7bac090acab40799"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-odd-cycle-infinite-family",
+      "branch": "main",
+      "commit": "4e71f8681f53834cac7c442578a9ea0f291b2ea8",
+      "date": "2026-12-18T06:45:36Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.1.0",
+        "publishedAt": "2026-12-18T07:38:13Z",
+        "tagCommit": {
+          "oid": "4e71f8681f53834cac7c442578a9ea0f291b2ea8"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-planar-notch-obstruction",
+      "branch": "main",
+      "commit": "b783596cd9369522b73761083893e9fa19351b8b",
+      "date": "2026-12-15T16:39:51Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-15T13:49:17Z",
+        "tagCommit": {
+          "oid": "4f1e0263fadd4e1497d084d5cc2b4da35b9ea06f"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-state-of-the-frontier",
+      "branch": "main",
+      "commit": "2f120e2d2397f4062cf21e336a68be47a8e47980",
+      "date": "2026-12-17T22:13:31Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.4.0",
+        "publishedAt": "2026-12-15T13:30:08Z",
+        "tagCommit": {
+          "oid": "1d8dea6122932edf17fc894927bc95086c8d804f"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-ten-frontiers",
+      "branch": "main",
+      "commit": "ce265995b533d25f002568636ad97c014964ac75",
+      "date": "2026-12-17T22:07:25Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.1.1",
+        "publishedAt": "2026-12-15T15:59:43Z",
+        "tagCommit": {
+          "oid": "f0c5ca6f2dbbc4b757a46b9703846c8321e270b8"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-tier3-periodic-lifts-lean4",
+      "branch": "main",
+      "commit": "0df0e4f278de3614185206f65cee0f65e7b2d514",
+      "date": "2026-12-16T17:08:19Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-16T17:04:22Z",
+        "tagCommit": {
+          "oid": "3b9c0c2e858269f7e33c31bcfd41b40e40c891bf"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-uniform-doubling-k",
+      "branch": "main",
+      "commit": "bd1b3c74334eb97fa61ef7f187013c95d7c4ec5c",
+      "date": "2026-12-15T16:28:59Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-15T13:49:19Z",
+        "tagCommit": {
+          "oid": "7018e1bbedc39a43c4f69dba96a2777013835ec1"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-uniform-prefix-k3-wall",
+      "branch": "main",
+      "commit": "21f5a4daa4234bf19f9b8d45b2a05ca30f7a5a9a",
+      "date": "2026-12-15T16:08:11Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-16T03:47:07Z",
+        "tagCommit": {
+          "oid": "21f5a4daa4234bf19f9b8d45b2a05ca30f7a5a9a"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-vandermonde-cyclotomic-and-atg-barriers",
+      "branch": "main",
+      "commit": "e56ee3cfc190b6de0285f91f9fd31d302dd84fb4",
+      "date": "2026-12-16T16:51:02Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.2",
+        "publishedAt": "2026-12-16T16:51:11Z",
+        "tagCommit": {
+          "oid": "e56ee3cfc190b6de0285f91f9fd31d302dd84fb4"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-wave4-spectral-unequal-cascade",
+      "branch": "main",
+      "commit": "1c0d3f958e341e1589c8dab9e5596e41d455d1a4",
+      "date": "2026-12-16T14:34:46Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-16T14:29:36Z",
+        "tagCommit": {
+          "oid": "2a2db3578cc66c60c13be772386f04d5e957aa64"
+        }
+      }
+    },
+    {
+      "name": "erdos142-battlespace-dashboard",
+      "branch": "main",
+      "commit": "79d31c73134c53274d277fd1e3affb82ce23d9c4",
+      "date": "2026-12-18T08:36:49Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": null
+    },
+    {
+      "name": "erdos142-behrend-4c-record",
+      "branch": "main",
+      "commit": "ddf509d49c37c1edd5a45745e604007babb6fd5e",
+      "date": "2026-12-16T03:46:22Z",
+      "archived": false,
+      "signature": null,
+      "checks": null,
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-16T03:58:06Z",
+        "tagCommit": {
+          "oid": "ddf509d49c37c1edd5a45745e604007babb6fd5e"
+        }
+      }
+    },
+    {
+      "name": "erdos142-behrend4c-record-torus",
+      "branch": "main",
+      "commit": "81ab4c1c1e8cc3cdbdb2304775962deb9e294640",
+      "date": "2026-12-16T03:50:08Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-16T03:47:43Z",
+        "tagCommit": {
+          "oid": "77c9b3a93ba3aad08ae79ef878a557a2344bad9d"
+        }
+      }
+    },
+    {
+      "name": "erdos142-bounded-step-periodicity",
+      "branch": "main",
+      "commit": "e476d83e178a2c8e20c9d6c8d0271ec4233a8c4b",
+      "date": "2026-12-16T03:50:00Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-16T03:47:46Z",
+        "tagCommit": {
+          "oid": "a7824e42503fadab0899106fe7961d1826493c50"
+        }
+      }
+    },
+    {
+      "name": "erdos142-boundeddiff-primorial-lean4",
+      "branch": "main",
+      "commit": "1d80e349bf2fe82a56aa5fd86e21d0f9ea78fddd",
+      "date": "2026-12-16T08:00:38Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.2",
+        "publishedAt": "2026-12-16T08:07:12Z",
+        "tagCommit": {
+          "oid": "1d80e349bf2fe82a56aa5fd86e21d0f9ea78fddd"
+        }
+      }
+    },
+    {
+      "name": "erdos142-capset-4a-lu-v2-record",
+      "branch": "main",
+      "commit": "a20b61c283e2d6ea4ece61b7f72f9f00ebe46764",
+      "date": "2026-12-18T07:05:34Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-18T07:37:04Z",
+        "tagCommit": {
+          "oid": "a20b61c283e2d6ea4ece61b7f72f9f00ebe46764"
+        }
+      }
+    },
+    {
+      "name": "erdos142-composite-sqrt-exchange",
+      "branch": "main",
+      "commit": "e8f4f455a449610292dc1be7110e5e7819506755",
+      "date": "2026-12-17T18:32:12Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-15T13:49:21Z",
+        "tagCommit": {
+          "oid": "9dfdda5490ed0730e9a545b1b144ced474ed72ad"
+        }
+      }
+    },
+    {
+      "name": "erdos142-cyclic-rigidity-degree5",
+      "branch": "main",
+      "commit": "a094db6621cba1ebabb63bdefe5009bacfe1679e",
+      "date": "2026-12-17T18:32:19Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-15T13:49:24Z",
+        "tagCommit": {
+          "oid": "433af354d82698965afeb5fba374859a5fd623f2"
+        }
+      }
+    },
+    {
+      "name": "erdos142-dyadic-split-slope-decoupling",
+      "branch": "main",
+      "commit": "a7e19b96130ed6c237fb983cfe83fca7e8653739",
+      "date": "2026-12-16T03:49:46Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.2",
+        "publishedAt": "2026-12-16T03:47:19Z",
+        "tagCommit": {
+          "oid": "16fbd0c6ad6126990a1e040af7adaf3bd177ee29"
+        }
+      }
+    },
+    {
+      "name": "erdos142-ellenberg-gijswijt-lean4",
+      "branch": "main",
+      "commit": "1e53927deaa4d7084cdc91ad107a5306ced20259",
+      "date": "2026-12-16T03:25:56Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.2",
+        "publishedAt": "2026-12-16T03:31:42Z",
+        "tagCommit": {
+          "oid": "1e53927deaa4d7084cdc91ad107a5306ced20259"
+        }
+      }
+    },
+    {
+      "name": "erdos142-erdos160-upper-direct4ap",
+      "branch": "main",
+      "commit": "1330c4c7952cf0501808457492aa514f5d0b4e10",
+      "date": "2026-12-16T04:27:06Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.2",
+        "publishedAt": "2026-12-16T03:47:22Z",
+        "tagCommit": {
+          "oid": "6571068ca899ed9aea5c73f80324eb55e8c4f068"
+        }
+      }
+    },
+    {
+      "name": "erdos142-erratum-e35-audits-lean4",
+      "branch": "main",
+      "commit": "2e3bb3f2bbff9506ec63370615e1e10d6937ba89",
+      "date": "2026-12-16T03:26:02Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.2",
+        "publishedAt": "2026-12-16T03:31:51Z",
+        "tagCommit": {
+          "oid": "2e3bb3f2bbff9506ec63370615e1e10d6937ba89"
+        }
+      }
+    },
+    {
+      "name": "erdos142-exact-renyi-entanglement",
+      "branch": "main",
+      "commit": "53284809a1ef24f88f77af17c3a5502e19c7783e",
+      "date": "2026-12-17T18:32:27Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-15T13:49:26Z",
+        "tagCommit": {
+          "oid": "079836a271ad20d59cee01f79c45f5e0f1a3abf2"
+        }
+      }
+    },
+    {
+      "name": "erdos142-formal-spec-oscillation-lean4",
+      "branch": "main",
+      "commit": "d704b209c1b86fbf5c4e46b169bbfe1d492a4fd2",
+      "date": "2026-12-16T03:25:59Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.2",
+        "publishedAt": "2026-12-16T03:31:46Z",
+        "tagCommit": {
+          "oid": "d704b209c1b86fbf5c4e46b169bbfe1d492a4fd2"
+        }
+      }
+    },
+    {
+      "name": "erdos142-ising-sign-terwilliger",
+      "branch": "main",
+      "commit": "25eaff5ac8c7a589ec2a0244ca4c5e38181fa416",
+      "date": "2026-12-17T18:32:35Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-15T13:49:28Z",
+        "tagCommit": {
+          "oid": "02864008d5754b983d9a0dcf0474a9401b2adcaa"
+        }
+      }
+    },
+    {
+      "name": "erdos142-logconcavity-leeyang-sector",
+      "branch": "main",
+      "commit": "839d351e5a713796784568f5efb6012255308c9a",
+      "date": "2026-12-16T03:49:57Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-16T03:47:48Z",
+        "tagCommit": {
+          "oid": "f4caf60c7cc6dca96adf81d96a56c069ba1b2096"
+        }
+      }
+    },
+    {
+      "name": "erdos142-m03-m04-explicit-upper-bounds",
+      "branch": "main",
+      "commit": "657667884bb48c924db6e81d41972fb333bad642",
+      "date": "2026-12-18T08:34:08Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-18T08:35:13Z",
+        "tagCommit": {
+          "oid": "657667884bb48c924db6e81d41972fb333bad642"
+        }
+      }
+    },
+    {
+      "name": "erdos142-m41-barriers-and-orbit-transfer",
+      "branch": "main",
+      "commit": "2633df37006e50ab23af001421b7c08c4504fcba",
+      "date": "2026-12-18T07:20:46Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-18T07:37:08Z",
+        "tagCommit": {
+          "oid": "2633df37006e50ab23af001421b7c08c4504fcba"
+        }
+      }
+    },
+    {
+      "name": "erdos142-morq71-counting-bridge",
+      "branch": "main",
+      "commit": "0aee22799562c3feff332ddbabb81bc176cb2b6b",
+      "date": "2026-12-15T15:51:59Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.2",
+        "publishedAt": "2026-12-15T16:09:23Z",
+        "tagCommit": {
+          "oid": "0aee22799562c3feff332ddbabb81bc176cb2b6b"
+        }
+      }
+    },
+    {
+      "name": "erdos142-mrst-all-prime",
+      "branch": "main",
+      "commit": "bc1decf57c303804575d6f3299f13d32f3135555",
+      "date": "2026-12-16T04:28:35Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.2",
+        "publishedAt": "2026-12-16T03:47:25Z",
+        "tagCommit": {
+          "oid": "de517e626e3163e36e77d8d168d897b5f01ec8c7"
+        }
+      }
+    },
+    {
+      "name": "erdos142-multistate-k4-k5-towers",
+      "branch": "main",
+      "commit": "e556c0861c71eecf6530ff620d51522e3f2bf954",
+      "date": "2026-12-16T04:02:32Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-16T03:47:51Z",
+        "tagCommit": {
+          "oid": "0fb5260e59e8666c365df1d2e7c1bd8e813eceac"
+        }
+      }
+    },
+    {
+      "name": "erdos142-nilpotent-slice-rank-eg",
+      "branch": "main",
+      "commit": "26f18aa7ae23cd5576eda9f2f85a84908d1af149",
+      "date": "2026-12-15T15:52:18Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-15T16:00:22Z",
+        "tagCommit": {
+          "oid": "26f18aa7ae23cd5576eda9f2f85a84908d1af149"
+        }
+      }
+    },
+    {
+      "name": "erdos142-nonlinear-split-sa3",
+      "branch": "main",
+      "commit": "f2afb1890ab93bf1f2d412b43b2ccac43d36e3ed",
+      "date": "2026-12-16T03:49:53Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-16T03:47:54Z",
+        "tagCommit": {
+          "oid": "d864924a17b29e8133754d07e7e4ae8f9be12ccc"
+        }
+      }
+    },
+    {
+      "name": "erdos142-pentagon198-torus-packing",
+      "branch": "main",
+      "commit": "c618f83d6ad6e3302df0edf66bd18f579b3820f4",
+      "date": "2026-12-16T03:49:39Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.2",
+        "publishedAt": "2026-12-16T03:47:28Z",
+        "tagCommit": {
+          "oid": "64fc5874dd3faf272522f33423e6c41d73ae4f05"
+        }
+      }
+    },
+    {
+      "name": "erdos142-persistent-rank-smoothing-nof",
+      "branch": "main",
+      "commit": "463066d8f204ca540f9554d1c814bcf489d5448a",
+      "date": "2026-12-16T03:49:49Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.2",
+        "publishedAt": "2026-12-16T03:47:31Z",
+        "tagCommit": {
+          "oid": "5f45a4606fd8982644ec08987e7c802777d2c640"
+        }
+      }
+    },
+    {
+      "name": "erdos142-planar-notch-exp-blowup",
+      "branch": "main",
+      "commit": "f757f11001df5ec064b7ca0b0e386988915b52a1",
+      "date": "2026-12-16T03:49:43Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.2",
+        "publishedAt": "2026-12-16T03:47:34Z",
+        "tagCommit": {
+          "oid": "bb31c496681cf92ee6a8322471de0acbff7036be"
+        }
+      }
+    },
+    {
+      "name": "erdos142-post-szekeres-echo",
+      "branch": "main",
+      "commit": "e50140cc7aa3043c406cebd87bed84190a2b5899",
+      "date": "2026-12-17T18:32:43Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-15T13:49:30Z",
+        "tagCommit": {
+          "oid": "d72ed347022059ba1abf9959dd95ae66c1fbfc64"
+        }
+      }
+    },
+    {
+      "name": "erdos142-row-memory-behrend-2505332611",
+      "branch": "main",
+      "commit": "935a6abc80b40e8382ab6f988d7acf672a24936c",
+      "date": "2026-12-18T07:05:37Z",
+      "archived": false,
+      "signature": null,
+      "checks": "FAILURE",
+      "release": null
+    },
+    {
+      "name": "erdos142-sa3-50-over-131",
+      "branch": "main",
+      "commit": "f1c2fde15396ceb2e2115173cb94fceaf3115a77",
+      "date": "2026-12-15T15:52:07Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.2",
+        "publishedAt": "2026-12-15T16:09:32Z",
+        "tagCommit": {
+          "oid": "f1c2fde15396ceb2e2115173cb94fceaf3115a77"
+        }
+      }
+    },
+    {
+      "name": "erdos142-sarkozy-4b-record",
+      "branch": "main",
+      "commit": "c91e61735aaf5adc8ef18faf9923168050e954a5",
+      "date": "2026-12-18T08:19:36Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-18T08:20:51Z",
+        "tagCommit": {
+          "oid": "c91e61735aaf5adc8ef18faf9923168050e954a5"
+        }
+      }
+    },
+    {
+      "name": "erdos142-sherali-adams-hierarchy",
+      "branch": "main",
+      "commit": "ca7d34a5359994325f98c678741ad79761cf8664",
+      "date": "2026-12-15T15:53:00Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-15T16:00:36Z",
+        "tagCommit": {
+          "oid": "ca7d34a5359994325f98c678741ad79761cf8664"
+        }
+      }
+    },
+    {
+      "name": "erdos142-signed-tower-behrend-25053376",
+      "branch": "main",
+      "commit": "2bc9da75367c6d75b3a7f548fee801b3e07c3579",
+      "date": "2026-12-18T06:52:03Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-18T07:38:09Z",
+        "tagCommit": {
+          "oid": "2bc9da75367c6d75b3a7f548fee801b3e07c3579"
+        }
+      }
+    },
+    {
+      "name": "erdos142-slicerank-behrend-keleti",
+      "branch": "main",
+      "commit": "ed1ae8deae16b3054e0ca28190fc119d3e99eff6",
+      "date": "2026-12-16T03:50:04Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-16T03:47:57Z",
+        "tagCommit": {
+          "oid": "7139d8d236585b6cef01bcbb76200bdb14859771"
+        }
+      }
+    },
+    {
+      "name": "erdos142-step3-baer-impossibility",
+      "branch": "main",
+      "commit": "eb1859dd9018eb60272601bd08679df9de3dec71",
+      "date": "2026-12-17T18:32:52Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-15T13:49:33Z",
+        "tagCommit": {
+          "oid": "24348b9c3ecd9f902d770b6e89b8a3a7bac0e1d8"
+        }
+      }
+    },
+    {
+      "name": "erdos142-subquarter-ghost-and-spec",
+      "branch": "main",
+      "commit": "4de8ff549990303cb072376cccc5136781bc4d69",
+      "date": "2026-12-15T13:39:11Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-15T13:49:35Z",
+        "tagCommit": {
+          "oid": "4de8ff549990303cb072376cccc5136781bc4d69"
+        }
+      }
+    },
+    {
+      "name": "erdos142-subquarter-ghost-erdos160",
+      "branch": "main",
+      "commit": "a0279423a5b5e4befba3c22db69d6ca332beda7f",
+      "date": "2026-12-15T15:52:41Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-15T16:00:31Z",
+        "tagCommit": {
+          "oid": "a0279423a5b5e4befba3c22db69d6ca332beda7f"
+        }
+      }
+    },
+    {
+      "name": "erdos142-superconst-sos-ag-blockers",
+      "branch": "main",
+      "commit": "30e6fe09d8cc45c8e1d21087a6e0edb5d5df10c1",
+      "date": "2026-12-16T03:50:11Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-16T03:48:00Z",
+        "tagCommit": {
+          "oid": "67dedcbb72b67de7c6e640f4cc588257a101fcc4"
+        }
+      }
+    },
+    {
+      "name": "erdos142-torus-3fibre-m73-4d",
+      "branch": "main",
+      "commit": "4d8b536430c8932bab356cf90451289a11d3abbb",
+      "date": "2026-12-16T04:04:54Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-16T03:48:03Z",
+        "tagCommit": {
+          "oid": "a6fee9ed68d0f3350222a8f2061c3492486d63d6"
+        }
+      }
+    },
+    {
+      "name": "erdos142-torus-reducibility-v3",
+      "branch": "main",
+      "commit": "42040e9e849f98cf3a2a6366341924f91ea3cb2c",
+      "date": "2026-12-16T08:28:50Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.1.2",
+        "publishedAt": "2026-12-15T16:00:26Z",
+        "tagCommit": {
+          "oid": "051d15abad1e4e360fa2f4512034e400dec4507f"
+        }
+      }
+    },
+    {
+      "name": "erdos142-universal-cut-split-sa3",
+      "branch": "main",
+      "commit": "f267d5778b378dc10f18eca9d1e214e062be088c",
+      "date": "2026-12-17T22:13:09Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.3.0",
+        "publishedAt": "2026-12-17T22:16:18Z",
+        "tagCommit": {
+          "oid": "f267d5778b378dc10f18eca9d1e214e062be088c"
+        }
+      }
+    },
+    {
+      "name": "erdos142-ut4f3-renyi64-frontier",
+      "branch": "main",
+      "commit": "566bfc0dce5e3a85ecb61c9deba3e7d6a9c433e9",
+      "date": "2026-12-16T04:05:57Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-16T03:48:09Z",
+        "tagCommit": {
+          "oid": "8efa201d54df813d1db3c11ea29323bf464dc28c"
+        }
+      }
+    },
+    {
+      "name": "erdos142-z4-4-exact128-hadamard",
+      "branch": "main",
+      "commit": "1e4be2ec0c579468de59c43bb386355d943bda25",
+      "date": "2026-12-18T06:45:22Z",
+      "archived": false,
+      "signature": {
+        "isValid": true,
+        "state": "VALID"
+      },
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-15T13:49:37Z",
+        "tagCommit": {
+          "oid": "eb82663522b196bd405c1bba567dc22cb70f5b89"
+        }
+      }
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 946,
+      "state": "MERGED",
+      "mergedAt": "2026-12-16T21:58:00Z",
+      "closedAt": "2026-12-16T21:58:00Z",
+      "url": "https://github.com/teorth/optimizationproblems/pull/946"
+    },
+    {
+      "number": 1130,
+      "state": "CLOSED",
+      "mergedAt": null,
+      "closedAt": "2026-12-18T16:12:51Z",
+      "url": "https://github.com/teorth/optimizationproblems/pull/1130"
+    },
+    {
+      "number": 1134,
+      "state": "CLOSED",
+      "mergedAt": null,
+      "closedAt": "2026-12-18T16:13:04Z",
+      "url": "https://github.com/teorth/optimizationproblems/pull/1134"
+    },
+    {
+      "number": 1139,
+      "state": "CLOSED",
+      "mergedAt": null,
+      "closedAt": "2026-12-18T16:12:57Z",
+      "url": "https://github.com/teorth/optimizationproblems/pull/1139"
+    },
+    {
+      "number": 1149,
+      "state": "MERGED",
+      "mergedAt": "2026-12-18T16:11:12Z",
+      "closedAt": "2026-12-18T16:11:12Z",
+      "url": "https://github.com/teorth/optimizationproblems/pull/1149"
+    },
+    {
+      "number": 1150,
+      "state": "MERGED",
+      "mergedAt": "2026-12-18T16:11:11Z",
+      "closedAt": "2026-12-18T16:11:12Z",
+      "url": "https://github.com/teorth/optimizationproblems/pull/1150"
+    },
+    {
+      "number": 1151,
+      "state": "MERGED",
+      "mergedAt": "2026-12-18T16:11:11Z",
+      "closedAt": "2026-12-18T16:11:12Z",
+      "url": "https://github.com/teorth/optimizationproblems/pull/1151"
+    },
+    {
+      "number": 10614,
+      "state": "OPEN",
+      "mergedAt": null,
+      "closedAt": null,
+      "url": "https://github.com/google-deepmind/formal-conjectures/pull/10614"
+    }
+  ]
+}
