@@ -40,6 +40,13 @@ class TestPage(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.generate()
 
+    def test_reject_crlf_before_hashing(self):
+        with patch.object(Path, "read_bytes", return_value=b"license\r\n"):
+            with self.assertRaisesRegex(ValueError, "LICENSE must use LF"):
+                build.payload_bytes("LICENSE")
+        with patch.object(Path, "read_bytes", return_value=b"license\n"):
+            self.assertEqual(build.payload_bytes("LICENSE"), b"license\n")
+
     def test_document(self):
         html = self.generate()
         tree = Structure()

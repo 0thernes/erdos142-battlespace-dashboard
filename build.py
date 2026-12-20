@@ -156,6 +156,13 @@ def page():
                   read("page.html.in"))
 
 
+def payload_bytes(name):
+    data = (ROOT / name).read_bytes()
+    check(b"\r" not in data,
+          f"{name} must use LF line endings. Restore the file from a clean Git checkout.")
+    return data
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true")
@@ -163,7 +170,7 @@ if __name__ == "__main__":
     outputs={"index.html":page().encode("utf-8")}
     files = ["observations.json","inventory.json","topics.json","page.html.in","build.py",
              "capture.py","catalogue.py","README.md","test_build.py","test_calc.cjs","CITATION.cff","LICENSE"]
-    payload = {name:(ROOT/name).read_bytes() for name in files}
+    payload = {name:payload_bytes(name) for name in files}
     payload.update(outputs)
     outputs["SHA256SUMS"] = "".join(
         f"{hashlib.sha256(data).hexdigest()}  {name}\n" for name,data in sorted(payload.items())).encode()
