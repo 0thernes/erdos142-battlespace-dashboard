@@ -56,6 +56,36 @@ def remote(keys):
     return result
 
 
+
+def inspect_calculator(html, sources):
+    """Catch transcription errors. Lean checking belongs to the source project."""
+    data = re.findall(r"^const blocks = (.*);$", html, re.M)
+    if len(data) != 1:
+        raise ValueError("Expected one calculator dataset")
+    triples = json.loads(data[0])
+    if len(triples) != 7 or any(len(row) != 3 or any(type(n) is not int or n < 1 for n in row)
+                                for row in triples) or len({(k,b) for k,_,b in triples}) != 7:
+        raise ValueError("Expected seven distinct block statements")
+    references = [key for key in sources if key[:2] == ("0thernes","erdos142-m03-m04-explicit-upper-bounds")
+                  and key[3] == "lean/CertsM03M04.lean"]
+    if len(references) != 1:
+        raise ValueError("Expected one pinned block certificate file")
+    ref = references[0]
+    certificates = " ".join(sources[ref]["text"].split())
+    for k,a,b in triples:
+        theorem = (f"theorem r{k}_{b}_upper (A : Nat → Bool) (hA : IsKFree {k} {b} A) : "
+                   f"countIn {b} A ≤ {a} :=")
+        if certificates.count(theorem) != 1:
+            raise ValueError(f"Block statement differs for k={k} and b={b}")
+    proof = " ".join(sources[ref[:3] + ("lean/KFreeUpperBounds.lean",)]["text"].split())
+    expected = ("theorem block_cover {k M B : Nat} (_hM : M > 0) "
+                "(hBase : ∀ (A : Nat → Bool), IsKFree k M A → countIn M A ≤ B) "
+                "(N : Nat) (A : Nat → Bool) (hA : IsKFree k N A) : "
+                "countIn N A ≤ (N / M) * B + (N % M) :=")
+    if proof.count(expected) != 1:
+        raise ValueError("Unexpected block_cover statement")
+
+
 def inspect(root,report):
     rows=collect(root)
     unique=sorted({PATTERN.fullmatch(url).groups()[:4] for url in rows})
@@ -86,6 +116,7 @@ def inspect(root,report):
     count=sum(sum(bool(re.fullmatch(r"M\d\d",label)) for label in ids) for ids in rows.values())
     if count!=41:
         raise ValueError("Expected 41 pinned topic citations")
+    inspect_calculator((root/"index.html").read_text("utf-8"),sources)
     if report:
         report.write_text(json.dumps(evidence,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
     print(f"Checked {count} topic citations, {len(rows)} file links, {len(unique)} Git blobs, "

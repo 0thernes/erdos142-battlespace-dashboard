@@ -170,7 +170,7 @@ if __name__ == "__main__":
     outputs={"index.html":page().encode("utf-8")}
     files = ["observations.json","inventory.json","topics.json","page.html.in","build.py",
              "capture.py","catalogue.py","README.md","test_build.py","test_calc.cjs","CITATION.cff","LICENSE",
-             "check_sources.py","test_sources.py",".github/workflows/verify.yml",".nojekyll",
+             "audit_suite.py","check_sources.py","test_sources.py",".github/workflows/verify.yml",".nojekyll",
              ".gitattributes",".gitignore"]
     payload = {name:payload_bytes(name) for name in files}
     payload.update(outputs)

@@ -70,7 +70,7 @@ footer{padding:30px 0 55px;border-top:1px solid var(--rule);font-size:.92rem}foo
 <section id="repositories" data-list>
 <div class="eyebrow">01 / Source inventory</div><h2>Repositories and releases</h2>
 <p class="meta"><time datetime="@@iso@@">GitHub snapshot · @@date@@</time> <a href="observations.json">GitHub observations</a> <a href="inventory.json">File counts and digests</a></p>
-<p>The dashboard row records a failed checksum run at 3ab6cbd. The <a href="https://github.com/0thernes/erdos142-battlespace-dashboard/commit/dad64eeec263dab672b1fac54390647e43932652/checks">later line-ending correction</a> passed its checks. <a href="https://github.com/0thernes/erdos142-battlespace-dashboard/actions">Inspect current runs</a>.</p><p>Each name opens the recorded commit. Counts describe files in that tree. A successful check covers only the jobs configured for that revision. A valid signature authenticates the commit under GitHub’s verification rules. Neither establishes a mathematical claim.</p>
+<p><a href="https://github.com/0thernes/erdos142-battlespace-dashboard/actions">View current dashboard checks</a>. The snapshot below retains the state observed during capture.</p><p>Each name opens the recorded commit. Counts describe files in that tree. A successful check covers only the jobs configured for that revision. A valid signature authenticates the commit under GitHub’s verification rules. Neither establishes a mathematical claim.</p>
 <details><summary>Coverage and interpretation</summary>
 <p>This catalogue covers public, non-fork repositories owned by 0thernes whose names start with erdos142- or erdos-142-. Related work outside that naming scheme is discussed in the topic guide. The dashboard itself appears at the revision before this snapshot was published.</p>
 <p>GitHub reports check status across contexts. “No rollup” means it supplied no aggregate state. A different release commit can be intentional. Read the release tag and compare its sources before citing it. Counts include drafts, examples and archived materials. They exclude symbolic links and submodule contents. CFF counts the root citation file.</p></details>
@@ -79,23 +79,24 @@ footer{padding:30px 0 55px;border-top:1px solid var(--rule);font-size:.92rem}foo
 <table><thead><tr><th scope="col">Repository</th><th scope="col">Commit</th><th scope="col" class="num">Lean</th><th scope="col" class="num">TeX</th><th scope="col" class="num">PDF</th><th scope="col" class="num">Workflows</th><th scope="col">Checks</th><th scope="col">Latest release</th></tr></thead>
 <tbody>@@rows@@</tbody></table></div></section>
 <section id="bounds"><div class="grid">
-<div><div class="eyebrow">02 / M03 &amp; M04</div><h2>What does a slope leave out?</h2>
-<p>For a block of length <i>b</i> with maximum <i>a</i>, the cited Lean inequalities give</p>
-<div class="formula">b r<sub>k</sub>(N) ≤ aN + b².</div>
-<p>For positive <i>N</i>, the density bound is <i>a/b + b/N</i>. Dropping the second term fails already at <i>N</i> = 1. Because the count is an integer and cannot exceed <i>N</i>, the displayed upper bound is the smaller of <i>N</i> and ⌊<i>aN/b</i>⌋ + <i>b</i>.</p>
-<p class="muted">Other bounds can be much smaller. For example, the exact block result gives <i>r</i>₄(29) = 17, even though the general inequality alone allows 29.</p>
-<a href="https://github.com/0thernes/erdos142-m03-m04-explicit-upper-bounds/blob/657667884bb48c924db6e81d41972fb333bad642/lean/CertsM03M04.lean">Inspect the seven statements in Lean ↗</a></div>
+<div><div class="eyebrow">02 / M03 &amp; M04</div><h2>How much fits in the last block?</h2>
+<p>A set without a <i>k</i>-term progression occupies at most <i>a</i> sites per block of length <i>b</i>. Write <i>N = qb + s</i> with 0 ≤ <i>s</i> &lt; <i>b</i>. Count the <i>q</i> complete blocks, then allow all <i>s</i> sites in the remainder.</p>
+<div class="formula">r<sub>k</sub>(N) ≤ qa + s.</div>
+<p>This keeps more information than the affine estimate <i>b</i> r<sub>k</sub>(N) ≤ aN + b². At <i>k</i> = 4 and <i>N</i> = 29, the block count gives 17, while the affine estimate alone allows all 29 sites. The slope <i>a/b</i> alone fails at <i>N</i> = 1.</p>
+<p class="muted">An upper bound need not be attainable. For <i>k</i> = 7 the <a href="https://github.com/0thernes/erdos142-m03-m04-explicit-upper-bounds/blob/657667884bb48c924db6e81d41972fb333bad642/lean/CertsM03M04.lean#L146-L147">49-site theorem</a> gives at most 41 sites. It does not prove equality.</p>
+<div class="meta"><a href="https://github.com/0thernes/erdos142-m03-m04-explicit-upper-bounds/blob/657667884bb48c924db6e81d41972fb333bad642/lean/KFreeUpperBounds.lean#L99-L108">Block proof in Lean ↗</a><a href="https://github.com/0thernes/erdos142-m03-m04-explicit-upper-bounds/blob/657667884bb48c924db6e81d41972fb333bad642/lean/CertsM03M04.lean">Seven block bounds ↗</a></div></div>
 <div class="panel interactive" hidden id="calculator"><label for="case">Block and progression length</label>
 <div class="row"><select id="case" aria-label="Block and progression length"></select></div>
 <div class="row"><label for="size">Interval length <i>N</i></label><input id="size" type="number" min="1" max="1000000" step="1" value="365"></div>
 <input id="scale" type="range" min="1" max="1000" value="365" aria-label="Explore lengths from 1 to 1000">
 <small>Use the number field for lengths up to 1,000,000.</small>
-<div aria-live="polite"><div class="formula" id="relation"></div><div class="big" id="answer"></div><small id="fraction"></small></div>
+<div aria-live="polite"><div class="formula" id="relation"></div><div class="big" id="answer"></div><small id="fraction"></small><small id="comparison"></small></div>
 <div class="bars"><small>Linear coefficient</small><small id="slope"></small><div class="track"><div id="bar1" class="alt"></div></div><span></span>
-<small>Finite density ceiling</small><small id="density"></small><div class="track"><div id="bar2"></div></div><span></span></div>
+<small>Block bound as a fraction of N</small><small id="density"></small><div class="track"><div id="bar2"></div></div><span></span></div>
 </div></div></section>
 <section id="topics" data-list><div class="eyebrow">03 / M01–M41</div><h2>Research questions and evidence</h2>
 <p>Each entry names the scope of a result or an unresolved question. Source links point to specific revisions. Archive links identify leads from the earlier dashboard that still need primary evidence.</p>
+<details><summary>How to check a Lean catalogue</summary><p>The v55 table lists 131 distinct Lean filenames. Its rows total 63,875 declared lines, 79 fewer than the headline. Neither count tells you which proofs compile. Check the source bytes, toolchain, theorem statements and dependencies separately. The <a href="https://github.com/0thernes/erdos142-battlespace-dashboard#check-an-atlas-catalogue-locally">local comparison tool</a> checks the table without running the supplied HTML.</p></details>
 <details><summary>Browse 14 research themes</summary><ol class="fronts">@@fronts@@</ol></details>
 <div class="tools" hidden><input type="search" aria-label="Search the 41 topics" placeholder="Try “M19”, “saturation” or “Lean”"><select data-kind aria-label="Source type"><option value="">All topics</option><option value="Study">Source linked</option><option value="Archive">Archived leads</option></select><button type="button">Reset</button><output aria-live="polite"></output></div>
 @@topics@@
@@ -118,7 +119,8 @@ const residues = [0,1,3,4,9,10,12,13];
 function ceiling(n, i) {
   if (!Number.isInteger(n) || n < 1 || n > 1000000 || !Number.isInteger(i) || !blocks[i]) return null;
   const [k,a,b] = blocks[i];
-  return {k,a,b,n,upper: Math.min(n, Math.floor(a*n/b) + b)};
+  const q = Math.floor(n/b), s = n % b;
+  return {k,a,b,n,q,s,upper:q*a+s,affine:Math.min(n,Math.floor(a*n/b)+b)};
 }
 </script>
 <script>
@@ -135,15 +137,16 @@ function paint() {
   const put = (id,text) => {byId(id).textContent=text};
   if (!row) {
     put("answer","Enter a whole number from 1 to 1,000,000.");
-    for (const id of ["relation","fraction","slope","density"]) put(id,"");
+    for (const id of ["relation","fraction","slope","density","comparison"]) put(id,"");
     for (const id of ["bar1","bar2"]) byId(id).style.width="0";
     return;
   }
-  const {k,a,b,n,upper}=row;
+  const {k,a,b,n,q,s,upper,affine}=row;
   scale.value=Math.min(n,1000);
-  put("relation",b+" r"+"₀₁₂₃₄₅₆₇₈₉"[k]+"("+n+") ≤ "+a+" × "+n+" + "+b*b);
+  put("relation","r"+"₀₁₂₃₄₅₆₇₈₉"[k]+"("+n+") ≤ "+q+" × "+a+" + "+s);
   put("answer","At most "+upper.toLocaleString("en-US")+(upper===1?" site":" sites")+"");
-  put("fraction","Interval fraction "+upper+" / "+n+" · percentages rounded");
+  put("fraction",q+(q===1?" complete block":" complete blocks")+" of "+b+" · remainder "+s);
+  put("comparison","Affine bound capped at N gives "+affine+" · percentages rounded");
   const percent = x => (100*x).toFixed(2)+"%";
   put("slope",percent(a/b));put("density",percent(upper/n));
   byId("bar1").style.width=percent(a/b);byId("bar2").style.width=percent(upper/n);

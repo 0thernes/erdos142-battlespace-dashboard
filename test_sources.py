@@ -55,6 +55,57 @@ class SourceTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "Line range"):
                     audit.inspect(audit.ROOT, None)
 
+    def test_calculator_transcription(self):
+        ref = ("0thernes", "erdos142-m03-m04-explicit-upper-bounds", "1"*40)
+        cert = ref + ("lean/CertsM03M04.lean",)
+        cover = ref + ("lean/KFreeUpperBounds.lean",)
+        rows = [[k,k-1,k] for k in range(3,10)]
+        data = "const blocks = " + json.dumps(rows) + ";"
+        files = {
+            cert: {"text": "\n".join(
+                f"theorem r{k}_{b}_upper (A : Nat → Bool) (hA : IsKFree {k} {b} A) :\n"
+                f" countIn {b} A ≤ {a} :=" for k,a,b in rows)},
+            cover: {"text": "theorem block_cover {k M B : Nat} (_hM : M > 0) "
+                     "(hBase : ∀ (A : Nat → Bool), IsKFree k M A → countIn M A ≤ B) "
+                     "(N : Nat) (A : Nat → Bool) (hA : IsKFree k N A) : "
+                     "countIn N A ≤ (N / M) * B + (N % M) :="},
+        }
+        audit.inspect_calculator(data,files)
+        for edit in (data.replace("3, 2, 3","3, 1, 3"), data+ "\n"+data):
+            with self.assertRaises(ValueError):
+                audit.inspect_calculator(edit,files)
+        files[cover]["text"] = files[cover]["text"].replace("N % M","0")
+        with self.assertRaisesRegex(ValueError,"block_cover"):
+            audit.inspect_calculator(data,files)
+
+    def test_local_catalogue(self):
+        from tempfile import TemporaryDirectory
+        from pathlib import Path
+        import audit_suite
+        raw = ("<title>2 LEAN 4 CORE KERNELS · 5 L</title>\r\n"
+               "const LEAN_SUITE_2 = [\r\n"
+               "[1,'A.lean','m03',1,'text'],\r\n"
+               "[2,'B.lean','m03',2,'text']\r\n];").encode()
+        names, facts = audit_suite.catalogue(raw)
+        self.assertEqual(facts["headline_minus_rows"],2)
+        self.assertEqual(facts["categories"],{"m03":2})
+        for before, after in [(b"B.lean",b"A.lean"),(b"[2,",b"[3,"),(b"_2 =",b"_1 ="),
+                              (b"A.lean",b"../A.lean"),(b"1,'text'",b"0,'text'")]:
+            with self.assertRaises(ValueError):
+                audit_suite.catalogue(raw.replace(before,after))
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for sub in ("other", ".lake"):
+                (root/sub).mkdir()
+            (root/"A.lean").write_bytes(b"example\n")
+            (root/".lake"/"A.lean").write_bytes(b"ignored\n")
+            self.assertEqual(audit_suite.compare(names,root),
+                             dict(missing=1,unique=1,ambiguous=0,equal_line_count=1))
+            (root/"other"/"A.lean").write_bytes(b"duplicate\n")
+            (root/"B.lean").write_bytes(b"short\n")
+            self.assertEqual(audit_suite.compare(names,root),
+                             dict(missing=0,unique=1,ambiguous=1,equal_line_count=0))
+
 
 if __name__ == "__main__":
     unittest.main()
