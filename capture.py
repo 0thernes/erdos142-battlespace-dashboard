@@ -1,11 +1,13 @@
 """Capture the public GitHub objects behind this catalogue, using gh's read permission."""
 import json
-import re
 import subprocess
 import sys
 import time
 from datetime import datetime, timezone
 from pathlib import Path
+
+
+from catalogue import in_scope
 
 
 def query(body):
@@ -34,7 +36,7 @@ def repositories():
                      'ownerAffiliations:OWNER,after:' + json.dumps(cursor) +
                      '){nodes{name isFork} pageInfo{hasNextPage endCursor}}}')["user"]["repositories"]
         for item in page["nodes"]:
-            if not item["isFork"] and re.fullmatch(r"erdos-?142-[a-z0-9-]+", item["name"]):
+            if not item["isFork"] and in_scope(item["name"]):
                 names.add(item["name"])
         if not page["pageInfo"]["hasNextPage"]:
             break

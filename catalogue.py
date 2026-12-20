@@ -8,6 +8,18 @@ import re
 import time
 
 
+COMPANIONS = frozenset({
+    "capset-4a-world-record-lean4",
+    "openai-family159-forensic-audit",
+    "sa3-h3-world-record-lean4",
+    "torus-reducible-3fibre-lrat-lean4",
+})
+
+
+def in_scope(name):
+    return name in COMPANIONS or bool(re.fullmatch(r"erdos-?142-[a-z0-9-]+", name))
+
+
 def git_tree(path, oid):
     proc = subprocess.run(["git", "--no-optional-locks", "--no-replace-objects",
         "-C", str(path), "ls-tree", "-rz", oid], stdout=subprocess.PIPE, stderr=subprocess.PIPE)
@@ -69,7 +81,7 @@ def collect(observations, paths, cache):
     for i, row in enumerate(observations["repositories"],1):
         oid=row["commit"]
         name=row["name"]
-        if not re.fullmatch("[a-f0-9]{40}",oid) or not re.fullmatch(r"erdos-?142-[a-z0-9-]+",name):
+        if not re.fullmatch("[a-f0-9]{40}",oid) or not in_scope(name):
             raise ValueError("Invalid GitHub revision or repository name")
         if name in index:
             raise ValueError("Duplicate repository")

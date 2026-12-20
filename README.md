@@ -52,7 +52,7 @@ A catalogue can list 131 filenames without supplying any Lean source. In the v55
 
 With an authenticated GitHub CLI, run `python -B catalogue.py --check` to request each pinned Git tree again. The command rejects truncated responses. Paths and Git blob IDs are sorted by path. For each ordinary file, the digest consumes the lowercase blob ID, a tab, the UTF-8 path and a zero byte. [inventory.json](inventory.json) records the resulting SHA-256 values. On a push to main, CI also requests the pinned trees with read-only access. This tests tree identity, excluding submodule contents, symlinks and file-mode changes. It does not verify LFS payloads, release archives, file semantics or the authorship of each object.
 
-The catalogue includes public non-forks owned by 0thernes with names matching `erdos-?142-[a-z0-9-]+`. Search coverage is date-specific. It excludes related projects with different names, private repositories and upstream forks. The dashboard's own row describes its revision at capture time. It cannot cite a commit containing its own hash.
+The catalogue includes public non-forks owned by 0thernes with names matching `erdos-?142-[a-z0-9-]+`. Search coverage is date-specific. It also tracks four public companions listed in `catalogue.COMPANIONS`. These cover the cap-set constant, the Family 159 statement audit, third-round Sherali–Adams and the torus LRAT certificates. Private repositories, forks and other names are excluded. The capture, file inventory and renderer share one rule. A build fails if any companion disappears from both the observations and the inventory. The dashboard's own row describes its revision at capture time. It cannot cite a commit containing its own hash.
 
 ### Refresh for another edition
 

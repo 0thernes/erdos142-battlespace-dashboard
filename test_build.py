@@ -66,6 +66,16 @@ class TestPage(unittest.TestCase):
             self.assertNotIn(text,html)
         self.assertIn("aN + b²", html)
 
+    def test_companion_coverage(self):
+        self.assertEqual(len(catalogue.COMPANIONS), 4)
+        self.assertTrue(all(catalogue.in_scope(name) for name in catalogue.COMPANIONS))
+        self.assertFalse(catalogue.in_scope("capset-4a-world-record-lean4/../other"))
+        self.assertFalse(catalogue.in_scope("optimizationproblems"))
+        name = "openai-family159-forensic-audit"
+        self.inv.pop(name)
+        self.obs["repositories"] = [r for r in self.obs["repositories"] if r["name"] != name]
+        self.reject()
+
     def test_repository_missing(self):
         self.inv.pop(next(iter(self.inv)))
         self.reject()

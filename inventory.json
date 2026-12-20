@@ -1,4 +1,17 @@
 {
+  "capset-4a-world-record-lean4": {
+    "commit": "8d503b90eddaecda2dce8203340e487bfc24d733",
+    "files": 97,
+    "inventory": "5fc2d10cafad34a40e5ac28620546a9e98c867a8c88a0a19d10183c35e95a8f5",
+    "groups": {
+      "Lean": 10,
+      "TeX": 1,
+      "PDF": 2,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
   "erdos-142-100-new-frontier-discoveries": {
     "commit": "37a2219792e21e08a66ad27ff0e4e9c71a1351f4",
     "files": 80,
@@ -13,9 +26,9 @@
     }
   },
   "erdos-142-all-order-lasserre": {
-    "commit": "82e10eca3ece96332abd2e874c75cc6bfbad21e6",
+    "commit": "4c7f9c650db745ead2881513ac53db84c21f9e34",
     "files": 58,
-    "inventory": "4176d51241411521f37d8f489d7eb0aaf72088429f5e24ba38a82399cc5e7b0a",
+    "inventory": "e49ed4c9b153d60be3d2b8dec95389aadc1cb3b66abc1224df82507f10722437",
     "groups": {
       "Lean": 17,
       "TeX": 1,
@@ -39,35 +52,35 @@
     }
   },
   "erdos-142-atlas": {
-    "commit": "55655b6043c30f43c7b4a5a8e28aee6657dfcd1e",
-    "files": 6320,
-    "inventory": "88c2da925ce99aee11d7130698abfc25fb656fa900fcc90780f6be7d3e2e19f6",
+    "commit": "7e15fbaf11f65d5cd2e5de180e555d4f7bde500e",
+    "files": 6330,
+    "inventory": "a0107bf76d42743717acc0eaa193a827c71d24502919a1bc6318ea691cec1c67",
     "groups": {
-      "Lean": 1419,
-      "TeX": 207,
-      "PDF": 215,
-      "Workflows": 20,
+      "Lean": 1421,
+      "TeX": 208,
+      "PDF": 216,
+      "Workflows": 22,
       "Citation": 1,
       "Checksums": 119
     }
   },
   "erdos-142-beal-order3-jet-windows": {
-    "commit": "9da0e5062b89d5c33b458b3ad73bc5e037799666",
-    "files": 48,
-    "inventory": "1b6f956ef5c49e13a1ec03047936b575e3b7f537e38b06494e365a7eece6c3c3",
+    "commit": "70b3e6b2bc35470ca910ad3ca6cc27be66d9068b",
+    "files": 52,
+    "inventory": "8b69c78b1ceef2ebe9af464dedef277f15aed96a98f3dc196156a5ef9e7a9ce9",
     "groups": {
       "Lean": 13,
       "TeX": 1,
       "PDF": 2,
-      "Workflows": 1,
+      "Workflows": 2,
       "Citation": 1,
-      "Checksums": 1
+      "Checksums": 2
     }
   },
   "erdos-142-behrend-4c-multitier": {
-    "commit": "d1b90a8fb9bee7859644344455dcf3c806fe2e2b",
-    "files": 54,
-    "inventory": "616d0148b85f75caff2b26b8fb6ca2aa40ec3dfe9b9aac188ee3f00b91e923e4",
+    "commit": "e5c32be5337c799dcf6d4ebc3a972e10738d7684",
+    "files": 56,
+    "inventory": "060a933fb83075a4aec9a8311ad32fef21121b83e88e4d55c47136a42dbcc752",
     "groups": {
       "Lean": 11,
       "TeX": 1,
@@ -117,9 +130,9 @@
     }
   },
   "erdos-142-bose-fermi-tensor-frontiers": {
-    "commit": "297d5d3078dbef401d1d7b2925614596373598e4",
-    "files": 69,
-    "inventory": "a963f816f2e646121ca5d7da74dc09102719cfd07b5a8ae6e5efcfec2deda567",
+    "commit": "cf8d6068aac5649aa7c1be3c1561de0c3292ade1",
+    "files": 70,
+    "inventory": "4bc11f2262947b8a824e94891bb93197602ac7f0670915549e378e9ab1767a7d",
     "groups": {
       "Lean": 21,
       "TeX": 3,
@@ -130,9 +143,9 @@
     }
   },
   "erdos-142-capset-deg6-unconditional-closure": {
-    "commit": "623a212bb146ff8b5e0284c12e366c2fc412c834",
-    "files": 43,
-    "inventory": "1536642ee32946aca18721c54a73478c3e3a9b448b2820c54a3aa1d49c79b85e",
+    "commit": "f8197a5a3e77195ac7227a78f19f0438bf033ca8",
+    "files": 45,
+    "inventory": "3baa4848dc72ae4da1fad99ae9d9124c9091a75be311d7ba337bbc707e369275",
     "groups": {
       "Lean": 12,
       "TeX": 1,
@@ -143,9 +156,9 @@
     }
   },
   "erdos-142-cyclotomic-spectral-cascade": {
-    "commit": "f7566aba5be0e193e1c9aab2626d0caa4a7fde41",
+    "commit": "983cf75e9ef830b17c9b56e46630a362f0bc26ba",
     "files": 45,
-    "inventory": "4b0ad1a4fbed487bd5aef93f53916b9a5b2dc400f9f0e5a855f10c5717f6c28b",
+    "inventory": "70cb1c8c5e74586a5e555f88cde607de1e4462e4cf4df2792bcc2147b8c938b5",
     "groups": {
       "Lean": 16,
       "TeX": 1,
@@ -182,22 +195,22 @@
     }
   },
   "erdos-142-frontier-dossier": {
-    "commit": "c01eed432b6166cc55418f85b37cfc712ab79c68",
-    "files": 2317,
-    "inventory": "e8ef11a3552ef6cb544ecb7078c72d3d8f842815efe3986481e345d5e091578c",
+    "commit": "ad171a848e04c71a52791ee2251111ba9c92edaa",
+    "files": 2322,
+    "inventory": "6e602508cff80ce5918a2f583805f07f9bd9697b85b28fb583384a130f2426ea",
     "groups": {
-      "Lean": 647,
+      "Lean": 651,
       "TeX": 158,
       "PDF": 146,
-      "Workflows": 21,
+      "Workflows": 22,
       "Citation": 1,
       "Checksums": 80
     }
   },
   "erdos-142-gameproof-oscillation": {
-    "commit": "df34d8be5b9ee025fc3d558487f7990705df8101",
+    "commit": "175e6016d014470d7cb23b883901947e87299abc",
     "files": 50,
-    "inventory": "6e325b4b5288fca6f8a7421a0ec0f340ddcda43df976769bbb6a00986f685b68",
+    "inventory": "88f57a9ab979ec445f3d442ff2278c72c865c802fa59d4eef68983ef44f134d0",
     "groups": {
       "Lean": 10,
       "TeX": 1,
@@ -221,11 +234,11 @@
     }
   },
   "erdos-142-mb5-minimax-lean4": {
-    "commit": "c4be5327f2dc98299561422ba8d99c09c974cfb9",
-    "files": 49,
-    "inventory": "e2b49ae293845a5ad3d5eddd195d3cb081bf88ce16263f28ac5f2da7549acfd1",
+    "commit": "ec20ccde8e7052d34feccf4ec3bc160f26618bf1",
+    "files": 52,
+    "inventory": "b11676f8bb633f10e0a5811dbbe21793d916b6160208a94bc2b67b04820fb524",
     "groups": {
-      "Lean": 26,
+      "Lean": 27,
       "TeX": 2,
       "PDF": 2,
       "Workflows": 2,
@@ -273,9 +286,9 @@
     }
   },
   "erdos-142-state-of-the-frontier": {
-    "commit": "33b9c59a35a79ae4bd10b6258c11d480e461ac0c",
+    "commit": "e966859b6abdcd319025be656a8782024844f0f4",
     "files": 238,
-    "inventory": "dd08ef46bcd449dc526f93f4ad69d31b9f8c56e707280f79e9adbcbd46b1bbaf",
+    "inventory": "28f95a576235f077a222d48ba563e5db37820853568bd43bc442e224c076561f",
     "groups": {
       "Lean": 3,
       "TeX": 3,
@@ -286,9 +299,9 @@
     }
   },
   "erdos-142-ten-frontiers": {
-    "commit": "b5d43fe9674b47df428aa7562fffa48866d8f4c7",
+    "commit": "1a3b6c8f8695abb476157c41c2264d76d272a775",
     "files": 63,
-    "inventory": "e91a3afa278b14ac53b9a736c50c3c482b96c4e6c3a4ceaf3c1ac5ecdb97f040",
+    "inventory": "0b37ac767bde24c08e80eabfc49be7ced976e72ab710c15ddfdafe4cda66c17d",
     "groups": {
       "Lean": 31,
       "TeX": 2,
@@ -325,22 +338,22 @@
     }
   },
   "erdos-142-uniform-prefix-k3-wall": {
-    "commit": "70ee83a33e65d4e85f57965274445c384769feef",
-    "files": 19,
-    "inventory": "00c62af35161fbd4a391de49efeb865737dd117c6f78c8bffd8b8f00799209ec",
+    "commit": "88ec17a8d90d60f120edc0e23eafaa9aac3b3557",
+    "files": 23,
+    "inventory": "d70c618667caa0cce4ec203aa07e05681684bebc559a67ba2bf46c6d2f31e5fc",
     "groups": {
-      "Lean": 4,
-      "TeX": 0,
-      "PDF": 0,
+      "Lean": 5,
+      "TeX": 1,
+      "PDF": 1,
       "Workflows": 2,
       "Citation": 1,
       "Checksums": 1
     }
   },
   "erdos-142-vandermonde-cyclotomic-and-atg-barriers": {
-    "commit": "e56ee3cfc190b6de0285f91f9fd31d302dd84fb4",
-    "files": 82,
-    "inventory": "1a457a8f2ef634392285a454998814a72fc5928862c4fa5fef2be05537fb48bf",
+    "commit": "7d585acf72410ea95e95591f4e93d46b19cd9ddf",
+    "files": 84,
+    "inventory": "4bf51f79c52dfe5f5d67e22417c1c93262ca980adcb124f08794aa26004d70ad",
     "groups": {
       "Lean": 13,
       "TeX": 1,
@@ -364,9 +377,9 @@
     }
   },
   "erdos142-battlespace-dashboard": {
-    "commit": "8c93549eb8f458a0989f9c961d0089c04974bd60",
-    "files": 20,
-    "inventory": "671af0fa084890c86df4f545835930679886ea44aed42dd4e161fe7a9670cfce",
+    "commit": "687ce153e5df0d68acb2b6330f7059fa129a4a3a",
+    "files": 21,
+    "inventory": "6580155c5fb6b4ab25fba3d80fdf25bcff367d62dbd64949d978883a3125f80e",
     "groups": {
       "Lean": 0,
       "TeX": 0,
@@ -377,26 +390,26 @@
     }
   },
   "erdos142-behrend-4c-record": {
-    "commit": "f6d55a16d887aca3a54198cb7f7f6280ad0ef89a",
-    "files": 33,
-    "inventory": "2f1865c6a8dde09f977f5d8bc09aac4fc52120c9567129019a910710d8493be7",
+    "commit": "645473bc97a9da0b062d89c70189904634086ece",
+    "files": 39,
+    "inventory": "e3f30d12396084d4af38cc7131fe2fc0e5b21fc9b1459d18a904502c7c62a538",
     "groups": {
-      "Lean": 8,
-      "TeX": 1,
-      "PDF": 1,
+      "Lean": 9,
+      "TeX": 2,
+      "PDF": 2,
       "Workflows": 1,
       "Citation": 1,
       "Checksums": 1
     }
   },
   "erdos142-behrend4c-record-torus": {
-    "commit": "bcdba9a2a325d54477330132b9337cfe1e90de1b",
-    "files": 37,
-    "inventory": "c927ea206b5e18071ccbcbc7ae3befbcc26636b4af62e49f5282044e15697454",
+    "commit": "b075f085b7441a6b773d739abe3381ea9c98a90a",
+    "files": 39,
+    "inventory": "f491348fb43a625242df43103c1eac717a38627f80a2a381b94a1354ed9a48bb",
     "groups": {
-      "Lean": 8,
+      "Lean": 9,
       "TeX": 1,
-      "PDF": 1,
+      "PDF": 2,
       "Workflows": 1,
       "Citation": 1,
       "Checksums": 1
@@ -416,9 +429,9 @@
     }
   },
   "erdos142-boundeddiff-primorial-lean4": {
-    "commit": "1d80e349bf2fe82a56aa5fd86e21d0f9ea78fddd",
-    "files": 48,
-    "inventory": "eed072a31a568ce457e31e1125a28c93e8b1ed6a005e83d38b22cc1977757ac2",
+    "commit": "ecb15e490e4553602b7cc01deb9eca05c1f68507",
+    "files": 50,
+    "inventory": "d09f6a822d91d74e01c0293d08cd46f0dafb8a028387367315b52e2de22fbfc9",
     "groups": {
       "Lean": 8,
       "TeX": 1,
@@ -442,29 +455,29 @@
     }
   },
   "erdos142-composite-sqrt-exchange": {
-    "commit": "e8f4f455a449610292dc1be7110e5e7819506755",
-    "files": 32,
-    "inventory": "320fcee3ca0362a7a222b455ae3a58a7b9c614ad27e3c10b8d46e3cf23f10789",
+    "commit": "e4303278e79ee62b8dfe091d171c0e618acdeddc",
+    "files": 33,
+    "inventory": "ae60d35d316882a28edb1bea7368105e8f51d7120b58166fcc120ef3a4986273",
     "groups": {
       "Lean": 6,
       "TeX": 1,
       "PDF": 1,
       "Workflows": 1,
       "Citation": 1,
-      "Checksums": 1
+      "Checksums": 2
     }
   },
   "erdos142-cyclic-rigidity-degree5": {
-    "commit": "a094db6621cba1ebabb63bdefe5009bacfe1679e",
-    "files": 32,
-    "inventory": "2074b86e7537898da7b253904db3ce44dcc3fb02576d9b84ed1d1bf6aec07ac5",
+    "commit": "b14b5aef524471fda42ceab2fa60bafae29d97d3",
+    "files": 33,
+    "inventory": "d1624d9f645965a8975d643d25af35f778590b4c0091c8a089f6fb4160d7ab0e",
     "groups": {
       "Lean": 6,
       "TeX": 1,
       "PDF": 1,
       "Workflows": 1,
       "Citation": 1,
-      "Checksums": 1
+      "Checksums": 2
     }
   },
   "erdos142-dyadic-split-slope-decoupling": {
@@ -481,9 +494,9 @@
     }
   },
   "erdos142-ellenberg-gijswijt-lean4": {
-    "commit": "1e53927deaa4d7084cdc91ad107a5306ced20259",
-    "files": 39,
-    "inventory": "91e2bd67286b582da9e63d784be2b4642032d431885aa8052599629911548d91",
+    "commit": "71d50ee37dd47a9dca44c26571d0dc41fc5963ff",
+    "files": 41,
+    "inventory": "66b9975bb2ea46dd013267aee58821df1e9d1d4bf742a4548dbd29c584d69efa",
     "groups": {
       "Lean": 10,
       "TeX": 1,
@@ -494,68 +507,68 @@
     }
   },
   "erdos142-erdos160-upper-direct4ap": {
-    "commit": "1330c4c7952cf0501808457492aa514f5d0b4e10",
-    "files": 48,
-    "inventory": "7148c77293f3962667cf1bb575a3e96d7c889e4178d964d9f2032b95af983bd6",
+    "commit": "1f04550f03996f35bb7157eeead2a8c8041ce66f",
+    "files": 54,
+    "inventory": "f14e583f42171fcc0cb31d7c95eb7d146406e45dc842282307bdd02be3e26678",
     "groups": {
-      "Lean": 6,
-      "TeX": 1,
-      "PDF": 1,
+      "Lean": 8,
+      "TeX": 2,
+      "PDF": 2,
       "Workflows": 1,
       "Citation": 1,
       "Checksums": 1
     }
   },
   "erdos142-erratum-e35-audits-lean4": {
-    "commit": "e7b19a97320f6ce9f97e21632e74e9e620c44843",
-    "files": 34,
-    "inventory": "3e04563243c3be440ca88eb66e63df9eea2bd58b6405720c0b90bb58e57e0edc",
+    "commit": "cd1d51e44f58beb369e6a9bff7e5cfd8599d3a0e",
+    "files": 37,
+    "inventory": "9ee6c541ca882ce205791a3735c49c12d68e8a1ec5e7694ca3d6ae1b31005f8c",
     "groups": {
       "Lean": 5,
       "TeX": 1,
       "PDF": 2,
       "Workflows": 2,
       "Citation": 1,
-      "Checksums": 1
+      "Checksums": 2
     }
   },
   "erdos142-exact-renyi-entanglement": {
-    "commit": "53284809a1ef24f88f77af17c3a5502e19c7783e",
-    "files": 33,
-    "inventory": "c3b193f19140e69801b6d3cfd5603f299c117f5cb12b8ec5e90b2e51664a5f7f",
+    "commit": "387767fb6709b4c9969f13415c0bac3cbd2f31ed",
+    "files": 34,
+    "inventory": "4adf1258cb736ab4330a8870afdb8695f86849df86fa66458b454327a0a06c4b",
     "groups": {
       "Lean": 7,
       "TeX": 1,
       "PDF": 1,
       "Workflows": 1,
       "Citation": 1,
-      "Checksums": 1
+      "Checksums": 2
     }
   },
   "erdos142-formal-spec-oscillation-lean4": {
-    "commit": "922480d1a5c06d23b64f5a7ab6407c8626a1d9c4",
-    "files": 35,
-    "inventory": "d7f777d222ba81eaa65d7562f611d1e223b4029e56b3cce41ce1efa29f298fb1",
+    "commit": "686b278441dc8ac5b354a91e06b53386f3607ba2",
+    "files": 38,
+    "inventory": "f235e70b098e3c1b8a58273c808e3fabf106b670c53487d5f67024a59b9e0636",
     "groups": {
       "Lean": 7,
       "TeX": 1,
       "PDF": 2,
       "Workflows": 2,
       "Citation": 1,
-      "Checksums": 1
+      "Checksums": 2
     }
   },
   "erdos142-ising-sign-terwilliger": {
-    "commit": "25eaff5ac8c7a589ec2a0244ca4c5e38181fa416",
-    "files": 32,
-    "inventory": "30db63f74c00c7e26a97c155c0b51980582cc62ba9cd70e61ddf446009660e4c",
+    "commit": "f85bf060470711e2ad5e66feb1ccb5579f10f745",
+    "files": 33,
+    "inventory": "792eb21d7986e08a70ca48171e3f8b56667b42ed1278692d8ee21af1b2a7c9f2",
     "groups": {
       "Lean": 6,
       "TeX": 1,
       "PDF": 1,
       "Workflows": 1,
       "Citation": 1,
-      "Checksums": 1
+      "Checksums": 2
     }
   },
   "erdos142-logconcavity-leeyang-sector": {
@@ -572,13 +585,13 @@
     }
   },
   "erdos142-m03-m04-explicit-upper-bounds": {
-    "commit": "657667884bb48c924db6e81d41972fb333bad642",
-    "files": 14,
-    "inventory": "50af70d1c0cdcf3b057abf415bf29dd907e55986f687a75090ab622ba464c42a",
+    "commit": "b2c0baee7478a9abae935f943d59fc656a7a745c",
+    "files": 21,
+    "inventory": "2595127cfe16f505884b3c39f459c48a8bdb3fed5caf4c602fe43f37f2854cb6",
     "groups": {
-      "Lean": 4,
-      "TeX": 0,
-      "PDF": 0,
+      "Lean": 6,
+      "TeX": 1,
+      "PDF": 1,
       "Workflows": 1,
       "Citation": 1,
       "Checksums": 1
@@ -598,22 +611,22 @@
     }
   },
   "erdos142-morq71-counting-bridge": {
-    "commit": "0aee22799562c3feff332ddbabb81bc176cb2b6b",
-    "files": 25,
-    "inventory": "580e07efcc31c42c6fabf071abb0bae898b51ab76df62c287f39c953f45d3a4c",
+    "commit": "2cb054dbd97754178caeadd27e1d9387d0e9d99a",
+    "files": 26,
+    "inventory": "08b2db09d8ffbf6a0a9b66acf536136fa6c6fad0dcfea791c2fe79979a34d15d",
     "groups": {
       "Lean": 4,
       "TeX": 1,
       "PDF": 1,
       "Workflows": 1,
       "Citation": 1,
-      "Checksums": 1
+      "Checksums": 2
     }
   },
   "erdos142-mrst-all-prime": {
-    "commit": "f496076d198637ec41c3f5f8b48aeb3c065f3357",
-    "files": 58,
-    "inventory": "9fc39a13c25ffbd809fc22ad27499991e40123838f817ef9be93b0452ebef2d7",
+    "commit": "feb2bdc3b1664deb9de708cdd44412afe021eae9",
+    "files": 59,
+    "inventory": "9cac777d822917e7f11250bcdb8463585d39f6bca7877d9c35fadae133203233",
     "groups": {
       "Lean": 12,
       "TeX": 1,
@@ -624,9 +637,9 @@
     }
   },
   "erdos142-multistate-k4-k5-towers": {
-    "commit": "f68210c1d0ec574a12911611668ba261122c83a2",
+    "commit": "34790b775edc2d50d6bc964dae2047f432727fb9",
     "files": 40,
-    "inventory": "3c3df9424d3d2e578685217813462ad39c8cb9c03a463477dfa6b8055face024",
+    "inventory": "c5d05ab6dfa24a8fb3dca5111f53f5e640238c4fa32c595998c3ffb97be8239a",
     "groups": {
       "Lean": 9,
       "TeX": 1,
@@ -637,9 +650,9 @@
     }
   },
   "erdos142-nilpotent-slice-rank-eg": {
-    "commit": "26f18aa7ae23cd5576eda9f2f85a84908d1af149",
-    "files": 39,
-    "inventory": "2ec0a63a0191710c035f946ad8f8dd549cc0b8ac9064e18a39e5cca1c7d70c5c",
+    "commit": "05399229e214a6f151ca370da40e94fc0a3eacbc",
+    "files": 41,
+    "inventory": "2576293b61f12e98165a600ba9117c2f994a18a65c242ea82c766a2a0d22c9d4",
     "groups": {
       "Lean": 12,
       "TeX": 1,
@@ -715,13 +728,13 @@
     }
   },
   "erdos142-row-memory-behrend-2505332611": {
-    "commit": "fc7a699779b954944b897a10d015cd0a5f6be047",
-    "files": 71,
-    "inventory": "e6454512ad41e3ae93e49dffce1bdd24618a60cedb9071425ce7caa5677d75e2",
+    "commit": "0a2d9d7ec136dc2c61569194619bddd549a54978",
+    "files": 74,
+    "inventory": "52078ac704723dd16ae41e7bf10807bc80e56c74f5fc88c97157a5b43e0e67f5",
     "groups": {
-      "Lean": 40,
-      "TeX": 1,
-      "PDF": 1,
+      "Lean": 41,
+      "TeX": 2,
+      "PDF": 2,
       "Workflows": 2,
       "Citation": 1,
       "Checksums": 1
@@ -741,22 +754,22 @@
     }
   },
   "erdos142-sarkozy-4b-record": {
-    "commit": "0e6c61cf8f56ee922e316247363ef10361703af7",
-    "files": 19,
-    "inventory": "7c03e2723ddcce0770abc58bc8cb7101640481ec3469cc8d74a5a5d2ba9f9ee4",
+    "commit": "01519d6bc819cf4a685f29c2a6bf209a93997a7b",
+    "files": 21,
+    "inventory": "3dd35871e5bfcaf3daeadffdf6387e4417294bd7bd30eaab5f6554ec82d2f379",
     "groups": {
       "Lean": 3,
-      "TeX": 1,
-      "PDF": 0,
+      "TeX": 2,
+      "PDF": 1,
       "Workflows": 1,
       "Citation": 1,
       "Checksums": 1
     }
   },
   "erdos142-sherali-adams-hierarchy": {
-    "commit": "ca7d34a5359994325f98c678741ad79761cf8664",
-    "files": 60,
-    "inventory": "9ff851ec2b3925c2cb43e888d0291fe3bbcaca7b198cae0ce62b4b6c68033aba",
+    "commit": "73f90c8577484a9fd1a06ea4d1b979c37391d84a",
+    "files": 62,
+    "inventory": "ed2097369579c1214b6d1e4605ce2b83585616b37a66961d721df8fa825ab98e",
     "groups": {
       "Lean": 7,
       "TeX": 1,
@@ -845,9 +858,9 @@
     }
   },
   "erdos142-torus-3fibre-m73-4d": {
-    "commit": "f5d90461d184822926c50f34bfee71e73cfa7d3d",
+    "commit": "0efc75de73766773c7107fe58e00b6c9643b3fed",
     "files": 39,
-    "inventory": "d0e2609502bba7b371d81b8b7080341dcec74ce9ee112a019ea43e1c5c409492",
+    "inventory": "108fa4f278f380f5f5fab6ced6c72cf273be7af7d355e4738177c2a131e39c37",
     "groups": {
       "Lean": 8,
       "TeX": 1,
@@ -884,9 +897,9 @@
     }
   },
   "erdos142-ut4f3-renyi64-frontier": {
-    "commit": "24cd0942fd79971231f8f9ee34cf13573093ab4b",
+    "commit": "72fe435106bce4a6fc6ac12329a9cdec36952917",
     "files": 40,
-    "inventory": "2de574287c819f4b03205573ad459ca0d89c237810728bc083b376cf236909ba",
+    "inventory": "d53b57097d2b3f7a28595645a8502f60e3089bc0e5d0cb9f2b2b3a661c18ace2",
     "groups": {
       "Lean": 9,
       "TeX": 1,
@@ -907,6 +920,45 @@
       "Workflows": 1,
       "Citation": 1,
       "Checksums": 1
+    }
+  },
+  "openai-family159-forensic-audit": {
+    "commit": "a8f4902eac83186ab174692eb96d4ad922983853",
+    "files": 24,
+    "inventory": "b565700f771ad29111438dadc2b828f862d370707f4504c2902210b009b15114",
+    "groups": {
+      "Lean": 0,
+      "TeX": 1,
+      "PDF": 2,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
+  "sa3-h3-world-record-lean4": {
+    "commit": "eeef7a6f1018506391b1ba456a9a6e2a16aaaaf5",
+    "files": 56,
+    "inventory": "14b3247372d5fce755e56cbc2b7e8c6dca6ca008d89df3d74e68e6d3dbe795bf",
+    "groups": {
+      "Lean": 7,
+      "TeX": 1,
+      "PDF": 2,
+      "Workflows": 2,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
+  "torus-reducible-3fibre-lrat-lean4": {
+    "commit": "494f5ff9290b83f893b4fba88816b03fa16c4c93",
+    "files": 55,
+    "inventory": "08c953941c7c38d130b89375a595138092d771e97f38e1bf4874181f54a83528",
+    "groups": {
+      "Lean": 6,
+      "TeX": 1,
+      "PDF": 2,
+      "Workflows": 3,
+      "Citation": 1,
+      "Checksums": 2
     }
   }
 }

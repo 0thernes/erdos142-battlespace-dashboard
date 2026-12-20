@@ -8,6 +8,8 @@ from html import escape
 from pathlib import Path
 from urllib.parse import urlparse, quote
 
+from catalogue import COMPANIONS, in_scope
+
 ROOT = Path(__file__).resolve().parent
 HISTORY = "79d31c73134c53274d277fd1e3affb82ce23d9c4"
 GROUPS = ("Lean", "TeX", "PDF", "Workflows", "Citation", "Checksums")
@@ -53,7 +55,7 @@ def timestamp(value):
 
 def repo_row(repo, tree):
     name = repo["name"]
-    check(re.fullmatch("erdos-?142-[a-z0-9-]+", name), "Unexpected repository name")
+    check(in_scope(name), "Unexpected repository name")
     commit = repo["commit"]
     sha(commit)
     sha(tree["inventory"], 64)
@@ -83,7 +85,9 @@ def repo_row(repo, tree):
     check(all(type(n) is int and 0 <= n <= total for n in counts.values()), "Invalid count")
     labels = " ".join(k for k in GROUPS if counts[k])
     cells = "".join(f'<td class="num">{counts[g]:,}</td>' for g in GROUPS[:4])
-    extra = " · Archived" if repo["archived"] else ""
+    extra = " · Companion" if name in COMPANIONS else ""
+    if repo["archived"]:
+        extra += " · Archived"
     note = f'{total:,} files · {counts["Citation"]} CFF · {counts["Checksums"]} checksum lists'
     return (
         f'<tr data-row data-kind="{labels}" data-state="{status}">'
@@ -118,6 +122,7 @@ def render(snapshot, inventory, topics, template):
     check(names == sorted(set(names)) and set(names) == set(inventory), "Repository coverage mismatch")
     check({"erdos-142-atlas","erdos-142-frontier-dossier","erdos142-battlespace-dashboard"} <= set(names),
           "Missing core project")
+    check(COMPANIONS <= set(names), "Missing companion project")
     rows = "".join(repo_row(r, inventory[r["name"]]) for r in repos)
     ids = [f"M{i:02}" for i in range(1,42)]
     check([r["id"] for r in topics] == ids, "Missing, duplicated or unordered metric")
