@@ -1,6 +1,6 @@
 {
-  "started": "2026-12-20T19:29:49+00:00",
-  "captured": "2026-12-20T19:30:04+00:00",
+  "started": "2026-12-20T20:05:57+00:00",
+  "captured": "2026-12-20T20:06:09+00:00",
   "repositories": [
     {
       "name": "erdos-142-100-new-frontier-discoveries",
@@ -21,10 +21,13 @@
     {
       "name": "erdos-142-all-order-lasserre",
       "branch": "main",
-      "commit": "1d2c85f78f911673aaf2385c321f24fa713c8ac9",
-      "date": "2026-12-15T18:21:17Z",
+      "commit": "82e10eca3ece96332abd2e874c75cc6bfbad21e6",
+      "date": "2026-12-20T19:53:44Z",
       "archived": false,
-      "signature": null,
+      "signature": {
+        "isValid": true,
+        "state": "VALID"
+      },
       "checks": "SUCCESS",
       "release": {
         "tagName": "v1.0.1",
@@ -53,11 +56,11 @@
     {
       "name": "erdos-142-atlas",
       "branch": "main",
-      "commit": "3a25d2384a19d65ab5dbe3529eab4574aba89cd1",
-      "date": "2026-12-20T16:52:02Z",
+      "commit": "aeb9796e050035e9f88b5b60c7f74f7226927fe7",
+      "date": "2026-12-20T20:03:08Z",
       "archived": false,
       "signature": null,
-      "checks": "SUCCESS",
+      "checks": "FAILURE",
       "release": {
         "tagName": "v0.27.1",
         "publishedAt": "2026-12-15T15:59:21Z",
@@ -101,16 +104,16 @@
     {
       "name": "erdos-142-behrend-4c-record-v3",
       "branch": "main",
-      "commit": "2d2a4669837e660b36bf4f502f453170e09cba46",
-      "date": "2026-12-20T15:45:11Z",
+      "commit": "a92b1513a04f16136eb9276b044c3c01719f4067",
+      "date": "2026-12-20T19:55:51Z",
       "archived": false,
       "signature": null,
-      "checks": "SUCCESS",
+      "checks": "PENDING",
       "release": {
-        "tagName": "v1.0.3",
-        "publishedAt": "2026-12-17T17:59:29Z",
+        "tagName": "v1.1.0",
+        "publishedAt": "2026-12-20T19:56:48Z",
         "tagCommit": {
-          "oid": "785182aff1b6a3ab93450a113e1a50b3d26dbe70"
+          "oid": "270e310b8a7b397f4ba7473ed8d7ce598562f414"
         }
       }
     },
@@ -133,32 +136,35 @@
     {
       "name": "erdos-142-behrend-4c-world-record",
       "branch": "main",
-      "commit": "bd1c7751c3d537b6ce3bc846ca22a8060000bacf",
-      "date": "2026-12-16T08:29:38Z",
+      "commit": "52d3cfa9d90fc1fc72af65f3c2335e0ef2fe7cd3",
+      "date": "2026-12-20T19:57:12Z",
       "archived": false,
-      "signature": null,
-      "checks": "SUCCESS",
+      "signature": {
+        "isValid": true,
+        "state": "VALID"
+      },
+      "checks": "PENDING",
       "release": {
-        "tagName": "v1.0.1",
-        "publishedAt": "2026-12-16T03:47:10Z",
+        "tagName": "v1.0.2",
+        "publishedAt": "2026-12-20T20:03:16Z",
         "tagCommit": {
-          "oid": "ec3620aeea6a6c42e1538142595e5178698dcef6"
+          "oid": "52d3cfa9d90fc1fc72af65f3c2335e0ef2fe7cd3"
         }
       }
     },
     {
       "name": "erdos-142-bose-fermi-tensor-frontiers",
       "branch": "main",
-      "commit": "8cf6635e7c08eba8a17f1f25c8588dbd209980ee",
-      "date": "2026-12-17T17:34:00Z",
+      "commit": "297d5d3078dbef401d1d7b2925614596373598e4",
+      "date": "2026-12-20T19:33:26Z",
       "archived": false,
       "signature": null,
       "checks": "SUCCESS",
       "release": {
-        "tagName": "v1.0.0",
-        "publishedAt": "2026-12-16T09:24:03Z",
+        "tagName": "v1.1.0",
+        "publishedAt": "2026-12-20T19:52:14Z",
         "tagCommit": {
-          "oid": "d4e1266a28067de02cabaa0b4036a1ffa1481360"
+          "oid": "297d5d3078dbef401d1d7b2925614596373598e4"
         }
       }
     },
@@ -229,11 +235,11 @@
     {
       "name": "erdos-142-frontier-dossier",
       "branch": "main",
-      "commit": "34875620d07319e4835ff25b2aeac09ce30b5881",
-      "date": "2026-12-20T16:45:59Z",
+      "commit": "ec90e103b81a0b76060db19ce4bc8f3284308cd0",
+      "date": "2026-12-20T20:04:23Z",
       "archived": false,
       "signature": null,
-      "checks": "SUCCESS",
+      "checks": "PENDING",
       "release": {
         "tagName": "v2.7.0",
         "publishedAt": "2026-12-15T13:30:05Z",
@@ -277,11 +283,11 @@
     {
       "name": "erdos-142-mb5-minimax-lean4",
       "branch": "main",
-      "commit": "68f6b8f12f60b61eb32edda578ab5b7743fd6463",
-      "date": "2026-12-15T16:35:01Z",
+      "commit": "cb3073fc636006a5b81ddc73298c0cf1925b770d",
+      "date": "2026-12-20T20:03:16Z",
       "archived": false,
       "signature": null,
-      "checks": "SUCCESS",
+      "checks": "PENDING",
       "release": {
         "tagName": "v1.0.0",
         "publishedAt": "2026-12-16T03:47:04Z",
@@ -309,11 +315,14 @@
     {
       "name": "erdos-142-odd-cycle-infinite-family",
       "branch": "main",
-      "commit": "4e71f8681f53834cac7c442578a9ea0f291b2ea8",
-      "date": "2026-12-18T06:45:36Z",
+      "commit": "23820f8ac766a0b7acc12786d09a3b7a3bdef124",
+      "date": "2026-12-20T20:02:44Z",
       "archived": false,
-      "signature": null,
-      "checks": "SUCCESS",
+      "signature": {
+        "isValid": true,
+        "state": "VALID"
+      },
+      "checks": "PENDING",
       "release": {
         "tagName": "v1.1.0",
         "publishedAt": "2026-12-18T07:38:13Z",
@@ -341,8 +350,8 @@
     {
       "name": "erdos-142-state-of-the-frontier",
       "branch": "main",
-      "commit": "2f120e2d2397f4062cf21e336a68be47a8e47980",
-      "date": "2026-12-17T22:13:31Z",
+      "commit": "eaa335c543fc2746cf82e590d618e9f4fbe5048f",
+      "date": "2026-12-20T20:00:20Z",
       "archived": false,
       "signature": null,
       "checks": "SUCCESS",
@@ -357,11 +366,11 @@
     {
       "name": "erdos-142-ten-frontiers",
       "branch": "main",
-      "commit": "ce265995b533d25f002568636ad97c014964ac75",
-      "date": "2026-12-17T22:07:25Z",
+      "commit": "b8906684d355c428548fb4de98a0dc72a48e32a0",
+      "date": "2026-12-20T20:03:28Z",
       "archived": false,
       "signature": null,
-      "checks": "SUCCESS",
+      "checks": "PENDING",
       "release": {
         "tagName": "v1.1.1",
         "publishedAt": "2026-12-15T15:59:43Z",
@@ -405,16 +414,16 @@
     {
       "name": "erdos-142-uniform-prefix-k3-wall",
       "branch": "main",
-      "commit": "21f5a4daa4234bf19f9b8d45b2a05ca30f7a5a9a",
-      "date": "2026-12-15T16:08:11Z",
+      "commit": "70ee83a33e65d4e85f57965274445c384769feef",
+      "date": "2026-12-20T20:00:48Z",
       "archived": false,
       "signature": null,
       "checks": "SUCCESS",
       "release": {
-        "tagName": "v1.0.0",
-        "publishedAt": "2026-12-16T03:47:07Z",
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-20T19:56:52Z",
         "tagCommit": {
-          "oid": "21f5a4daa4234bf19f9b8d45b2a05ca30f7a5a9a"
+          "oid": "3488bcf9b301e83a91ee453c0c20bf38ea37ba21"
         }
       }
     },
@@ -453,21 +462,21 @@
     {
       "name": "erdos142-battlespace-dashboard",
       "branch": "main",
-      "commit": "79d31c73134c53274d277fd1e3affb82ce23d9c4",
-      "date": "2026-12-18T08:36:49Z",
+      "commit": "3ab6cbd511bc58be8c4b84db1b656a1ff99f79f4",
+      "date": "2026-12-20T19:56:47Z",
       "archived": false,
       "signature": null,
-      "checks": "SUCCESS",
+      "checks": "FAILURE",
       "release": null
     },
     {
       "name": "erdos142-behrend-4c-record",
       "branch": "main",
-      "commit": "ddf509d49c37c1edd5a45745e604007babb6fd5e",
-      "date": "2026-12-16T03:46:22Z",
+      "commit": "0dc4e7c847a776b589a55dca388dd711c57f09fb",
+      "date": "2026-12-20T19:58:11Z",
       "archived": false,
       "signature": null,
-      "checks": null,
+      "checks": "PENDING",
       "release": {
         "tagName": "v1.0.1",
         "publishedAt": "2026-12-16T03:58:06Z",
@@ -495,8 +504,8 @@
     {
       "name": "erdos142-bounded-step-periodicity",
       "branch": "main",
-      "commit": "e476d83e178a2c8e20c9d6c8d0271ec4233a8c4b",
-      "date": "2026-12-16T03:50:00Z",
+      "commit": "c3911c6d0784a55221abdd655abb37d31bdd8801",
+      "date": "2026-12-20T19:59:16Z",
       "archived": false,
       "signature": null,
       "checks": "SUCCESS",
@@ -623,8 +632,8 @@
     {
       "name": "erdos142-erratum-e35-audits-lean4",
       "branch": "main",
-      "commit": "2e3bb3f2bbff9506ec63370615e1e10d6937ba89",
-      "date": "2026-12-16T03:26:02Z",
+      "commit": "e7b19a97320f6ce9f97e21632e74e9e620c44843",
+      "date": "2026-12-20T19:55:46Z",
       "archived": false,
       "signature": null,
       "checks": "SUCCESS",
@@ -655,8 +664,8 @@
     {
       "name": "erdos142-formal-spec-oscillation-lean4",
       "branch": "main",
-      "commit": "d704b209c1b86fbf5c4e46b169bbfe1d492a4fd2",
-      "date": "2026-12-16T03:25:59Z",
+      "commit": "349a3fb128f4f90fef36552daaef7d762a438a55",
+      "date": "2026-12-20T19:55:04Z",
       "archived": false,
       "signature": null,
       "checks": "SUCCESS",
@@ -719,11 +728,11 @@
     {
       "name": "erdos142-m41-barriers-and-orbit-transfer",
       "branch": "main",
-      "commit": "2633df37006e50ab23af001421b7c08c4504fcba",
-      "date": "2026-12-18T07:20:46Z",
+      "commit": "27d60a65d449c59365727572def49a58ae8e067d",
+      "date": "2026-12-20T20:04:28Z",
       "archived": false,
       "signature": null,
-      "checks": "SUCCESS",
+      "checks": "PENDING",
       "release": {
         "tagName": "v1.0.0",
         "publishedAt": "2026-12-18T07:37:08Z",
@@ -751,16 +760,16 @@
     {
       "name": "erdos142-mrst-all-prime",
       "branch": "main",
-      "commit": "bc1decf57c303804575d6f3299f13d32f3135555",
-      "date": "2026-12-16T04:28:35Z",
+      "commit": "f496076d198637ec41c3f5f8b48aeb3c065f3357",
+      "date": "2026-12-20T20:01:02Z",
       "archived": false,
       "signature": null,
       "checks": "SUCCESS",
       "release": {
-        "tagName": "v1.0.2",
-        "publishedAt": "2026-12-16T03:47:25Z",
+        "tagName": "v1.1.0",
+        "publishedAt": "2026-12-20T20:04:25Z",
         "tagCommit": {
-          "oid": "de517e626e3163e36e77d8d168d897b5f01ec8c7"
+          "oid": "f496076d198637ec41c3f5f8b48aeb3c065f3357"
         }
       }
     },
@@ -879,11 +888,11 @@
     {
       "name": "erdos142-row-memory-behrend-2505332611",
       "branch": "main",
-      "commit": "935a6abc80b40e8382ab6f988d7acf672a24936c",
-      "date": "2026-12-18T07:05:37Z",
+      "commit": "65879c1e5abbdc1cfc2034b1787e16f172793af1",
+      "date": "2026-12-20T20:03:46Z",
       "archived": false,
       "signature": null,
-      "checks": "FAILURE",
+      "checks": "PENDING",
       "release": null
     },
     {
@@ -937,11 +946,14 @@
     {
       "name": "erdos142-signed-tower-behrend-25053376",
       "branch": "main",
-      "commit": "2bc9da75367c6d75b3a7f548fee801b3e07c3579",
-      "date": "2026-12-18T06:52:03Z",
+      "commit": "97cf6677ba443b8ee87566c002198233df365e2f",
+      "date": "2026-12-20T19:57:39Z",
       "archived": false,
-      "signature": null,
-      "checks": "SUCCESS",
+      "signature": {
+        "isValid": true,
+        "state": "VALID"
+      },
+      "checks": "PENDING",
       "release": {
         "tagName": "v1.0.0",
         "publishedAt": "2026-12-18T07:38:09Z",
@@ -1049,11 +1061,11 @@
     {
       "name": "erdos142-torus-reducibility-v3",
       "branch": "main",
-      "commit": "42040e9e849f98cf3a2a6366341924f91ea3cb2c",
-      "date": "2026-12-16T08:28:50Z",
+      "commit": "d34c464163370a0d790c84a2f84b93aca3e5c2fa",
+      "date": "2026-12-20T19:59:56Z",
       "archived": false,
       "signature": null,
-      "checks": "SUCCESS",
+      "checks": "PENDING",
       "release": {
         "tagName": "v1.1.2",
         "publishedAt": "2026-12-15T16:00:26Z",
@@ -1065,8 +1077,8 @@
     {
       "name": "erdos142-universal-cut-split-sa3",
       "branch": "main",
-      "commit": "f267d5778b378dc10f18eca9d1e214e062be088c",
-      "date": "2026-12-17T22:13:09Z",
+      "commit": "cd4f78b6db4fe3e92d9fefb94469d03ebddaf195",
+      "date": "2026-12-20T20:00:59Z",
       "archived": false,
       "signature": null,
       "checks": "SUCCESS",

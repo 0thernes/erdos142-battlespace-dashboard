@@ -146,8 +146,8 @@
   {
     "id": "M25",
     "name": "Maker–Breaker and Avoider–Enforcer games",
-    "scope": "In the five-term Maker–Breaker game, Maker can win on 32 sites even when Breaker starts. This establishes an upper bound for that threshold, with different rules for avoidance games.",
-    "url": "https://github.com/0thernes/erdos-142-mb5-minimax-lean4/blob/68f6b8f12f60b61eb32edda578ab5b7743fd6463/README.md"
+    "scope": "The corrected 32-site proof requires a legal Breaker reply whenever play continues. Maker wins against every Breaker opening. This gives an upper bound of 32, leaving the 31-site case separate. The earlier rule accepted a draw when there were no replies.",
+    "url": "https://github.com/0thernes/erdos-142-mb5-minimax-lean4/blob/cb3073fc636006a5b81ddc73298c0cf1925b770d/lean/MatchGame.lean#L65-L85"
   },
   {
     "id": "M26",
