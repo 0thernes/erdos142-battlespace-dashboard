@@ -507,9 +507,9 @@
     }
   },
   "erdos142-battlespace-dashboard": {
-    "commit": "b5252a05adbdc40d6ca28bcc22d26ace5ae835a8",
-    "files": 34,
-    "inventory": "570ec29581aa0bb9102468aebca2fe6b38360c1c515a6b07b77c8e1db33901d0",
+    "commit": "24e80a9bf2d7796f005048a8168febbff56a7e89",
+    "files": 37,
+    "inventory": "f7fb021d0edb26d51d67166e0e7442bad5cf423d4c32f08528cc78b8927ae569",
     "groups": {
       "Lean": 0,
       "TeX": 0,
