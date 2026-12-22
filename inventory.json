@@ -52,9 +52,9 @@
     }
   },
   "erdos-142-atlas": {
-    "commit": "73705c327d8d88d182e88835b924cd23b112dcee",
+    "commit": "31f4b76ecf87e831dc14c54a06a032537dd24618",
     "files": 6352,
-    "inventory": "a8336176b333794d824d89d4f1dc504e825287850ecfb95d950eab3bf2e680b2",
+    "inventory": "bcbf691ad1c9e84a2b226b2745609e2307081023a20dfc487be8f111e66d7ced",
     "groups": {
       "Lean": 1424,
       "TeX": 211,
@@ -62,6 +62,19 @@
       "Workflows": 25,
       "Citation": 1,
       "Checksums": 119
+    }
+  },
+  "erdos-142-battlespace-campaign-v57": {
+    "commit": "553551f1ac98ee1f777f0345c4d4c60b858f4491",
+    "files": 33,
+    "inventory": "724ffe6b7d49ed711c08a2ec41400ed2e104165464d0b4d5ea4d74c4b782f0e9",
+    "groups": {
+      "Lean": 14,
+      "TeX": 1,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
     }
   },
   "erdos-142-beal-order3-jet-windows": {
@@ -195,9 +208,9 @@
     }
   },
   "erdos-142-frontier-dossier": {
-    "commit": "38cbb1ed47b3b8bf928e651f740f2e38b006de76",
+    "commit": "dc15559024cc4cc422d59c03a5a27d8fab9647cf",
     "files": 2358,
-    "inventory": "7b1ff67e96bc36b2260c209671739d686f2de99fe6678fc07e9dc9c472df1955",
+    "inventory": "03bc2dd013a0849e0699d8fe96da64580781b937cc6baf132e58dbd6cefa4735",
     "groups": {
       "Lean": 668,
       "TeX": 168,
@@ -312,9 +325,9 @@
     }
   },
   "erdos-142-state-of-the-frontier": {
-    "commit": "9a625eca13382224dc5b038319e941e23277d1e1",
+    "commit": "29f1e642339c84f60dcfa7f6dd3cc9558d7c5db1",
     "files": 238,
-    "inventory": "86b86a3d579f0e866aa63c01d16351165a3a59c15523ef42ad831e670cc18c75",
+    "inventory": "f169f95d1e3aa5b8515be5d41797ad52b25b73bdd36397a178e98b007c0e7784",
     "groups": {
       "Lean": 3,
       "TeX": 3,
@@ -325,9 +338,9 @@
     }
   },
   "erdos-142-ten-frontiers": {
-    "commit": "59dbedc69dd19fdc63d3a9e36c7c3d59bd1e1cb5",
+    "commit": "cd6e06f2d6a15bbae6663cf277593d45576e866c",
     "files": 70,
-    "inventory": "f5b97ff1e38eb8de94860d11067707bfe86235cd2756ef3649cd215cc10af835",
+    "inventory": "0e7dc61e622ea7775f34270597f1ae2a8570c1829f23491da88752223cdb14c0",
     "groups": {
       "Lean": 31,
       "TeX": 2,
@@ -403,9 +416,9 @@
     }
   },
   "erdos142-battlespace-dashboard": {
-    "commit": "0d315a066423ed67542e497f95a9a2dad58cd310",
-    "files": 21,
-    "inventory": "04b06024d3614b4de93da996da93b4bcecfc9ce9c0add07232191d1911f565cf",
+    "commit": "55aa609332f8cb0ede9989bb2443c8f4d566b19e",
+    "files": 22,
+    "inventory": "37a9708684c78cb09c8575b01cc89001d25eaca4d2fc03913a88880e2fead100",
     "groups": {
       "Lean": 0,
       "TeX": 0,

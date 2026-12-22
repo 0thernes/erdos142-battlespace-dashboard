@@ -1,6 +1,6 @@
 {
-  "started": "2026-12-22T07:52:40+00:00",
-  "captured": "2026-12-22T07:52:55+00:00",
+  "started": "2026-12-22T11:45:51+00:00",
+  "captured": "2026-12-22T11:46:09+00:00",
   "repositories": [
     {
       "name": "capset-4a-world-record-lean4",
@@ -78,19 +78,32 @@
     {
       "name": "erdos-142-atlas",
       "branch": "main",
-      "commit": "73705c327d8d88d182e88835b924cd23b112dcee",
-      "date": "2026-12-21T19:06:32Z",
+      "commit": "31f4b76ecf87e831dc14c54a06a032537dd24618",
+      "date": "2026-12-22T07:56:07Z",
       "archived": false,
-      "signature": {
-        "isValid": true,
-        "state": "VALID"
-      },
+      "signature": null,
       "checks": "SUCCESS",
       "release": {
         "tagName": "v0.27.1",
         "publishedAt": "2026-12-15T15:59:21Z",
         "tagCommit": {
           "oid": "40245a946caf833a8db44f5215d552ca2c97790d"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-battlespace-campaign-v57",
+      "branch": "main",
+      "commit": "553551f1ac98ee1f777f0345c4d4c60b858f4491",
+      "date": "2026-12-22T11:37:48Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-22T11:38:07Z",
+        "tagCommit": {
+          "oid": "553551f1ac98ee1f777f0345c4d4c60b858f4491"
         }
       }
     },
@@ -278,13 +291,10 @@
     {
       "name": "erdos-142-frontier-dossier",
       "branch": "main",
-      "commit": "38cbb1ed47b3b8bf928e651f740f2e38b006de76",
-      "date": "2026-12-21T02:30:48Z",
+      "commit": "dc15559024cc4cc422d59c03a5a27d8fab9647cf",
+      "date": "2026-12-22T07:55:27Z",
       "archived": false,
-      "signature": {
-        "isValid": true,
-        "state": "VALID"
-      },
+      "signature": null,
       "checks": "SUCCESS",
       "release": {
         "tagName": "v2.7.0",
@@ -434,13 +444,10 @@
     {
       "name": "erdos-142-state-of-the-frontier",
       "branch": "main",
-      "commit": "9a625eca13382224dc5b038319e941e23277d1e1",
-      "date": "2026-12-21T19:06:36Z",
+      "commit": "29f1e642339c84f60dcfa7f6dd3cc9558d7c5db1",
+      "date": "2026-12-22T07:55:52Z",
       "archived": false,
-      "signature": {
-        "isValid": true,
-        "state": "VALID"
-      },
+      "signature": null,
       "checks": "SUCCESS",
       "release": {
         "tagName": "v1.4.0",
@@ -453,8 +460,8 @@
     {
       "name": "erdos-142-ten-frontiers",
       "branch": "main",
-      "commit": "59dbedc69dd19fdc63d3a9e36c7c3d59bd1e1cb5",
-      "date": "2026-12-21T19:17:59Z",
+      "commit": "cd6e06f2d6a15bbae6663cf277593d45576e866c",
+      "date": "2026-12-22T07:55:17Z",
       "archived": false,
       "signature": null,
       "checks": "SUCCESS",
@@ -564,8 +571,8 @@
     {
       "name": "erdos142-battlespace-dashboard",
       "branch": "main",
-      "commit": "0d315a066423ed67542e497f95a9a2dad58cd310",
-      "date": "2026-12-21T22:15:49Z",
+      "commit": "55aa609332f8cb0ede9989bb2443c8f4d566b19e",
+      "date": "2026-12-22T07:54:18Z",
       "archived": false,
       "signature": null,
       "checks": "SUCCESS",
