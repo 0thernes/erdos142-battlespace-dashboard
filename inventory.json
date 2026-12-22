@@ -246,6 +246,19 @@
       "Checksums": 1
     }
   },
+  "erdos-142-m03-shared-shift-draft": {
+    "commit": "9fe1ddeac2da6c4d1c488498a547cdbe6841b5d4",
+    "files": 30,
+    "inventory": "96ab405971a19267423cdba036f4aa5779a63b756b81c806f79bb939fc1d5887",
+    "groups": {
+      "Lean": 2,
+      "TeX": 10,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
   "erdos-142-mb5-minimax-lean4": {
     "commit": "d819798e972da27e4a399e5797e2280ccd0a6e0d",
     "files": 56,
@@ -390,9 +403,9 @@
     }
   },
   "erdos142-battlespace-dashboard": {
-    "commit": "bb74543e71060fb2e5e68ff289e6068af1e6c75f",
+    "commit": "0d315a066423ed67542e497f95a9a2dad58cd310",
     "files": 21,
-    "inventory": "630acb0add7e72e8b8d77105168399beba3c5d70ba24bbe84112788d1889a84c",
+    "inventory": "04b06024d3614b4de93da996da93b4bcecfc9ce9c0add07232191d1911f565cf",
     "groups": {
       "Lean": 0,
       "TeX": 0,

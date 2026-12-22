@@ -1,6 +1,6 @@
 {
-  "started": "2026-12-21T22:14:15+00:00",
-  "captured": "2026-12-21T22:14:30+00:00",
+  "started": "2026-12-22T07:52:40+00:00",
+  "captured": "2026-12-22T07:52:55+00:00",
   "repositories": [
     {
       "name": "capset-4a-world-record-lean4",
@@ -346,6 +346,22 @@
       }
     },
     {
+      "name": "erdos-142-m03-shared-shift-draft",
+      "branch": "main",
+      "commit": "9fe1ddeac2da6c4d1c488498a547cdbe6841b5d4",
+      "date": "2026-12-22T07:51:27Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-22T07:51:37Z",
+        "tagCommit": {
+          "oid": "9fe1ddeac2da6c4d1c488498a547cdbe6841b5d4"
+        }
+      }
+    },
+    {
       "name": "erdos-142-mb5-minimax-lean4",
       "branch": "main",
       "commit": "d819798e972da27e4a399e5797e2280ccd0a6e0d",
@@ -548,8 +564,8 @@
     {
       "name": "erdos142-battlespace-dashboard",
       "branch": "main",
-      "commit": "bb74543e71060fb2e5e68ff289e6068af1e6c75f",
-      "date": "2026-12-20T20:46:53Z",
+      "commit": "0d315a066423ed67542e497f95a9a2dad58cd310",
+      "date": "2026-12-21T22:15:49Z",
       "archived": false,
       "signature": null,
       "checks": "SUCCESS",

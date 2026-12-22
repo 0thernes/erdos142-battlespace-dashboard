@@ -57,7 +57,7 @@ class TestPage(unittest.TestCase):
             if href.startswith("#"):
                 self.assertIn(href[1:],tree.names)
             elif not href.startswith("https://"):
-                self.assertIn(href,("observations.json","inventory.json","topics.json","SHA256SUMS"))
+                self.assertIn(href,("observations.json","inventory.json","topics.json","SHA256SUMS","atlas-v56.html"))
         for n in range(1,42):
             self.assertIn(f"M{n:02}",tree.names)
         for r in self.obs["repositories"]:
