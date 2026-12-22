@@ -78,9 +78,9 @@
     }
   },
   "erdos-142-battlespace-campaign-v58": {
-    "commit": "0f76ebce623d68af118dd46e81b27072674807cb",
+    "commit": "5f8967e41e06577e17cb41ae47f78352d73705e1",
     "files": 25,
-    "inventory": "0aaeca5c2d4eac95c6b67283005988786c43bcda8c1378c56faa79fae706ffee",
+    "inventory": "2c15ddfeccbcb9bc93dbc9907b517a82bee2da67d5712c06e39de24391fa6cbc",
     "groups": {
       "Lean": 9,
       "TeX": 1,
@@ -96,6 +96,58 @@
     "inventory": "282aa04b4c6580683c0620d51f9a8e9ffc33f0364f121b927462c0e8146b4f5b",
     "groups": {
       "Lean": 9,
+      "TeX": 1,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
+  "erdos-142-battlespace-campaign-v60": {
+    "commit": "b53271063634ad2e8f72dc31a79bada11b360acc",
+    "files": 30,
+    "inventory": "d7b6b7c3f230f77d95ad46d35d2ec56e0d98224da61fb308241c6c2ce5244eb3",
+    "groups": {
+      "Lean": 10,
+      "TeX": 1,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 0,
+      "Checksums": 1
+    }
+  },
+  "erdos-142-battlespace-campaign-v61": {
+    "commit": "8de3ba5f9e200a4d14cecd888e2f7d0af29c6542",
+    "files": 33,
+    "inventory": "3f6dd136a1d1fdb93e7e1fdf6172beaba288adc297e5eb682b9bd849a7de7b64",
+    "groups": {
+      "Lean": 9,
+      "TeX": 1,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
+  "erdos-142-battlespace-campaign-v62": {
+    "commit": "fb7fc12e58a89fba58bbd555427f44552eb534ba",
+    "files": 30,
+    "inventory": "37204338aec3b9f99947fc49ad9cf42bf1f5066c597f1f314ea7382974a241dd",
+    "groups": {
+      "Lean": 9,
+      "TeX": 1,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
+  "erdos-142-battlespace-campaign-v63": {
+    "commit": "e717b0c9ce7f1e0270dfe059aad96e52bedf9343",
+    "files": 38,
+    "inventory": "94c82bb9f7cf18d017f5deecc588745c050d15b70171607cce31fa423ed5e51f",
+    "groups": {
+      "Lean": 13,
       "TeX": 1,
       "PDF": 1,
       "Workflows": 1,
@@ -442,9 +494,9 @@
     }
   },
   "erdos142-battlespace-dashboard": {
-    "commit": "b0c493218f86727eea5d5f734cc042926b5fa2fe",
-    "files": 24,
-    "inventory": "bb2866dddd2970f43c035e575886ee264ec63ba66fb4420a25ae73766f15700f",
+    "commit": "59067b0f9dc91a5b8123ade36c4e802975f20f78",
+    "files": 33,
+    "inventory": "acb54d632eea13d8e599dbdb49e8556b5284629b993febd4ed3e3d9f1de5f146",
     "groups": {
       "Lean": 0,
       "TeX": 0,
@@ -936,11 +988,11 @@
     }
   },
   "erdos142-torus-reducibility-v3": {
-    "commit": "d34c464163370a0d790c84a2f84b93aca3e5c2fa",
-    "files": 55,
-    "inventory": "67b199bbc0d3d140afe977cb37a012b293c9cd55b8d0e52eac5ac4808f20df4f",
+    "commit": "d9b41003fc16f4e9c4a3ea6d2b0edaec1c5e8c83",
+    "files": 116,
+    "inventory": "09a49f399e8c93da2daf612ad7a1fb57b4d7701a52a23e06cca7f11357f247b5",
     "groups": {
-      "Lean": 8,
+      "Lean": 69,
       "TeX": 1,
       "PDF": 1,
       "Workflows": 1,

@@ -1,6 +1,6 @@
 {
-  "started": "2026-12-22T17:08:20+00:00",
-  "captured": "2026-12-22T17:08:37+00:00",
+  "started": "2026-12-22T22:13:20+00:00",
+  "captured": "2026-12-22T22:13:35+00:00",
   "repositories": [
     {
       "name": "capset-4a-world-record-lean4",
@@ -110,8 +110,8 @@
     {
       "name": "erdos-142-battlespace-campaign-v58",
       "branch": "main",
-      "commit": "0f76ebce623d68af118dd46e81b27072674807cb",
-      "date": "2026-12-22T14:18:45Z",
+      "commit": "5f8967e41e06577e17cb41ae47f78352d73705e1",
+      "date": "2026-12-22T20:18:31Z",
       "archived": false,
       "signature": null,
       "checks": "SUCCESS",
@@ -136,6 +136,70 @@
         "publishedAt": "2026-12-22T16:41:55Z",
         "tagCommit": {
           "oid": "4b1d8867e3f98a4d8d13cd79548016b7eab0477e"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-battlespace-campaign-v60",
+      "branch": "main",
+      "commit": "b53271063634ad2e8f72dc31a79bada11b360acc",
+      "date": "2026-12-22T19:41:03Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-22T19:20:55Z",
+        "tagCommit": {
+          "oid": "b53271063634ad2e8f72dc31a79bada11b360acc"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-battlespace-campaign-v61",
+      "branch": "main",
+      "commit": "8de3ba5f9e200a4d14cecd888e2f7d0af29c6542",
+      "date": "2026-12-22T19:11:21Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-22T19:11:36Z",
+        "tagCommit": {
+          "oid": "8de3ba5f9e200a4d14cecd888e2f7d0af29c6542"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-battlespace-campaign-v62",
+      "branch": "main",
+      "commit": "fb7fc12e58a89fba58bbd555427f44552eb534ba",
+      "date": "2026-12-22T19:44:18Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-22T19:35:03Z",
+        "tagCommit": {
+          "oid": "fb7fc12e58a89fba58bbd555427f44552eb534ba"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-battlespace-campaign-v63",
+      "branch": "main",
+      "commit": "e717b0c9ce7f1e0270dfe059aad96e52bedf9343",
+      "date": "2026-12-22T19:59:40Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-22T20:04:50Z",
+        "tagCommit": {
+          "oid": "e717b0c9ce7f1e0270dfe059aad96e52bedf9343"
         }
       }
     },
@@ -603,8 +667,8 @@
     {
       "name": "erdos142-battlespace-dashboard",
       "branch": "main",
-      "commit": "b0c493218f86727eea5d5f734cc042926b5fa2fe",
-      "date": "2026-12-22T14:25:09Z",
+      "commit": "59067b0f9dc91a5b8123ade36c4e802975f20f78",
+      "date": "2026-12-22T20:33:09Z",
       "archived": false,
       "signature": null,
       "checks": "SUCCESS",
@@ -1268,16 +1332,16 @@
     {
       "name": "erdos142-torus-reducibility-v3",
       "branch": "main",
-      "commit": "d34c464163370a0d790c84a2f84b93aca3e5c2fa",
-      "date": "2026-12-20T19:59:56Z",
+      "commit": "d9b41003fc16f4e9c4a3ea6d2b0edaec1c5e8c83",
+      "date": "2026-12-22T19:56:01Z",
       "archived": false,
       "signature": null,
       "checks": "SUCCESS",
       "release": {
-        "tagName": "v1.1.2",
-        "publishedAt": "2026-12-15T16:00:26Z",
+        "tagName": "v2.0.0",
+        "publishedAt": "2026-12-22T20:31:01Z",
         "tagCommit": {
-          "oid": "051d15abad1e4e360fa2f4512034e400dec4507f"
+          "oid": "d9b41003fc16f4e9c4a3ea6d2b0edaec1c5e8c83"
         }
       }
     },
