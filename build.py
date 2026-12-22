@@ -176,7 +176,7 @@ if __name__ == "__main__":
     files = ["observations.json","inventory.json","topics.json","page.html.in","build.py",
              "capture.py","catalogue.py","README.md","test_build.py","test_calc.cjs","CITATION.cff","LICENSE",
              "audit_suite.py","check_sources.py","test_sources.py",".github/workflows/verify.yml",".nojekyll",
-             ".gitattributes",".gitignore","atlas-v56.html","atlas-v57.html","atlas-v58.html"]
+             ".gitattributes",".gitignore","atlas-v56.html","atlas-v57.html","atlas-v58.html","atlas-v59.html"]
     payload = {name:payload_bytes(name) for name in files}
     payload.update(outputs)
     outputs["SHA256SUMS"] = "".join(

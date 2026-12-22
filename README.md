@@ -1,6 +1,6 @@
 # Erdős #142 Research Observatory
 
-[Open the research guide](https://0thernes.github.io/erdos142-battlespace-dashboard/) · [ISR-IPB v57.0 Campaign Battlespace Atlas](https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v57.html) · [Campaign v57 Lean 4 Suite](https://github.com/0thernes/erdos-142-battlespace-campaign-v57) · [ISR-IPB v56.0 Atlas](https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v56.html) · [131/131 Audited Lean 4 Suite](https://github.com/0thernes/erdos-142-iter136-audited-lean4) · [M03 v6 Working Paper](https://github.com/0thernes/erdos-142-m03-shared-shift-draft) · [Atlas](https://github.com/0thernes/erdos-142-atlas) · [Frontier Dossier](https://github.com/0thernes/erdos-142-frontier-dossier) · [Research archive](https://github.com/0thernes/0thernes-research-archive)
+[Open the research guide](https://0thernes.github.io/erdos142-battlespace-dashboard/) · [ISR-IPB v59.0 Campaign Battlespace Atlas](https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v59.html) · [Campaign v59 Lean 4 Suite](https://github.com/0thernes/erdos-142-battlespace-campaign-v59) · [MRST v2.0.0 All-Prime (∀p≥5)](https://github.com/0thernes/erdos142-mrst-all-prime) · [ISR-IPB v58.0 Atlas](https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v58.html) · [Campaign v58 Lean 4 Suite](https://github.com/0thernes/erdos-142-battlespace-campaign-v58) · [Campaign v57 Lean 4 Suite](https://github.com/0thernes/erdos-142-battlespace-campaign-v57) · [131/131 Audited Lean 4 Suite](https://github.com/0thernes/erdos-142-iter136-audited-lean4) · [Atlas](https://github.com/0thernes/erdos-142-atlas) · [Frontier Dossier](https://github.com/0thernes/erdos-142-frontier-dossier) · [Research archive](https://github.com/0thernes/0thernes-research-archive)
 
 For fixed k ≥ 3, how large can a subset of the first N integers be if it contains no nonconstant k-term arithmetic progression? The [asymptotic problem](https://www.erdosproblems.com/142) remains unresolved here. This guide connects 41 research topics and 14 themes to their sources, with a searchable catalogue of Git revisions. The page works offline when saved as a single HTML file. External source links require a connection.
 
@@ -9,7 +9,7 @@ For fixed k ≥ 3, how large can a subset of the first N integers be if it conta
 1. Open the linked commit and read the exact statement, including its hypotheses. A finite calculation, an analytic implication and an asymptotic formula have different proof obligations.
 2. Inspect the tagged release separately. The latest published tag and the default branch can refer to different commits. The tag link is mutable. The recorded object ID is in [observations.json](observations.json).
 3. Read the workflow and its run logs. A green aggregate applies to the checks GitHub reported. An absent aggregate supplies no verification result. A commit signature concerns provenance. Neither proves the mathematics.
-4. Follow the [topic sources](topics.json) for proof scope. Five archived leads identify gaps in the evidence. The source counts include drafts and examples. They do not count proved results.
+4. Follow the [topic sources](topics.json) for proof scope. Four archived leads identify gaps in the evidence. The source counts include drafts and examples. They do not count proved results.
 
 ## Corrected interpretations
 

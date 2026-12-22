@@ -1,6 +1,6 @@
 {
-  "started": "2026-12-22T14:23:27+00:00",
-  "captured": "2026-12-22T14:23:47+00:00",
+  "started": "2026-12-22T17:08:20+00:00",
+  "captured": "2026-12-22T17:08:37+00:00",
   "repositories": [
     {
       "name": "capset-4a-world-record-lean4",
@@ -120,6 +120,22 @@
         "publishedAt": "2026-12-22T14:19:00Z",
         "tagCommit": {
           "oid": "0f76ebce623d68af118dd46e81b27072674807cb"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-battlespace-campaign-v59",
+      "branch": "main",
+      "commit": "4b1d8867e3f98a4d8d13cd79548016b7eab0477e",
+      "date": "2026-12-22T16:34:56Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-22T16:41:55Z",
+        "tagCommit": {
+          "oid": "4b1d8867e3f98a4d8d13cd79548016b7eab0477e"
         }
       }
     },
@@ -587,8 +603,8 @@
     {
       "name": "erdos142-battlespace-dashboard",
       "branch": "main",
-      "commit": "71850598ef40fd328c059b24159d982a41bb09e8",
-      "date": "2026-12-22T11:48:23Z",
+      "commit": "b0c493218f86727eea5d5f734cc042926b5fa2fe",
+      "date": "2026-12-22T14:25:09Z",
       "archived": false,
       "signature": null,
       "checks": "SUCCESS",
@@ -918,19 +934,16 @@
     {
       "name": "erdos142-mrst-all-prime",
       "branch": "main",
-      "commit": "ae73d4dd8d0d2f33bbf7c87aaf129f8ff52a0977",
-      "date": "2026-12-21T19:06:40Z",
+      "commit": "421a3e4a8e0f25bded2e87e986206af2c06a62f7",
+      "date": "2026-12-22T16:41:45Z",
       "archived": false,
-      "signature": {
-        "isValid": true,
-        "state": "VALID"
-      },
+      "signature": null,
       "checks": "SUCCESS",
       "release": {
-        "tagName": "v1.1.0",
-        "publishedAt": "2026-12-20T20:04:25Z",
+        "tagName": "v2.0.0",
+        "publishedAt": "2026-12-22T17:07:50Z",
         "tagCommit": {
-          "oid": "f496076d198637ec41c3f5f8b48aeb3c065f3357"
+          "oid": "421a3e4a8e0f25bded2e87e986206af2c06a62f7"
         }
       }
     },

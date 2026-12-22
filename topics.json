@@ -74,14 +74,14 @@
   {
     "id": "M13",
     "name": "Lower-bound constants for k = 5 to 8",
-    "scope": "The periodic-lift study verifies finite certificates and logarithm estimates in Lean. The continuum sphere discretization remains a paper argument.",
-    "url": "https://github.com/0thernes/erdos-142-tier3-periodic-lifts-lean4/blob/0df0e4f278de3614185206f65cee0f65e7b2d514/README.md"
+    "scope": "Campaign v59 (zero-Mathlib Lean 4.36.0, leanchecker --fresh) verifies three sharper Tier-3 higher-k Rankin constants beating ZachL111: k = 7 (sharp A_7 = 1/15, C_7 < 3.879184 + boundary parabola), k = 6 (C_6 < 5.004353), and k = 5 (C_5 < 5.014536). Zachary J. Lewis retains k = 8 (3.287255); continuum sphere discretization follows the cited transfer.",
+    "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v59/blob/4b1d8867e3f98a4d8d13cd79548016b7eab0477e/CampaignV59/PairedQuadraticRecords.lean"
   },
   {
     "id": "M14",
     "name": "Lower-bound constants for k = 9 to 32",
-    "scope": "The spectral cascade study reports constants for k = 9 and k = 22 to 32. Its twelve cases leave the intervening lengths outside that comparison.",
-    "url": "https://github.com/0thernes/erdos-142-wave4-spectral-unequal-cascade/blob/1c0d3f958e341e1589c8dab9e5596e41d455d1a4/README.md"
+    "scope": "Campaign v59 (zero-Mathlib Lean 4.36.0, leanchecker --fresh) verifies nine sharper Tier-5 Rankin constants beating ZachL111 for k = 22..25 and 28..32 (including C_32 < 9.079611 vs 9.098392), crediting Lewis for Stages 1,2,3,5, gamma, and remaining lengths k = 9..21, 26..27.",
+    "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v59/blob/4b1d8867e3f98a4d8d13cd79548016b7eab0477e/CampaignV59/Tier5And6RankinRecords.lean"
   },
   {
     "id": "M15",
@@ -116,8 +116,8 @@
   {
     "id": "M20",
     "name": "Mixed van der Waerden thresholds",
-    "scope": "The cited Lean study proves w₂(p, p + 2) = p(p − 1) + 3 for primes p ≥ 29. Smaller primes require separate arguments.",
-    "url": "https://github.com/0thernes/erdos142-mrst-all-prime/blob/bc1decf57c303804575d6f3299f13d32f3135555/README.md"
+    "scope": "Version v2.0.0 proves MRST Conjecture 4.2 w_2(p; p+2) = p(p-1) + 3 for every prime p >= 5 inside the pure zero-Mathlib Lean 4.36.0 kernel (algebraic for all p >= 23, algebraic run-pruning + 34 WordTrie pure-kernel shards for p in {11, 13, 17, 19}, and BlockCert for p in {5, 7}; zero native_decide, zero SAT, leanchecker --fresh Solution exit 0).",
+    "url": "https://github.com/0thernes/erdos142-mrst-all-prime/blob/421a3e4a8e0f25bded2e87e986206af2c06a62f7/Solution.lean"
   },
   {
     "id": "M21",
@@ -200,8 +200,8 @@
   {
     "id": "M34",
     "name": "Zero-Mathlib sovereign suite & independent kernel replay",
-    "scope": "Raw browser extracts compiled at 3/131; the independently audited sovereign suite compiles 131/131 in zero-Mathlib Lean 4.36.0 (123,453 lines, 4,885 public theorems, 0 forbidden axioms, leanchecker --fresh exit 0). Independent proofs in non-Lean assistants remain open.",
-    "url": "https://github.com/0thernes/erdos-142-iter136-audited-lean4/blob/6f477499f08b581472e05918f49a92d528017006/VerifyAxioms.lean"
+    "scope": "Raw browser extracts compiled at 3/131; the sovereign zero-Mathlib Lean 4.36.0 suite now spans 155 audited campaign modules (150,387 lines, 5,695 public theorems across Iter136 + v57 + v58 + v59) plus 48-file MRST v2.0.0, all 0 warnings, 0 forbidden axioms, and leanchecker --fresh exit 0. Independent proofs in non-Lean assistants remain open.",
+    "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v59/blob/4b1d8867e3f98a4d8d13cd79548016b7eab0477e/VerifyAxioms.lean"
   },
   {
     "id": "M35",
@@ -230,8 +230,8 @@
   {
     "id": "M39",
     "name": "Lower-bound constants for k = 33 to 64",
-    "scope": "Archived lead. To compare the quoted constants, check each logarithm convention and trace the finite certificates through the analytic transfer to interval sets.",
-    "url": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/79d31c73134c53274d277fd1e3affb82ce23d9c4/index.html#L719"
+    "scope": "Campaign v59 (zero-Mathlib Lean 4.36.0, leanchecker --fresh) verifies eleven sharper Tier-6 Rankin constants beating ZachL111 for k = 33..43 via 38 and 51 pure-kernel octic witnesses across 2,187 seeds each (including sub-18.00 C_41 < 17.977546 vs 18.015176), crediting Lewis for Stages 1,2,3,5,6 and k = 44..64.",
+    "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v59/blob/4b1d8867e3f98a4d8d13cd79548016b7eab0477e/CampaignV59/Tier5And6RankinRecords.lean"
   },
   {
     "id": "M40",

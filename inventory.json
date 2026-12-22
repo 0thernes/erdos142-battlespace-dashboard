@@ -90,6 +90,19 @@
       "Checksums": 1
     }
   },
+  "erdos-142-battlespace-campaign-v59": {
+    "commit": "4b1d8867e3f98a4d8d13cd79548016b7eab0477e",
+    "files": 32,
+    "inventory": "282aa04b4c6580683c0620d51f9a8e9ffc33f0364f121b927462c0e8146b4f5b",
+    "groups": {
+      "Lean": 9,
+      "TeX": 1,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
   "erdos-142-beal-order3-jet-windows": {
     "commit": "cd7322cc4fa095f9d8d169793f0b4f617ac531d5",
     "files": 55,
@@ -429,9 +442,9 @@
     }
   },
   "erdos142-battlespace-dashboard": {
-    "commit": "71850598ef40fd328c059b24159d982a41bb09e8",
-    "files": 23,
-    "inventory": "b9a456494220e8dc64cb09a2a666583372927976943b3528fc96c0887617731d",
+    "commit": "b0c493218f86727eea5d5f734cc042926b5fa2fe",
+    "files": 24,
+    "inventory": "bb2866dddd2970f43c035e575886ee264ec63ba66fb4420a25ae73766f15700f",
     "groups": {
       "Lean": 0,
       "TeX": 0,
@@ -676,11 +689,11 @@
     }
   },
   "erdos142-mrst-all-prime": {
-    "commit": "ae73d4dd8d0d2f33bbf7c87aaf129f8ff52a0977",
-    "files": 59,
-    "inventory": "d8d5b26ba47beb6ee6d10aff95e3f80205e575916db32297abb172c74548069e",
+    "commit": "421a3e4a8e0f25bded2e87e986206af2c06a62f7",
+    "files": 95,
+    "inventory": "275cd693f374be237483da8e1b1145a20209184a4832cce8b7d5d32d3c42ac66",
     "groups": {
-      "Lean": 12,
+      "Lean": 48,
       "TeX": 1,
       "PDF": 1,
       "Workflows": 1,
