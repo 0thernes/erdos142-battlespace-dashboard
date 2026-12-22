@@ -155,6 +155,19 @@
       "Checksums": 1
     }
   },
+  "erdos-142-battlespace-campaign-v64": {
+    "commit": "35bf7c3d007bbf69aa6ac61af8e26297135f3033",
+    "files": 52,
+    "inventory": "cff53e4a991a3bbbe34eeffb3d33c40062a4c96a08d82da41e3b568286c24f0d",
+    "groups": {
+      "Lean": 28,
+      "TeX": 1,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
   "erdos-142-beal-order3-jet-windows": {
     "commit": "cd7322cc4fa095f9d8d169793f0b4f617ac531d5",
     "files": 55,
@@ -494,9 +507,9 @@
     }
   },
   "erdos142-battlespace-dashboard": {
-    "commit": "59067b0f9dc91a5b8123ade36c4e802975f20f78",
-    "files": 33,
-    "inventory": "acb54d632eea13d8e599dbdb49e8556b5284629b993febd4ed3e3d9f1de5f146",
+    "commit": "b5252a05adbdc40d6ca28bcc22d26ace5ae835a8",
+    "files": 34,
+    "inventory": "570ec29581aa0bb9102468aebca2fe6b38360c1c515a6b07b77c8e1db33901d0",
     "groups": {
       "Lean": 0,
       "TeX": 0,

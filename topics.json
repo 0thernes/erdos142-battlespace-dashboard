@@ -74,14 +74,14 @@
   {
     "id": "M13",
     "name": "Lower-bound constants for k = 5 to 8",
-    "scope": "Campaign v59 (zero-Mathlib Lean 4.36.0, leanchecker --fresh) verifies three sharper Tier-3 higher-k Rankin constants beating ZachL111: k = 7 (sharp A_7 = 1/15, C_7 < 3.879184 + boundary parabola), k = 6 (C_6 < 5.004353), and k = 5 (C_5 < 5.014536). Zachary J. Lewis retains k = 8 (3.287255); continuum sphere discretization follows the cited transfer.",
-    "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v59/blob/4b1d8867e3f98a4d8d13cd79548016b7eab0477e/CampaignV59/PairedQuadraticRecords.lean"
+    "scope": "Campaign v59 (k=5..7: C_5 < 5.014536, C_6 < 5.004353, sharp A_7 = 1/15, C_7 < 3.879184), Campaign v63 (k=8 curvature lift C_0 - C > 7.29e-38, +75 OOM over ZachL111), and Campaign v64 (independent 7-parameter pure-kernel k=8 lift, +64.86 OOM) complete 4/4 on Tier 3 in zero-Mathlib Lean 4.36.0; continuum transfer credits Zachary J. Lewis.",
+    "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v63/blob/e717b0c9ce7f1e0270dfe059aad96e52bedf9343/CampaignV63/RankinAndBehrendRecords.lean"
   },
   {
     "id": "M14",
     "name": "Lower-bound constants for k = 9 to 32",
-    "scope": "Campaign v59 (zero-Mathlib Lean 4.36.0, leanchecker --fresh) verifies nine sharper Tier-5 Rankin constants beating ZachL111 for k = 22..25 and 28..32 (including C_32 < 9.079611 vs 9.098392), crediting Lewis for Stages 1,2,3,5, gamma, and remaining lengths k = 9..21, 26..27.",
-    "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v59/blob/4b1d8867e3f98a4d8d13cd79548016b7eab0477e/CampaignV59/Tier5And6RankinRecords.lean"
+    "scope": "Campaigns v59–v64 cover 19/24 lengths k=14..32 in zero-Mathlib Lean 4.36.0: v63 leads k=26..31 (22,528-case Stage-2 rho_2=1133/2240), v61 leads C_32 < 8.919107, v62 leads composite k=14,16..23, and Campaign v64 proves the first pure-kernel m=27 Stage-4 Howell lift (k=26, 177,147 words) + 8 D4_M3 lifts (11,664 words) + k=27 octic (2,187 pairs). Zachary J. Lewis retains k=9..13.",
+    "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v64/blob/35bf7c3d007bbf69aa6ac61af8e26297135f3033/CampaignV64/Tier4And5K26.lean"
   },
   {
     "id": "M15",
@@ -164,8 +164,8 @@
   {
     "id": "M28",
     "name": "Torus reducibility and potentials",
-    "scope": "The three-dimensional bound 74/243 depends on the NoPlane76 premise in this formalization. The smaller NoLine27 result has an unconditional proof.",
-    "url": "https://github.com/0thernes/erdos142-torus-reducibility-v3/blob/42040e9e849f98cf3a2a6366341924f91ea3cb2c/README.md"
+    "scope": "Version v2.0.0 proves NoLine27, NoPlane76, M((ℤ/9ℤ)³) ≤ 222, and 243|S| ≤ 74(9m)³ (v₃ ≤ 74/243 < 25/81) for all m ≥ 1 unconditionally inside pure zero-Mathlib Lean 4.36.0 (11 audited crown theorems, zero external C++ or SAT hypotheses, leanchecker --fresh TorusReducible & Solution exit 0).",
+    "url": "https://github.com/0thernes/erdos142-torus-reducibility-v3/blob/d9b41003fc16f4e9c4a3ea6d2b0edaec1c5e8c83/Solution.lean"
   },
   {
     "id": "M29",
@@ -200,8 +200,8 @@
   {
     "id": "M34",
     "name": "Zero-Mathlib sovereign suite & independent kernel replay",
-    "scope": "Raw browser extracts compiled at 3/131; the sovereign zero-Mathlib Lean 4.36.0 suite now spans 155 audited campaign modules (150,387 lines, 5,695 public theorems across Iter136 + v57 + v58 + v59) plus 48-file MRST v2.0.0, all 0 warnings, 0 forbidden axioms, and leanchecker --fresh exit 0. Independent proofs in non-Lean assistants remain open.",
-    "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v59/blob/4b1d8867e3f98a4d8d13cd79548016b7eab0477e/VerifyAxioms.lean"
+    "scope": "Raw browser extracts compiled at 3/131; the sovereign zero-Mathlib Lean 4.36.0 suite now spans 213 audited campaign modules (Iter136 + v57–v64, incl. 288,312 pure-kernel words in v64) plus 48-file MRST v2.0.0 and 69-file Torus v2.0.0 (47,339 declarations across 82 Lean repos), all 0 warnings, 0 forbidden axioms, and leanchecker --fresh exit 0. Independent proofs in non-Lean assistants remain open.",
+    "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v64/blob/35bf7c3d007bbf69aa6ac61af8e26297135f3033/VerifyAxioms.lean"
   },
   {
     "id": "M35",
@@ -230,8 +230,8 @@
   {
     "id": "M39",
     "name": "Lower-bound constants for k = 33 to 64",
-    "scope": "Campaign v59 (zero-Mathlib Lean 4.36.0, leanchecker --fresh) verifies eleven sharper Tier-6 Rankin constants beating ZachL111 for k = 33..43 via 38 and 51 pure-kernel octic witnesses across 2,187 seeds each (including sub-18.00 C_41 < 17.977546 vs 18.015176), crediting Lewis for Stages 1,2,3,5,6 and k = 44..64.",
-    "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v59/blob/4b1d8867e3f98a4d8d13cd79548016b7eab0477e/CampaignV59/Tier5And6RankinRecords.lean"
+    "scope": "Combined with Campaign v59 (k=33..43), Campaign v64 (zero-Mathlib Lean 4.36.0, leanchecker --fresh exit 0) completes 32/32 Tier-6 coverage by certifying all five fleet-record Stage-2 densities rho_2(44,48,52,56,62) (57,948 words) and all six Stage-5 Phi_2 Delta^17 Howell lifts (39,366 words), setting 11 new all-time Tier-6 constants k=44..51, 62..64 (C_44 < 17.512811 .. C_64 < 14.371653); continuum composition credits Zachary J. Lewis.",
+    "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v64/blob/35bf7c3d007bbf69aa6ac61af8e26297135f3033/CampaignV64/Tier6Table.lean"
   },
   {
     "id": "M40",

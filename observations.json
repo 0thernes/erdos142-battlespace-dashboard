@@ -1,6 +1,6 @@
 {
-  "started": "2026-12-22T22:13:20+00:00",
-  "captured": "2026-12-22T22:13:35+00:00",
+  "started": "2026-12-22T22:46:23+00:00",
+  "captured": "2026-12-22T22:46:37+00:00",
   "repositories": [
     {
       "name": "capset-4a-world-record-lean4",
@@ -200,6 +200,22 @@
         "publishedAt": "2026-12-22T20:04:50Z",
         "tagCommit": {
           "oid": "e717b0c9ce7f1e0270dfe059aad96e52bedf9343"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-battlespace-campaign-v64",
+      "branch": "main",
+      "commit": "35bf7c3d007bbf69aa6ac61af8e26297135f3033",
+      "date": "2026-12-22T22:13:23Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-22T22:38:05Z",
+        "tagCommit": {
+          "oid": "35bf7c3d007bbf69aa6ac61af8e26297135f3033"
         }
       }
     },
@@ -667,8 +683,8 @@
     {
       "name": "erdos142-battlespace-dashboard",
       "branch": "main",
-      "commit": "59067b0f9dc91a5b8123ade36c4e802975f20f78",
-      "date": "2026-12-22T20:33:09Z",
+      "commit": "b5252a05adbdc40d6ca28bcc22d26ace5ae835a8",
+      "date": "2026-12-22T22:23:57Z",
       "archived": false,
       "signature": null,
       "checks": "SUCCESS",
