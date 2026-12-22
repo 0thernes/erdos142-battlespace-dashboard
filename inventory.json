@@ -77,6 +77,19 @@
       "Checksums": 1
     }
   },
+  "erdos-142-battlespace-campaign-v58": {
+    "commit": "0f76ebce623d68af118dd46e81b27072674807cb",
+    "files": 25,
+    "inventory": "0aaeca5c2d4eac95c6b67283005988786c43bcda8c1378c56faa79fae706ffee",
+    "groups": {
+      "Lean": 9,
+      "TeX": 1,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
   "erdos-142-beal-order3-jet-windows": {
     "commit": "cd7322cc4fa095f9d8d169793f0b4f617ac531d5",
     "files": 55,
@@ -416,9 +429,9 @@
     }
   },
   "erdos142-battlespace-dashboard": {
-    "commit": "55aa609332f8cb0ede9989bb2443c8f4d566b19e",
-    "files": 22,
-    "inventory": "37a9708684c78cb09c8575b01cc89001d25eaca4d2fc03913a88880e2fead100",
+    "commit": "71850598ef40fd328c059b24159d982a41bb09e8",
+    "files": 23,
+    "inventory": "b9a456494220e8dc64cb09a2a666583372927976943b3528fc96c0887617731d",
     "groups": {
       "Lean": 0,
       "TeX": 0,
@@ -481,9 +494,9 @@
     }
   },
   "erdos142-capset-4a-lu-v2-record": {
-    "commit": "7767ed5d72302c0e687cd49cada49b1230e29680",
+    "commit": "0e0e000008a69ad6600d0338ede25cf3ff750f46",
     "files": 21,
-    "inventory": "15069e9e58b08018650a5a01903371ed57bca5b1515af4f101773f3d216790be",
+    "inventory": "1cadc9289b5afe3e5f3766ee9f96cf2fe27ec4e33a9199881bf94749786fb534",
     "groups": {
       "Lean": 3,
       "TeX": 1,
@@ -793,9 +806,9 @@
     }
   },
   "erdos142-sarkozy-4b-record": {
-    "commit": "3fff71a8b09ccaa78874d521b99c6105274c923d",
+    "commit": "8690942b39e473644168002ab7a9728642312319",
     "files": 21,
-    "inventory": "0c548a4f0c8da37eb6cdb522cff4dc5808e45546e1f3855871d5ed47760d8218",
+    "inventory": "7c42386ca10cc74a15e7f023352e94a8ef99122c6e1a2a083ef4c56fe6af741f",
     "groups": {
       "Lean": 3,
       "TeX": 2,

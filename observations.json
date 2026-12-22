@@ -1,6 +1,6 @@
 {
-  "started": "2026-12-22T11:45:51+00:00",
-  "captured": "2026-12-22T11:46:09+00:00",
+  "started": "2026-12-22T14:23:27+00:00",
+  "captured": "2026-12-22T14:23:47+00:00",
   "repositories": [
     {
       "name": "capset-4a-world-record-lean4",
@@ -104,6 +104,22 @@
         "publishedAt": "2026-12-22T11:38:07Z",
         "tagCommit": {
           "oid": "553551f1ac98ee1f777f0345c4d4c60b858f4491"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-battlespace-campaign-v58",
+      "branch": "main",
+      "commit": "0f76ebce623d68af118dd46e81b27072674807cb",
+      "date": "2026-12-22T14:18:45Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-22T14:19:00Z",
+        "tagCommit": {
+          "oid": "0f76ebce623d68af118dd46e81b27072674807cb"
         }
       }
     },
@@ -571,8 +587,8 @@
     {
       "name": "erdos142-battlespace-dashboard",
       "branch": "main",
-      "commit": "55aa609332f8cb0ede9989bb2443c8f4d566b19e",
-      "date": "2026-12-22T07:54:18Z",
+      "commit": "71850598ef40fd328c059b24159d982a41bb09e8",
+      "date": "2026-12-22T11:48:23Z",
       "archived": false,
       "signature": null,
       "checks": "SUCCESS",
@@ -657,13 +673,10 @@
     {
       "name": "erdos142-capset-4a-lu-v2-record",
       "branch": "main",
-      "commit": "7767ed5d72302c0e687cd49cada49b1230e29680",
-      "date": "2026-12-21T03:47:32Z",
+      "commit": "0e0e000008a69ad6600d0338ede25cf3ff750f46",
+      "date": "2026-12-22T13:19:06Z",
       "archived": false,
-      "signature": {
-        "isValid": true,
-        "state": "VALID"
-      },
+      "signature": null,
       "checks": "SUCCESS",
       "release": {
         "tagName": "v1.1.0",
@@ -1080,8 +1093,8 @@
     {
       "name": "erdos142-sarkozy-4b-record",
       "branch": "main",
-      "commit": "3fff71a8b09ccaa78874d521b99c6105274c923d",
-      "date": "2026-12-21T19:15:40Z",
+      "commit": "8690942b39e473644168002ab7a9728642312319",
+      "date": "2026-12-22T12:38:39Z",
       "archived": false,
       "signature": null,
       "checks": "SUCCESS",
