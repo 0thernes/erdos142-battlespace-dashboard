@@ -1,6 +1,6 @@
 {
-  "started": "2026-12-23T01:15:53+00:00",
-  "captured": "2026-12-23T01:16:07+00:00",
+  "started": "2026-12-23T04:28:35+00:00",
+  "captured": "2026-12-23T04:28:50+00:00",
   "repositories": [
     {
       "name": "capset-4a-world-record-lean4",
@@ -37,6 +37,22 @@
         "publishedAt": "2026-12-16T03:45:54Z",
         "tagCommit": {
           "oid": "27abec2c0c67f3e5169dbda7a3876cbdab664cc8"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-all-order-gowers-nilpotent-extremals",
+      "branch": "main",
+      "commit": "992ed610bdc942b7c2e06cc4fb84213482e84d8c",
+      "date": "2026-12-23T01:21:07Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-23T01:21:34Z",
+        "tagCommit": {
+          "oid": "992ed610bdc942b7c2e06cc4fb84213482e84d8c"
         }
       }
     },
@@ -232,6 +248,22 @@
         "publishedAt": "2026-12-22T23:46:16Z",
         "tagCommit": {
           "oid": "67b940d126e6a5996c187634c2cc902e290dd00e"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-battlespace-campaign-v67",
+      "branch": "main",
+      "commit": "7a72d7859c03cd3903e19af727a130c497574a74",
+      "date": "2026-12-23T01:35:08Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-23T01:35:22Z",
+        "tagCommit": {
+          "oid": "7a72d7859c03cd3903e19af727a130c497574a74"
         }
       }
     },
@@ -433,10 +465,26 @@
       }
     },
     {
+      "name": "erdos-142-five-singularities-s1-s5",
+      "branch": "main",
+      "commit": "7420b882da97315f8b730f6404bce184768ec93a",
+      "date": "2026-12-23T01:24:38Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-23T01:25:07Z",
+        "tagCommit": {
+          "oid": "7420b882da97315f8b730f6404bce184768ec93a"
+        }
+      }
+    },
+    {
       "name": "erdos-142-frontier-dossier",
       "branch": "main",
-      "commit": "5b26817eb7e2195bad4491fa5b8df5483be7a6c0",
-      "date": "2026-12-23T01:07:46Z",
+      "commit": "3dbaaf31b0df19c1dac8e1c8e75c55a001298e71",
+      "date": "2026-12-23T02:09:00Z",
       "archived": false,
       "signature": null,
       "checks": "SUCCESS",
@@ -500,6 +548,22 @@
       }
     },
     {
+      "name": "erdos-142-m03-f5-r4-effective",
+      "branch": "main",
+      "commit": "1a96242e3076355162e8c8a36a5cefbeb871a871",
+      "date": "2026-12-23T01:44:36Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-23T01:45:06Z",
+        "tagCommit": {
+          "oid": "1a96242e3076355162e8c8a36a5cefbeb871a871"
+        }
+      }
+    },
+    {
       "name": "erdos-142-m03-shared-shift-draft",
       "branch": "main",
       "commit": "9fe1ddeac2da6c4d1c488498a547cdbe6841b5d4",
@@ -512,6 +576,22 @@
         "publishedAt": "2026-12-22T07:51:37Z",
         "tagCommit": {
           "oid": "9fe1ddeac2da6c4d1c488498a547cdbe6841b5d4"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-m04-higher-order-frontier",
+      "branch": "main",
+      "commit": "37f8afa70ebc0f93fa1d171680aac8aa4e2433ce",
+      "date": "2026-12-23T01:18:14Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-23T01:18:31Z",
+        "tagCommit": {
+          "oid": "37f8afa70ebc0f93fa1d171680aac8aa4e2433ce"
         }
       }
     },
@@ -570,6 +650,22 @@
       }
     },
     {
+      "name": "erdos-142-ops10-to-21-campaign-v67",
+      "branch": "main",
+      "commit": "deea5e2ec257bd6e37f303a9e0d27a0f8a2bcf98",
+      "date": "2026-12-23T01:28:55Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-23T01:32:19Z",
+        "tagCommit": {
+          "oid": "deea5e2ec257bd6e37f303a9e0d27a0f8a2bcf98"
+        }
+      }
+    },
+    {
       "name": "erdos-142-planar-notch-obstruction",
       "branch": "main",
       "commit": "80bff34dc30e412029db988dc61d56583f53aa65",
@@ -614,6 +710,22 @@
         "publishedAt": "2026-12-15T15:59:43Z",
         "tagCommit": {
           "oid": "f0c5ca6f2dbbc4b757a46b9703846c8321e270b8"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-ten-frontiers-sweep",
+      "branch": "main",
+      "commit": "350c62d9e16465c35abe1841941f831632e14630",
+      "date": "2026-12-23T01:46:49Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-23T01:47:03Z",
+        "tagCommit": {
+          "oid": "350c62d9e16465c35abe1841941f831632e14630"
         }
       }
     },
@@ -715,8 +827,8 @@
     {
       "name": "erdos142-battlespace-dashboard",
       "branch": "main",
-      "commit": "60b450f2a99cf42817168b1f26330ae7f2dac55a",
-      "date": "2026-12-22T23:01:00Z",
+      "commit": "85453ebfa3f29b5d9eca9e41a1a3362a344b3259",
+      "date": "2026-12-23T02:16:25Z",
       "archived": false,
       "signature": null,
       "checks": "SUCCESS",

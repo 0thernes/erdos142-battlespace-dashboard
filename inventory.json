@@ -25,6 +25,19 @@
       "Checksums": 2
     }
   },
+  "erdos-142-all-order-gowers-nilpotent-extremals": {
+    "commit": "992ed610bdc942b7c2e06cc4fb84213482e84d8c",
+    "files": 35,
+    "inventory": "8bf436c6405d2dc2fbf027f6b92cea0ab833deccbb74c464eb90545e81208cd4",
+    "groups": {
+      "Lean": 10,
+      "TeX": 1,
+      "PDF": 2,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
   "erdos-142-all-order-lasserre": {
     "commit": "4c7f9c650db745ead2881513ac53db84c21f9e34",
     "files": 58,
@@ -181,6 +194,19 @@
       "Checksums": 1
     }
   },
+  "erdos-142-battlespace-campaign-v67": {
+    "commit": "7a72d7859c03cd3903e19af727a130c497574a74",
+    "files": 33,
+    "inventory": "ceb9ac97c65f660c48a437ed2399806b4efc2bf68dd468be92f76b60532884a1",
+    "groups": {
+      "Lean": 10,
+      "TeX": 1,
+      "PDF": 2,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
   "erdos-142-beal-order3-jet-windows": {
     "commit": "cd7322cc4fa095f9d8d169793f0b4f617ac531d5",
     "files": 55,
@@ -324,10 +350,23 @@
       "Checksums": 2
     }
   },
+  "erdos-142-five-singularities-s1-s5": {
+    "commit": "7420b882da97315f8b730f6404bce184768ec93a",
+    "files": 34,
+    "inventory": "b5d8e6395385e2fb2c32fb01f9cae0ae0479c6e66276687f25dc91b16e33f962",
+    "groups": {
+      "Lean": 11,
+      "TeX": 1,
+      "PDF": 2,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
   "erdos-142-frontier-dossier": {
-    "commit": "5b26817eb7e2195bad4491fa5b8df5483be7a6c0",
+    "commit": "3dbaaf31b0df19c1dac8e1c8e75c55a001298e71",
     "files": 2358,
-    "inventory": "f71be7f8084cdd9e8ee507b2f97454e316e2180e606a5a8d7614d02d06ea98e5",
+    "inventory": "8c363383859c4e61be8337e1671643f099da6d67a5d0ee2259d0bf68c785d101",
     "groups": {
       "Lean": 668,
       "TeX": 168,
@@ -376,6 +415,19 @@
       "Checksums": 1
     }
   },
+  "erdos-142-m03-f5-r4-effective": {
+    "commit": "1a96242e3076355162e8c8a36a5cefbeb871a871",
+    "files": 39,
+    "inventory": "231795a2cc853e6278e92bcd6deefe46c9e746fff505fe45a6266e568731ef0a",
+    "groups": {
+      "Lean": 14,
+      "TeX": 1,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
   "erdos-142-m03-shared-shift-draft": {
     "commit": "9fe1ddeac2da6c4d1c488498a547cdbe6841b5d4",
     "files": 30,
@@ -383,6 +435,19 @@
     "groups": {
       "Lean": 2,
       "TeX": 10,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
+  "erdos-142-m04-higher-order-frontier": {
+    "commit": "37f8afa70ebc0f93fa1d171680aac8aa4e2433ce",
+    "files": 29,
+    "inventory": "1f1e8fad847cd7385cd2866de985099b083ccf4922cf2e3175d7a2ccab3c05ec",
+    "groups": {
+      "Lean": 11,
+      "TeX": 1,
       "PDF": 1,
       "Workflows": 1,
       "Citation": 1,
@@ -428,6 +493,19 @@
       "Checksums": 1
     }
   },
+  "erdos-142-ops10-to-21-campaign-v67": {
+    "commit": "deea5e2ec257bd6e37f303a9e0d27a0f8a2bcf98",
+    "files": 40,
+    "inventory": "224f479ac955d6e67b3a80a78bffd1c82ac8cc01f51d87aabc37e6316ba6d3a5",
+    "groups": {
+      "Lean": 15,
+      "TeX": 1,
+      "PDF": 2,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
   "erdos-142-planar-notch-obstruction": {
     "commit": "80bff34dc30e412029db988dc61d56583f53aa65",
     "files": 55,
@@ -465,6 +543,19 @@
       "Workflows": 1,
       "Citation": 1,
       "Checksums": 2
+    }
+  },
+  "erdos-142-ten-frontiers-sweep": {
+    "commit": "350c62d9e16465c35abe1841941f831632e14630",
+    "files": 40,
+    "inventory": "0dfa4e44fee3f78de48ab18b95daeae157c86192c06c5c8f49bcadb7e0febcf8",
+    "groups": {
+      "Lean": 16,
+      "TeX": 1,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
     }
   },
   "erdos-142-tier3-periodic-lifts-lean4": {
@@ -533,9 +624,9 @@
     }
   },
   "erdos142-battlespace-dashboard": {
-    "commit": "60b450f2a99cf42817168b1f26330ae7f2dac55a",
-    "files": 40,
-    "inventory": "e5614c20f5efccd221d3fc61cc856f9fe9e8bc2b835f91d5180c7a77f3c7659e",
+    "commit": "85453ebfa3f29b5d9eca9e41a1a3362a344b3259",
+    "files": 61,
+    "inventory": "7e3c105bce8a4998d2f4a034cd8b7b6db2f778644e0ac81cf9c0965faa6fa209",
     "groups": {
       "Lean": 0,
       "TeX": 0,
