@@ -364,9 +364,9 @@
     }
   },
   "erdos-142-frontier-dossier": {
-    "commit": "3dbaaf31b0df19c1dac8e1c8e75c55a001298e71",
+    "commit": "b8264700776baf95d33a7081fd545cd65f74a3a1",
     "files": 2358,
-    "inventory": "8c363383859c4e61be8337e1671643f099da6d67a5d0ee2259d0bf68c785d101",
+    "inventory": "8eeb2332b19d24d4d12eba2030159fbe37f3b90a502362da084579d6076b24a8",
     "groups": {
       "Lean": 668,
       "TeX": 168,
@@ -532,6 +532,19 @@
       "Checksums": 1
     }
   },
+  "erdos-142-seven-frontier-pillars": {
+    "commit": "81ae74bbece99161bf899949c8552820649d8065",
+    "files": 35,
+    "inventory": "ebefe273bf070f670db4f087e911f7a25703215ffdf4055c22aa6fc26dc2ad2b",
+    "groups": {
+      "Lean": 13,
+      "TeX": 1,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
   "erdos-142-state-of-the-frontier": {
     "commit": "29f1e642339c84f60dcfa7f6dd3cc9558d7c5db1",
     "files": 238,
@@ -637,9 +650,9 @@
     }
   },
   "erdos142-battlespace-dashboard": {
-    "commit": "a1a4e13ff40c5f4245c95f7a2f394680a3e566c6",
-    "files": 65,
-    "inventory": "c584eb77330c53133de1080d63a22c873d7e3f041cc5fa1281a129b4323c7065",
+    "commit": "4dc66284d3fe5790ab9a2a5ad3764f00fb972542",
+    "files": 69,
+    "inventory": "4a29a8ca305a3c02142bdfb70e06a8c1f726cf32ad0bd6e12438c347f5b0d4fc",
     "groups": {
       "Lean": 0,
       "TeX": 0,

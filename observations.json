@@ -1,6 +1,6 @@
 {
-  "started": "2026-12-23T06:19:50+00:00",
-  "captured": "2026-12-23T06:20:07+00:00",
+  "started": "2026-12-23T06:51:17+00:00",
+  "captured": "2026-12-23T06:51:31+00:00",
   "repositories": [
     {
       "name": "capset-4a-world-record-lean4",
@@ -483,8 +483,8 @@
     {
       "name": "erdos-142-frontier-dossier",
       "branch": "main",
-      "commit": "3dbaaf31b0df19c1dac8e1c8e75c55a001298e71",
-      "date": "2026-12-23T02:09:00Z",
+      "commit": "b8264700776baf95d33a7081fd545cd65f74a3a1",
+      "date": "2026-12-23T06:33:07Z",
       "archived": false,
       "signature": null,
       "checks": "SUCCESS",
@@ -698,6 +698,22 @@
       }
     },
     {
+      "name": "erdos-142-seven-frontier-pillars",
+      "branch": "main",
+      "commit": "81ae74bbece99161bf899949c8552820649d8065",
+      "date": "2026-12-23T06:42:10Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-23T06:42:24Z",
+        "tagCommit": {
+          "oid": "81ae74bbece99161bf899949c8552820649d8065"
+        }
+      }
+    },
+    {
       "name": "erdos-142-state-of-the-frontier",
       "branch": "main",
       "commit": "29f1e642339c84f60dcfa7f6dd3cc9558d7c5db1",
@@ -843,8 +859,8 @@
     {
       "name": "erdos142-battlespace-dashboard",
       "branch": "main",
-      "commit": "a1a4e13ff40c5f4245c95f7a2f394680a3e566c6",
-      "date": "2026-12-23T05:56:45Z",
+      "commit": "4dc66284d3fe5790ab9a2a5ad3764f00fb972542",
+      "date": "2026-12-23T06:31:07Z",
       "archived": false,
       "signature": null,
       "checks": "SUCCESS",
