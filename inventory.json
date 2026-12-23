@@ -545,6 +545,19 @@
       "Checksums": 1
     }
   },
+  "erdos-142-singularities-s1-s5-wave4": {
+    "commit": "b31016cef572f2db85200c8fd08e37861959595d",
+    "files": 33,
+    "inventory": "0ebf48d1ab502f4ea67bee5426c31f7e0889a06927dc3d24580381cd0a152331",
+    "groups": {
+      "Lean": 11,
+      "TeX": 1,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
   "erdos-142-state-of-the-frontier": {
     "commit": "29f1e642339c84f60dcfa7f6dd3cc9558d7c5db1",
     "files": 238,
@@ -590,6 +603,19 @@
     "inventory": "8fd68ce5b64acec24f1e05bda9c38c21b3e38dd1ebda0f634e9e27fa2fb38926",
     "groups": {
       "Lean": 15,
+      "TeX": 1,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
+  "erdos-142-unexplored-frontiers": {
+    "commit": "35630914cc4ee41d7a2fd4200d58b18fe34a3d39",
+    "files": 40,
+    "inventory": "197842bc111c30a47bdbf281f4a77c8cdb6f28f7035df865c8e303e8244c787e",
+    "groups": {
+      "Lean": 16,
       "TeX": 1,
       "PDF": 1,
       "Workflows": 1,

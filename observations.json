@@ -1,6 +1,6 @@
 {
   "started": "2026-12-23T06:51:17+00:00",
-  "captured": "2026-12-23T06:51:31+00:00",
+  "captured": "2026-12-23T08:05:23+00:00",
   "repositories": [
     {
       "name": "capset-4a-world-record-lean4",
@@ -714,6 +714,22 @@
       }
     },
     {
+      "name": "erdos-142-singularities-s1-s5-wave4",
+      "branch": "main",
+      "commit": "b31016cef572f2db85200c8fd08e37861959595d",
+      "date": "2026-12-23T07:19:48Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-23T07:20:23Z",
+        "tagCommit": {
+          "oid": "b31016cef572f2db85200c8fd08e37861959595d"
+        }
+      }
+    },
+    {
       "name": "erdos-142-state-of-the-frontier",
       "branch": "main",
       "commit": "29f1e642339c84f60dcfa7f6dd3cc9558d7c5db1",
@@ -777,6 +793,22 @@
         "publishedAt": "2026-12-21T02:31:59Z",
         "tagCommit": {
           "oid": "41d1c9194d3a68a6b521e645dd9264f0184e90d2"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-unexplored-frontiers",
+      "branch": "main",
+      "commit": "35630914cc4ee41d7a2fd4200d58b18fe34a3d39",
+      "date": "2026-12-23T07:30:21Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-23T07:30:36Z",
+        "tagCommit": {
+          "oid": "35630914cc4ee41d7a2fd4200d58b18fe34a3d39"
         }
       }
     },
