@@ -1,6 +1,6 @@
 # Master Lean 4 Theorem & Lemma Glossary (`ISR-IPB v75.0`)
 
-- **Generated (UTC):** `2026-12-23T02:00:00Z`
+- **Generated (UTC):** `2026-12-23T02:05:00Z`
 - **Live CI-GREEN Lean 4 Suites:** **90** (`18` Campaign Zero-Mathlib · `81` All Zero-Mathlib · `9` Mathlib · `0` Local Staging)
 - **Total Verified Declarations:** **49,681** (`48,689` theorems + `992` lemmas across `3,351` `.lean` files / `1,593,800` lines)
 - **Flagship Wave 3 Target M03 & M18 (`0TH-2026-083`):** `0thernes/erdos-142-m03-f5-r4-effective` (`v1.0.0`, `1a96242e`, CI `#51221361866` SUCCESS, `13` proof files / `14` `.lean` files, `12,504` proof lines, `581` theorems, `42/42` audited crowns).
