@@ -1,6 +1,6 @@
 {
-  "started": "2026-12-22T22:57:55+00:00",
-  "captured": "2026-12-22T22:58:08+00:00",
+  "started": "2026-12-23T01:15:53+00:00",
+  "captured": "2026-12-23T01:16:07+00:00",
   "repositories": [
     {
       "name": "capset-4a-world-record-lean4",
@@ -220,6 +220,22 @@
       }
     },
     {
+      "name": "erdos-142-battlespace-campaign-v65",
+      "branch": "main",
+      "commit": "67b940d126e6a5996c187634c2cc902e290dd00e",
+      "date": "2026-12-22T23:51:38Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-22T23:46:16Z",
+        "tagCommit": {
+          "oid": "67b940d126e6a5996c187634c2cc902e290dd00e"
+        }
+      }
+    },
+    {
       "name": "erdos-142-beal-order3-jet-windows",
       "branch": "main",
       "commit": "cd7322cc4fa095f9d8d169793f0b4f617ac531d5",
@@ -382,6 +398,22 @@
       }
     },
     {
+      "name": "erdos-142-eleven-blindspots",
+      "branch": "main",
+      "commit": "eeb17d779e75be9c4c3d4d7823feea70e9c52983",
+      "date": "2026-12-23T00:50:55Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-23T00:51:24Z",
+        "tagCommit": {
+          "oid": "eeb17d779e75be9c4c3d4d7823feea70e9c52983"
+        }
+      }
+    },
+    {
       "name": "erdos-142-fifty-omni-frontier-discoveries",
       "branch": "main",
       "commit": "380717d1817fc98821ed206b95b042a6da8956c9",
@@ -403,8 +435,8 @@
     {
       "name": "erdos-142-frontier-dossier",
       "branch": "main",
-      "commit": "dc15559024cc4cc422d59c03a5a27d8fab9647cf",
-      "date": "2026-12-22T07:55:27Z",
+      "commit": "5b26817eb7e2195bad4491fa5b8df5483be7a6c0",
+      "date": "2026-12-23T01:07:46Z",
       "archived": false,
       "signature": null,
       "checks": "SUCCESS",
@@ -683,8 +715,8 @@
     {
       "name": "erdos142-battlespace-dashboard",
       "branch": "main",
-      "commit": "24e80a9bf2d7796f005048a8168febbff56a7e89",
-      "date": "2026-12-22T22:47:40Z",
+      "commit": "60b450f2a99cf42817168b1f26330ae7f2dac55a",
+      "date": "2026-12-22T23:01:00Z",
       "archived": false,
       "signature": null,
       "checks": "SUCCESS",

@@ -57,7 +57,7 @@ class TestPage(unittest.TestCase):
             if href.startswith("#"):
                 self.assertIn(href[1:],tree.names)
             elif not href.startswith("https://"):
-                self.assertIn(href,("observations.json","inventory.json","topics.json","SHA256SUMS","atlas-v56.html","atlas-v57.html","atlas-v58.html","atlas-v59.html","atlas-v60.html","atlas-v61.html","atlas-v62.html","atlas-v63.html","atlas-v64.html","atlas-v65.html","atlas-v66.html","LEAN_THEOREM_GLOSSARY_v62.json","LEAN_THEOREM_GLOSSARY_v62.md","LEAN_THEOREM_GLOSSARY_v63.json","LEAN_THEOREM_GLOSSARY_v63.md","LEAN_THEOREM_GLOSSARY_v65.json","LEAN_THEOREM_GLOSSARY_v65.md","LEAN_THEOREM_GLOSSARY_v66.json","LEAN_THEOREM_GLOSSARY_v66.md"))
+                self.assertIn(href,("observations.json","inventory.json","topics.json","SHA256SUMS","atlas-v56.html","atlas-v57.html","atlas-v58.html","atlas-v59.html","atlas-v60.html","atlas-v61.html","atlas-v62.html","atlas-v63.html","atlas-v64.html","atlas-v65.html","atlas-v66.html","atlas-v67.html","LEAN_THEOREM_GLOSSARY_v62.json","LEAN_THEOREM_GLOSSARY_v62.md","LEAN_THEOREM_GLOSSARY_v63.json","LEAN_THEOREM_GLOSSARY_v63.md","LEAN_THEOREM_GLOSSARY_v65.json","LEAN_THEOREM_GLOSSARY_v65.md","LEAN_THEOREM_GLOSSARY_v66.json","LEAN_THEOREM_GLOSSARY_v66.md","LEAN_THEOREM_GLOSSARY_v67.json","LEAN_THEOREM_GLOSSARY_v67.md"))
         for n in range(1,42):
             self.assertIn(f"M{n:02}",tree.names)
         for r in self.obs["repositories"]:

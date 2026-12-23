@@ -168,6 +168,19 @@
       "Checksums": 1
     }
   },
+  "erdos-142-battlespace-campaign-v65": {
+    "commit": "67b940d126e6a5996c187634c2cc902e290dd00e",
+    "files": 72,
+    "inventory": "6112dce5bf45d2f42fcda047bd09fec53537f4ffb358edc5056e84da8478de79",
+    "groups": {
+      "Lean": 42,
+      "TeX": 1,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
   "erdos-142-beal-order3-jet-windows": {
     "commit": "cd7322cc4fa095f9d8d169793f0b4f617ac531d5",
     "files": 55,
@@ -285,6 +298,19 @@
       "Checksums": 1
     }
   },
+  "erdos-142-eleven-blindspots": {
+    "commit": "eeb17d779e75be9c4c3d4d7823feea70e9c52983",
+    "files": 33,
+    "inventory": "071ba5589aa55a3611d12380f9363485b29ea87e777b67fa9e4b7f18a4c50b09",
+    "groups": {
+      "Lean": 16,
+      "TeX": 1,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
   "erdos-142-fifty-omni-frontier-discoveries": {
     "commit": "380717d1817fc98821ed206b95b042a6da8956c9",
     "files": 65,
@@ -299,9 +325,9 @@
     }
   },
   "erdos-142-frontier-dossier": {
-    "commit": "dc15559024cc4cc422d59c03a5a27d8fab9647cf",
+    "commit": "5b26817eb7e2195bad4491fa5b8df5483be7a6c0",
     "files": 2358,
-    "inventory": "03bc2dd013a0849e0699d8fe96da64580781b937cc6baf132e58dbd6cefa4735",
+    "inventory": "f71be7f8084cdd9e8ee507b2f97454e316e2180e606a5a8d7614d02d06ea98e5",
     "groups": {
       "Lean": 668,
       "TeX": 168,
@@ -507,9 +533,9 @@
     }
   },
   "erdos142-battlespace-dashboard": {
-    "commit": "24e80a9bf2d7796f005048a8168febbff56a7e89",
-    "files": 37,
-    "inventory": "f7fb021d0edb26d51d67166e0e7442bad5cf423d4c32f08528cc78b8927ae569",
+    "commit": "60b450f2a99cf42817168b1f26330ae7f2dac55a",
+    "files": 40,
+    "inventory": "e5614c20f5efccd221d3fc61cc856f9fe9e8bc2b835f91d5180c7a77f3c7659e",
     "groups": {
       "Lean": 0,
       "TeX": 0,
