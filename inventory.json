@@ -415,6 +415,19 @@
       "Checksums": 1
     }
   },
+  "erdos-142-karam-z4-exponential-and-extremals": {
+    "commit": "bd3857391ea14c3307b5b35704a0fb45ffe0dcc1",
+    "files": 33,
+    "inventory": "7204d6a12bf6106cbb790cd74c1768d09270e3dc3725c3c4a9c144d4c1a9b650",
+    "groups": {
+      "Lean": 13,
+      "TeX": 1,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
   "erdos-142-m03-f5-r4-effective": {
     "commit": "1a96242e3076355162e8c8a36a5cefbeb871a871",
     "files": 39,
@@ -624,9 +637,9 @@
     }
   },
   "erdos142-battlespace-dashboard": {
-    "commit": "6146bdf97837f05a2715b7b856376499b5a55019",
-    "files": 64,
-    "inventory": "a7b2f2746de01490211bb4da8d7765b8e4176c6367291907eb1f6435432c4367",
+    "commit": "a1a4e13ff40c5f4245c95f7a2f394680a3e566c6",
+    "files": 65,
+    "inventory": "c584eb77330c53133de1080d63a22c873d7e3f041cc5fa1281a129b4323c7065",
     "groups": {
       "Lean": 0,
       "TeX": 0,

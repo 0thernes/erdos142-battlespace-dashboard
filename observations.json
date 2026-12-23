@@ -1,6 +1,6 @@
 {
-  "started": "2026-12-23T05:54:00+00:00",
-  "captured": "2026-12-23T05:54:17+00:00",
+  "started": "2026-12-23T06:19:50+00:00",
+  "captured": "2026-12-23T06:20:07+00:00",
   "repositories": [
     {
       "name": "capset-4a-world-record-lean4",
@@ -548,6 +548,22 @@
       }
     },
     {
+      "name": "erdos-142-karam-z4-exponential-and-extremals",
+      "branch": "main",
+      "commit": "bd3857391ea14c3307b5b35704a0fb45ffe0dcc1",
+      "date": "2026-12-23T06:14:20Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-23T06:14:35Z",
+        "tagCommit": {
+          "oid": "bd3857391ea14c3307b5b35704a0fb45ffe0dcc1"
+        }
+      }
+    },
+    {
       "name": "erdos-142-m03-f5-r4-effective",
       "branch": "main",
       "commit": "1a96242e3076355162e8c8a36a5cefbeb871a871",
@@ -827,8 +843,8 @@
     {
       "name": "erdos142-battlespace-dashboard",
       "branch": "main",
-      "commit": "6146bdf97837f05a2715b7b856376499b5a55019",
-      "date": "2026-12-23T05:30:08Z",
+      "commit": "a1a4e13ff40c5f4245c95f7a2f394680a3e566c6",
+      "date": "2026-12-23T05:56:45Z",
       "archived": false,
       "signature": null,
       "checks": "SUCCESS",
