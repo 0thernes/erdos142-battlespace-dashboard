@@ -73,3 +73,7 @@ The capture records a UTC observation interval. Recheck the topic summaries, ups
 ## Attribution
 
 Alexander Stephen Donahue · Independent Researcher, Spokane, Washington · [ORCID 0009-0006-8168-9648](https://orcid.org/0009-0006-8168-9648). AI-assisted research and editorial work. See [CITATION.cff](CITATION.cff) and the [Apache-2.0 license notice](LICENSE).
+
+## Four-atlas current evidence
+
+See the [maintained ISR Battlespace Atlas](atlas-suite/README.md), synchronized from the [four-atlas public evidence hub](https://0thernes.github.io/erdos-142-atlas/atlas-suite/). Historical editions are retained; current numerical status and proof scope are distinguished.
