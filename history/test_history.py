@@ -16,6 +16,11 @@ class History(unittest.TestCase):
         rows=self.meta['archivedReferences']
         self.assertGreaterEqual(occ,len(rows));self.assertEqual(len(rows),len({(r['label'],r['url']) for r in rows}))
         self.assertTrue(all(r['origins'] for r in rows))
+        self.assertEqual(sum(r['occurrences'] for r in rows),occ)
+        for r in rows:
+            self.assertEqual(set(r['originCounts']),set(r['origins']))
+            self.assertEqual(sum(r['originCounts'].values()),r['occurrences'])
+            self.assertTrue(all(isinstance(v,int) and v>0 for v in r['originCounts'].values()))
     def test_public_only(self):
         for x in self.meta['files']:self.assertFalse('/' in x['file'])
         self.assertNotIn('file://',(D/'index.html').read_text(encoding='utf8'))

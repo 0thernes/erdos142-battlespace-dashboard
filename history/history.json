@@ -1099,2205 +1099,3465 @@
       "url": "https://github.com/0thernes/erdos-142-iter136-audited-lean4",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "131/131 Audited Lean 4 Suite ↗",
       "url": "https://github.com/0thernes/erdos-142-iter136-audited-lean4",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "41 topics",
       "url": "#topics",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "All-5-Pattern α⁸ Varieties, Natural Barriers, Flag PSD, Rosa & Korsky–Zhi–Rudin (0TH-2026-098 · Wave-6 #2 · v1.0.0 · CI #51412599280) ↗",
       "url": "https://github.com/0thernes/erdos-142-u3-alpha8-flag-psd-barrier-rosa-korsky",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "All-5-Pattern α⁸ Varieties, Natural Barriers, Flag PSD, Rosa &amp; Korsky–Zhi–Rudin (0TH-2026-098 · Wave-6 #2 · v1.0.0)",
       "url": "https://github.com/0thernes/erdos-142-u3-alpha8-flag-psd-barrier-rosa-korsky",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "All-Order Gowers &amp; Extremals (0TH-2026-080)",
       "url": "https://github.com/0thernes/erdos-142-all-order-gowers-nilpotent-extremals",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "All-Order Gowers, UT_{s+1}(ℤ) & Extremals (0TH-2026-080) ↗",
       "url": "https://github.com/0thernes/erdos-142-all-order-gowers-nilpotent-extremals",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Atlas",
       "url": "https://github.com/0thernes/erdos-142-atlas",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Atlas PDF ↗",
       "url": "https://0thernes.github.io/erdos-142-atlas/white-paper/ERDOS_142_ATLAS.pdf",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Atlas dossier ↗",
       "url": "https://0thernes.github.io/erdos-142-atlas/dossier.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Campaign v57",
       "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v57",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Campaign v57 ↗",
       "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v57",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Campaign v58",
       "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v58",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Campaign v58 ↗",
       "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v58",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Campaign v59",
       "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v59",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Campaign v59 ↗",
       "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v59",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Campaign v60",
       "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v60",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Campaign v60 ↗",
       "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v60",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Campaign v61",
       "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v61",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Campaign v61 ↗",
       "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v61",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Campaign v62",
       "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v62",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Campaign v62 ↗",
       "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v62",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Campaign v63",
       "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v63",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Campaign v63 ↗",
       "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v63",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Campaign v64 Lean 4 Suite",
       "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v64",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Campaign v64 Lean 4 Suite ↗",
       "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v64",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Campaign v65 Lean 4 Suite (0TH-2026-077)",
       "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v65",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Campaign v65 Lean 4 Suite (0TH-2026-077) ↗",
       "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v65",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Campaign v67 17-Metric Strike (0TH-2026-082)",
       "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v67",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Campaign v67 17-Metric Strike (0TH-2026-082) ↗",
       "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v67",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Centennial PFR F₂ⁿ, Regular Bohr, Krachun 2026 Paley Chains &gt;3/4, Skew-Corners &amp; 4-AP SA_R2 (0TH-2026-100 · Wave-6 #1 · v1.0.0)",
       "url": "https://github.com/0thernes/erdos-142-pfr-bohr-skew-corners-and-paley-chains",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Centennial PFR F₂ⁿ, Regular Bohr, Krachun 2026 Paley Chains >3/4, Skew-Corners & 4-AP SA_R2 (0TH-2026-100 · Wave-6 #1 · v1.0.0 · CI #51419108290) ↗",
       "url": "https://github.com/0thernes/erdos-142-pfr-bohr-skew-corners-and-paley-chains",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Containers, Biased Beck, Sabatini Class-2, Shockwaves &amp; Entropic U³/Knapp (0TH-2026-102 · v1.0.0)",
       "url": "https://github.com/0thernes/erdos-142-containers-beck-sabatini-supersat-and-entropic-u3",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Coset-Derangement (ℤ/6ℤ)ⁿ & All-k GvN (0TH-2026-090) ↗",
       "url": "https://github.com/0thernes/erdos-142-coset-derangement-z6-and-allk-gvn",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Coset-Derangement (ℤ/6ℤ)ⁿ &amp; All-k GvN (0TH-2026-090)",
       "url": "https://github.com/0thernes/erdos-142-coset-derangement-z6-and-allk-gvn",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Eleven-Blindspot Strike (0TH-2026-076)",
       "url": "https://github.com/0thernes/erdos-142-eleven-blindspots",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Eleven-Blindspot Strike (0TH-2026-076) ↗",
       "url": "https://github.com/0thernes/erdos-142-eleven-blindspots",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Finite bounds",
       "url": "#bounds",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Five Grand Singularities S1–S5 (0TH-2026-079) ↗",
       "url": "https://github.com/0thernes/erdos-142-five-singularities-s1-s5",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Five Singularities S1–S5 (0TH-2026-079)",
       "url": "https://github.com/0thernes/erdos-142-five-singularities-s1-s5",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Freiman 3k−4, Vosper, Nullstellensatz, Ruzsa Modeling & Positional Games (0TH-2026-095 · Wave-5 #1 · Z/8Z Density Paradox)",
       "url": "https://github.com/0thernes/erdos-142-freiman3k4-vosper-nullstellensatz-and-ruzsa-modeling",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Freiman 3k−4, Vosper, Nullstellensatz, Ruzsa Modeling & Positional Games (0TH-2026-095 · Wave-5 #1 · Z/8Z Density Paradox) ↗",
       "url": "https://github.com/0thernes/erdos-142-freiman3k4-vosper-nullstellensatz-and-ruzsa-modeling",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Frontier Dossier",
       "url": "https://github.com/0thernes/erdos-142-frontier-dossier",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Frontier Dossier ↗",
       "url": "https://github.com/0thernes/erdos-142-frontier-dossier",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Furstenberg–Sárközy ℤ, Peluse p^{11/12}, #10614 AST, RTTV & Order-8 Corners (0TH-2026-097 · Wave-5 #2 · v1.0.0 · CI #51360031831) ↗",
       "url": "https://github.com/0thernes/erdos-142-sarkozy-peluse-hardy-rttv-crowns",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Furstenberg–Sárközy ℤ, Peluse p^{11/12}, #10614 AST, RTTV &amp; Order-8 Corners (0TH-2026-097 · Wave-5 #2 · v1.0.0)",
       "url": "https://github.com/0thernes/erdos-142-sarkozy-peluse-hardy-rttv-crowns",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Glossary JSON (v100) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v100.json",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Glossary JSON (v103) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v103.json",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Glossary JSON (v104) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v104.json",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Glossary JSON (v105) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v105.json",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Glossary JSON (v106) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v106.json",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Glossary JSON (v108) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v108.json",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Glossary JSON (v109) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v109.json",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Glossary JSON (v67) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v67.json",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Glossary JSON (v70) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v70.json",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Glossary JSON (v71) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v71.json",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Glossary JSON (v72) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v72.json",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Glossary JSON (v75) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v75.json",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Glossary JSON (v77) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v77.json",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Glossary JSON (v83) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v83.json",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Glossary JSON (v85) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v85.json",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Glossary JSON (v87) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v87.json",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Glossary JSON (v88) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v88.json",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Glossary JSON (v89) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v89.json",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Glossary JSON (v90) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v90.json",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Glossary JSON (v91) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v91.json",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Glossary JSON (v92) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v92.json",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Glossary JSON (v93) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v93.json",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Glossary JSON (v95) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v95.json",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Glossary JSON (v96) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v96.json",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Glossary JSON (v99) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v99.json",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Hypergraph Containers, Biased Beck, Sabatini Class-2, Shockwaves & Entropic U³/Knapp (0TH-2026-102 · v1.0.0 · CI #51446102956) ↗",
       "url": "https://github.com/0thernes/erdos-142-containers-beck-sabatini-supersat-and-entropic-u3",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v100.0 Atlas ↗",
       "url": "atlas-v100.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v101.0 Atlas ↗",
       "url": "atlas-v101.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v102.0 Atlas ↗",
       "url": "atlas-v102.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v103.0 Atlas ↗",
       "url": "atlas-v103.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v104.0 Atlas ↗",
       "url": "atlas-v104.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v105.0 Atlas ↗",
       "url": "atlas-v105.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v106.0 Atlas ↗",
       "url": "atlas-v106.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v108.0 Atlas ↗",
       "url": "atlas-v108.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v59.0 Atlas",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v59.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v60.0 Atlas",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v60.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v61.0 Atlas",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v61.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v62.0 Atlas",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v62.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v63.0 Atlas",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v63.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v64.0 Atlas",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v64.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v65.0 Atlas",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v65.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v66.0 Atlas",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v66.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v67.0 Atlas &amp; Frontier Dossier Hub",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v67.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v68.0 Atlas",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v68.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v70.0 Master Battlespace Atlas, Target M04 War-Room &amp; Frontier Dossier Hub (0TH-2026-078 + 86-Suite 48,412-Decl Glossary)",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v70.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v72.0 Unified 12-Tab Master Battlespace Atlas, Five Singularities S1–S5 + M04 War-Rooms & Frontier Dossier Hub (0TH-079 + 0TH-080 + 0TH-081 + 88-Suite 48,968-Decl Glossary) ↗",
       "url": "atlas-v72.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v74.0 Unified 12-Tab Master Battlespace Atlas & Frontier Dossier Hub (0TH-081 7-Pillar OP-10..21 Inspector + 0TH-080 + 126/126 Rankin + 88-Suite 48,968-Decl Glossary) ↗",
       "url": "atlas-v74.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v75.0 Apex Unified 12-Tab Master Battlespace Atlas, Target M03/M18 + S1–S5 + M04 War-Rooms & Frontier Dossier Hub (0TH-083 + 0TH-082 + 90-Suite 49,681-Decl Glossary) ↗",
       "url": "atlas-v75.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v76.0 Unified 12-Tab Master Battlespace Atlas & Frontier Dossier Hub (0TH-082 17-Metric Strike + Interactive 3-Tool Lab + 0TH-083 + 0TH-081 + 90-Suite 49,681-Decl Glossary) ↗",
       "url": "atlas-v76.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v77.0 Atlas (0TH-084 Ten-Frontiers) ↗",
       "url": "atlas-v77.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v78.0 Atlas ↗",
       "url": "atlas-v78.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v79.0 Atlas ↗",
       "url": "atlas-v79.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v80.0 Atlas ↗",
       "url": "atlas-v80.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v81.0 Atlas ↗",
       "url": "atlas-v81.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v82.0 Hostile-Referee Red-Teamed Apex Unified 12-Tab Master Battlespace Atlas & Frontier Dossier Hub (7 Honest Downgrades: M02/08/09/15/25 & F02/06 → Split · Purged False \"ONLY Mathlib\" 4c Claim · 16 Contested H2H vs 13 Niche #1 · B29 Monorepo Sorry & Prose-Transfer Fence · 40 Ops P0–P7 · 06:20 UTC Wave-4 Radar (1/8 Graduated CI #51263813109 + 7 Local Staging [0 Flips]) · ALL 4 Interactive War-Rooms · 126/126 Exact Rankin · 91-Suite 49,956-Decl Glossary) ↗",
       "url": "atlas-v82.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v83.0 Atlas ↗",
       "url": "atlas-v83.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v84.0 Atlas ↗",
       "url": "atlas-v84.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v85.0 Atlas ↗",
       "url": "atlas-v85.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v86.0 Atlas ↗",
       "url": "atlas-v86.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v87.0 Atlas ↗",
       "url": "atlas-v87.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v88.0 Atlas ↗",
       "url": "atlas-v88.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v89.0 Atlas ↗",
       "url": "atlas-v89.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v90.0 Atlas ↗",
       "url": "atlas-v90.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v91.0 Atlas ↗",
       "url": "atlas-v91.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v92.0 Atlas ↗",
       "url": "atlas-v92.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v93.0 Atlas ↗",
       "url": "atlas-v93.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v94.0 Atlas ↗",
       "url": "atlas-v94.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v95.0 Atlas ↗",
       "url": "atlas-v95.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v96.0 Atlas ↗",
       "url": "atlas-v96.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v97.0 Atlas ↗",
       "url": "atlas-v97.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v98.0 Atlas ↗",
       "url": "atlas-v98.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "ISR-IPB v99.0 Atlas ↗",
       "url": "atlas-v99.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Karam (ℤ/4ℤ)ⁿ + c₃(ℤ/4ℤ)=42 + Heis₃(𝔽₃) (0TH-2026-085)",
       "url": "https://github.com/0thernes/erdos-142-karam-z4-exponential-and-extremals",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Karam (ℤ/4ℤ)ⁿ + c₃(ℤ/4ℤ)=42 + Heis₃(𝔽₃) (0TH-2026-085) ↗",
       "url": "https://github.com/0thernes/erdos-142-karam-z4-exponential-and-extremals",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Kneser, All-Prime EG & Tier-9 Rankin (0TH-2026-089) ↗",
       "url": "https://github.com/0thernes/erdos-142-kneser-eg-all-tier-frontier",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Kneser, All-Prime EG &amp; Tier-9 Rankin (0TH-2026-089)",
       "url": "https://github.com/0thernes/erdos-142-kneser-eg-all-tier-frontier",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "LEAN_THEOREM_GLOSSARY_v100.json",
       "url": "LEAN_THEOREM_GLOSSARY_v100.json",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "LEAN_THEOREM_GLOSSARY_v103.json",
       "url": "LEAN_THEOREM_GLOSSARY_v103.json",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "LEAN_THEOREM_GLOSSARY_v104.json",
       "url": "LEAN_THEOREM_GLOSSARY_v104.json",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "LEAN_THEOREM_GLOSSARY_v105.json",
       "url": "LEAN_THEOREM_GLOSSARY_v105.json",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "LEAN_THEOREM_GLOSSARY_v106.json",
       "url": "LEAN_THEOREM_GLOSSARY_v106.json",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "LEAN_THEOREM_GLOSSARY_v108.json",
       "url": "LEAN_THEOREM_GLOSSARY_v108.json",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "LEAN_THEOREM_GLOSSARY_v109.json",
       "url": "LEAN_THEOREM_GLOSSARY_v109.json",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "LEAN_THEOREM_GLOSSARY_v77.json",
       "url": "LEAN_THEOREM_GLOSSARY_v77.json",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "LEAN_THEOREM_GLOSSARY_v83.json",
       "url": "LEAN_THEOREM_GLOSSARY_v83.json",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "LEAN_THEOREM_GLOSSARY_v85.json",
       "url": "LEAN_THEOREM_GLOSSARY_v85.json",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "LEAN_THEOREM_GLOSSARY_v87.json",
       "url": "LEAN_THEOREM_GLOSSARY_v87.json",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "LEAN_THEOREM_GLOSSARY_v88.json",
       "url": "LEAN_THEOREM_GLOSSARY_v88.json",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "LEAN_THEOREM_GLOSSARY_v89.json",
       "url": "LEAN_THEOREM_GLOSSARY_v89.json",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "LEAN_THEOREM_GLOSSARY_v90.json",
       "url": "LEAN_THEOREM_GLOSSARY_v90.json",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "LEAN_THEOREM_GLOSSARY_v91.json",
       "url": "LEAN_THEOREM_GLOSSARY_v91.json",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "LEAN_THEOREM_GLOSSARY_v92.json",
       "url": "LEAN_THEOREM_GLOSSARY_v92.json",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "LEAN_THEOREM_GLOSSARY_v93.json",
       "url": "LEAN_THEOREM_GLOSSARY_v93.json",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "LEAN_THEOREM_GLOSSARY_v95.json",
       "url": "LEAN_THEOREM_GLOSSARY_v95.json",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "LEAN_THEOREM_GLOSSARY_v96.json",
       "url": "LEAN_THEOREM_GLOSSARY_v96.json",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "LEAN_THEOREM_GLOSSARY_v99.json",
       "url": "LEAN_THEOREM_GLOSSARY_v99.json",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lampert Linear Reverse Rank & Six Frontiers (0TH-2026-094 · B19 Closed · 61st Paley p=709 · ∀D=2b ∞ · SA_R3(17))",
       "url": "https://github.com/0thernes/erdos-142-linear-reverse-rank-tier8-frontier",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lampert Linear Reverse Rank & Six Frontiers (0TH-2026-094 · B19/OP-14B Closed · 61st Paley p=709 · ∀D=2b ∞ · SA_R3(17)) ↗",
       "url": "https://github.com/0thernes/erdos-142-linear-reverse-rank-tier8-frontier",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean 4 Glossary TOC (v100 · 104 Suites / 55,560 Decls) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v100.md",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean 4 Glossary TOC (v103 · 105 Suites / 55,846 Decls) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v103.md",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean 4 Glossary TOC (v104 · 107 Suites / 56,539 Decls) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v104.md",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean 4 Glossary TOC (v105 · 110 Suites / 57,645 Decls) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v105.md",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean 4 Glossary TOC (v106 · 111 Suites / 58,049 Decls) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v106.md",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean 4 Glossary TOC (v108 · 112 Suites / 58,510 Decls) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v108.md",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean 4 Glossary TOC (v109 · 113 Suites / 58,672 Decls) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v109.md",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean 4 Glossary TOC (v67) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v67.md",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean 4 Glossary TOC (v70) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v70.md",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean 4 Glossary TOC (v71) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v71.md",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean 4 Glossary TOC (v72) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v72.md",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean 4 Glossary TOC (v75) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v75.md",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean 4 Glossary TOC (v77 · 91 Suites) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v77.md",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean 4 Glossary TOC (v83 · 92 Suites / 50,230 Thms) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v83.md",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean 4 Glossary TOC (v85 · 93 Suites / 50,625 Thms) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v85.md",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean 4 Glossary TOC (v87 · 94 Suites / 50,898 Thms) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v87.md",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean 4 Glossary TOC (v88 · 95 Suites / 51,379 Thms) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v88.md",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean 4 Glossary TOC (v89 · 96 Suites / 51,868 Decls) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v89.md",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean 4 Glossary TOC (v90 · 97 Suites / 52,120 Decls) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v90.md",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean 4 Glossary TOC (v91 · 98 Suites / 52,648 Decls) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v91.md",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean 4 Glossary TOC (v92 · 99 Suites / 52,850 Decls) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v92.md",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean 4 Glossary TOC (v93 · 100 Suites / 53,365 Decls) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v93.md",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean 4 Glossary TOC (v95 · 101 Suites / 53,806 Decls) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v95.md",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean 4 Glossary TOC (v96 · 102 Suites / 54,120 Decls) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v96.md",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean 4 Glossary TOC (v99 · 103 Suites / 54,404 Decls) ↗",
       "url": "LEAN_THEOREM_GLOSSARY_v99.md",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean Glossary MD (v100 · 104 Suites / 55,560 Decls)",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v100.md",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean Glossary MD (v103 · 105 Suites / 55,846 Decls)",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v103.md",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean Glossary MD (v104 · 107 Suites / 56,539 Decls)",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v104.md",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean Glossary MD (v105 · 110 Suites / 57,645 Decls)",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v105.md",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean Glossary MD (v106 · 111 Suites / 58,049 Decls)",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v106.md",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean Glossary MD (v108 · 112 Suites / 58,510 Decls)",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v108.md",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean Glossary MD (v109 · 113 Suites / 58,672 Decls)",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v109.md",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean Glossary MD (v66)",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v66.md",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean Glossary MD (v67)",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v67.md",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean Glossary MD (v70)",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v70.md",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean Glossary MD (v77 · 91 Suites)",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v77.md",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean Glossary MD (v85 · 93 Suites / 50,625 Decls)",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v85.md",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean Glossary MD (v87 · 94 Suites / 50,898 Decls)",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v87.md",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean Glossary MD (v88 · 95 Suites / 51,379 Decls)",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v88.md",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean Glossary MD (v89 · 96 Suites / 51,868 Decls)",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v89.md",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean Glossary MD (v90 · 97 Suites / 52,120 Decls)",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v90.md",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean Glossary MD (v91 · 98 Suites / 52,648 Decls)",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v91.md",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean Glossary MD (v92 · 99 Suites / 52,850 Decls)",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v92.md",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean Glossary MD (v93 · 100 Suites / 53,365 Decls)",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v93.md",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean Glossary MD (v95 · 101 Suites / 53,806 Decls)",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v95.md",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean Glossary MD (v96 · 102 Suites / 54,120 Decls)",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v96.md",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Lean Glossary MD (v99 · 103 Suites / 54,404 Decls)",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v99.md",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "MRST v2.0.0 All-Prime (∀p≥5)",
       "url": "https://github.com/0thernes/erdos142-mrst-all-prime",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "MRST v2.0.0 All-Prime (∀p≥5) ↗",
       "url": "https://github.com/0thernes/erdos142-mrst-all-prime",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Meta-Barriers, U^{2,2r}/U^{3,2r} Sifting, Mixed VdW Primality Iff, Flag-SOS Non-Commonality & Odd-k=5 A₅ (0TH-2026-099 · Wave-6 #3 · v1.0.0 · CI #51417088630) ↗",
       "url": "https://github.com/0thernes/erdos-142-metabarriers-u2r-vdw-flags-and-ramsey-multiplicity",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Meta-Barriers, U^{2,2r}/U^{3,2r} Sifting, Mixed VdW Primality Iff, Flag-SOS Non-Commonality &amp; Odd-k=5 A₅ (0TH-2026-099 · Wave-6 #3 · v1.0.0)",
       "url": "https://github.com/0thernes/erdos-142-metabarriers-u2r-vdw-flags-and-ramsey-multiplicity",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Norm Varieties, Non-Abelian K⁴-BSG & QC₅ (0TH-2026-092 · Green #13 α⁶ & S₃ 44<48) ↗",
       "url": "https://github.com/0thernes/erdos-142-norm-varieties-schoen-bsg-and-qc5-obstructions",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Norm Varieties, Non-Abelian K⁴-BSG &amp; QC₅ (0TH-2026-092 · Green #13 α⁶ &amp; S₃ 44&lt;48)",
       "url": "https://github.com/0thernes/erdos-142-norm-varieties-schoen-bsg-and-qc5-obstructions",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Omnidomain Hubička FIN_k, Bochner–Delsarte, NOF Footnote-4, Quantum U³ CCZ & Curved Behrend (0TH-2026-101 · Wave-6 #4 · v1.0.0 · CI #51428587467) ↗",
       "url": "https://github.com/0thernes/erdos-142-omnidomain-atg-nof-fink-dual-and-nonclassical-crowns",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Omnidomain Hubička FIN_k, Bochner–Delsarte, NOF Footnote-4, Quantum U³ CCZ &amp; Curved Behrend (0TH-2026-101 · Wave-6 #4 · v1.0.0)",
       "url": "https://github.com/0thernes/erdos-142-omnidomain-atg-nof-fink-dual-and-nonclassical-crowns",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Open the research guide",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Ops 10–21 Campaign (0TH-2026-081)",
       "url": "https://github.com/0thernes/erdos-142-ops10-to-21-campaign-v67",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Ops 10–21 Campaign v67 (0TH-2026-081) ↗",
       "url": "https://github.com/0thernes/erdos-142-ops10-to-21-campaign-v67",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Problem statement ↗",
       "url": "https://www.erdosproblems.com/142",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Read the source-pinned research and correction ledger",
       "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/12676fdaa02196ed9e50866c80d2e02defadaffa/docs/TRIPLE_CROWN_VERIFICATION_2026-12-24.md",
       "origins": [
         "verification"
-      ]
+      ],
+      "originCounts": {
+        "verification": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Repositories",
       "url": "#repositories",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Research archive",
       "url": "https://github.com/0thernes/0thernes-research-archive",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Sanders Bogolyubov–Ruzsa, Bonami–KKL, Mann–Lindström–Dirac, Cyclic B₂[2] Dip & Off-Diagonal p=13 Overtake (0TH-2026-096 · Wave-5 #3) ↗",
       "url": "https://github.com/0thernes/erdos-142-sanders-bogolyubov-bonami-mann-and-sidon-extremals",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Seven Frontier Pillars (0TH-2026-086)",
       "url": "https://github.com/0thernes/erdos-142-seven-frontier-pillars",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Seven Frontier Pillars (0TH-2026-086) ↗",
       "url": "https://github.com/0thernes/erdos-142-seven-frontier-pillars",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Seven Zero-Mathlib Frontiers (0TH-2026-093 · Tier-10 1,022 · 60 Paley ω=12 · C₁₀₁ · Heis₅ Inv)",
       "url": "https://github.com/0thernes/erdos-142-roth-shidong-heisenberg-tier8",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Seven Zero-Mathlib Frontiers (0TH-2026-093 · Tier-10 1,022 · 60 Paley ω=12 · C₁₀₁ · Heis₅ Inv) ↗",
       "url": "https://github.com/0thernes/erdos-142-roth-shidong-heisenberg-tier8",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Six Unexplored Frontiers (0TH-2026-088)",
       "url": "https://github.com/0thernes/erdos-142-unexplored-frontiers",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Six Unexplored Frontiers (0TH-2026-088) ↗",
       "url": "https://github.com/0thernes/erdos-142-unexplored-frontiers",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Target M03 Effective r₄(𝔽₅ⁿ) & M18 (ℤ/4ℤ)ⁿ (0TH-2026-083) ↗",
       "url": "https://github.com/0thernes/erdos-142-m03-f5-r4-effective",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Target M03 Effective r₄(𝔽₅ⁿ) &amp; M18 (ℤ/4ℤ)ⁿ (0TH-2026-083)",
       "url": "https://github.com/0thernes/erdos-142-m03-f5-r4-effective",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Target M04 Higher-Order Frontier (0TH-2026-078)",
       "url": "https://github.com/0thernes/erdos-142-m04-higher-order-frontier",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Target M04 Higher-Order Frontier (0TH-2026-078) ↗",
       "url": "https://github.com/0thernes/erdos-142-m04-higher-order-frontier",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Ten-Frontier Pure-Kernel Sweep (0TH-2026-084)",
       "url": "https://github.com/0thernes/erdos-142-ten-frontiers-sweep",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Ten-Frontier Pure-Kernel Sweep (0TH-2026-084) ↗",
       "url": "https://github.com/0thernes/erdos-142-ten-frontiers-sweep",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Torus v2.0.0 Unconditional v₃≤74/243",
       "url": "https://github.com/0thernes/erdos142-torus-reducibility-v3",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Torus v2.0.0 Unconditional v₃≤74/243 ↗",
       "url": "https://github.com/0thernes/erdos142-torus-reducibility-v3",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Unconditional Analytic Crowns (0TH-2026-091 · #160 N^{1/4+ε} & Heis₅=25) ↗",
       "url": "https://github.com/0thernes/erdos-142-unconditional-analytic-crowns",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Unconditional Analytic Crowns (0TH-2026-091 · #160 N^{1/4+ε} &amp; Heis₅=25)",
       "url": "https://github.com/0thernes/erdos-142-unconditional-analytic-crowns",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Upstream records",
       "url": "#records",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Verification update for Tao 4a, 4b and 4c",
       "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/12676fdaa02196ed9e50866c80d2e02defadaffa/docs/TRIPLE_CROWN_VERIFICATION_2026-12-24.md",
       "origins": [
         "readme-verification"
-      ]
+      ],
+      "originCounts": {
+        "readme-verification": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Wave-4 Five Singularities S1–S5 (0TH-2026-087)",
       "url": "https://github.com/0thernes/erdos-142-singularities-s1-s5-wave4",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Wave-4 Five Singularities S1–S5 (0TH-2026-087) ↗",
       "url": "https://github.com/0thernes/erdos-142-singularities-s1-s5-wave4",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Wave-7 Apex: Unconditional Zero-ML Bourgain 1999 ℤ, BMS/Yang Containers & F₃(1..12), Biased Beck M_{MF}^{(1:2)}(3)=13, Sabatini Order-8 3-Way Separation, Han 𝔽_p⁵ & C₁₀₃..C₁₁₃ > 102T (0TH-2026-105 · v1.0.1 · CI #51460649747) ↗",
       "url": "https://github.com/0thernes/erdos-142-bourgain1999-r3-z-containers-beck-sabatini-and-knapp-crowns",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Wave-7 Apex: Unconditional Zero-ML Bourgain 1999 ℤ, BMS/Yang Containers &amp; F₃(1..12), Biased Beck M_{MF}^{(1:2)}(3)=13, Sabatini Order-8, Han 𝔽_p⁵ &amp; C₁₀₃..C₁₁₃ &gt; 102T (0TH-2026-105 · v1.0.1)",
       "url": "https://github.com/0thernes/erdos-142-bourgain1999-r3-z-containers-beck-sabatini-and-knapp-crowns",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Wave-7 Sovereign Crown Sweep: Erdős (1955) Mult. Table, Super-Kovács AG(3,p) &amp; Baer Cones, Two-Sided Pach–Palincza (ℤ/6ℤ)ⁿ (5.7084ⁿ &amp; 118&gt;117) &amp; All-N Sárközy &gt;0.7531 (0TH-2026-104 · v1.0.0)",
       "url": "https://github.com/0thernes/erdos-142-superkovacs-ag3-pachpalincza-z6-and-krachun-lift",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Wave-7 Sovereign Crown Sweep: Pure-ℕ Erdős (1955) Mult. Table, All-Prime Super-Kovács AG(3,p) & All-q² Baer Cones, Two-Sided Pach–Palincza (ℤ/6ℤ)ⁿ (5.7084ⁿ & 118>117) & All-N Sárközy N^{7531}<|A|^{10000} (0TH-2026-104 · v1.0.0 · CI #51456147383) ↗",
       "url": "https://github.com/0thernes/erdos-142-superkovacs-ag3-pachpalincza-z6-and-krachun-lift",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Wave-7 Sovereign Hadamard–ATG, All-Powers Energy, Cyclotomic Gauss, (ℤ/p²ℤ)ⁿ Slice Rank &amp; Lovász Θ(C₅)=√5 + C₇..C₁₅ (0TH-2026-103 · v1.0.0)",
       "url": "https://github.com/0thernes/erdos-142-hadamard-atg-powers-gauss-z9-and-lovasz-cycles",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Wave-7 Sovereign Hadamard–ATG, All-Powers Energy, Cyclotomic Gauss, All-Prime (ℤ/p²ℤ)ⁿ Slice Rank (7.847ⁿ) & Lovász Exact Θ(C₅)=√5 + C₇..C₁₅ (0TH-2026-103 · v1.0.0 · CI #51447931604) ↗",
       "url": "https://github.com/0thernes/erdos-142-hadamard-atg-powers-gauss-z9-and-lovasz-cycles",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Wave-8 Sovereign Conquest: Curvature-Sound DP1 Behrend M09 Takeover (&lt;2.584595*), Interval-Moment CRT Sárközy (0.75336), AGL(3,7) Non-Isomorphism &amp; PG(2,13) 38-Pt 2-Blocker, Exact 2-(N,k,λ) SA/Lasserre (0TH-2026-106 · v1.0.0)",
       "url": "https://github.com/0thernes/erdos-142-dp1-behrend-sarkozy-crt-ag3-and-sa-duals",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "Wave-8 Sovereign Conquest: Curvature-Sound DP1 Behrend M09 Takeover (<2.584595*), Interval-Moment CRT Sárközy (0.75336), AGL(3,7) Non-Isomorphism & PG(2,13) 38-Pt 2-Blocker, Exact 2-(N,k,λ) SA/Lasserre (0TH-2026-106 · v1.0.0 · CI #51483708506) ↗",
       "url": "https://github.com/0thernes/erdos-142-dp1-behrend-sarkozy-crt-ag3-and-sa-duals",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v100.html",
       "url": "atlas-v100.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v101.html",
       "url": "atlas-v101.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v102.html",
       "url": "atlas-v102.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v103.html",
       "url": "atlas-v103.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v104.html",
       "url": "atlas-v104.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v105.html",
       "url": "atlas-v105.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v106.html",
       "url": "atlas-v106.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v108.html",
       "url": "atlas-v108.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v56.html",
       "url": "atlas-v56.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v67.html",
       "url": "atlas-v67.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v68.html",
       "url": "atlas-v68.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v70.html",
       "url": "atlas-v70.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v71.html",
       "url": "atlas-v71.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v72.html",
       "url": "atlas-v72.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v74.html",
       "url": "atlas-v74.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v75.html",
       "url": "atlas-v75.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v76.html",
       "url": "atlas-v76.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v77.html",
       "url": "atlas-v77.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v78.html",
       "url": "atlas-v78.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v79.html",
       "url": "atlas-v79.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v80.html",
       "url": "atlas-v80.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v81.html",
       "url": "atlas-v81.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v82.html",
       "url": "atlas-v82.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v83.html",
       "url": "atlas-v83.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v84.html",
       "url": "atlas-v84.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v85.html",
       "url": "atlas-v85.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v86.html",
       "url": "atlas-v86.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v87.html",
       "url": "atlas-v87.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v88.html",
       "url": "atlas-v88.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v89.html",
       "url": "atlas-v89.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v90.html",
       "url": "atlas-v90.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v91.html",
       "url": "atlas-v91.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v92.html",
       "url": "atlas-v92.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v93.html",
       "url": "atlas-v93.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v94.html",
       "url": "atlas-v94.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v95.html",
       "url": "atlas-v95.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v96.html",
       "url": "atlas-v96.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v97.html",
       "url": "atlas-v97.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v98.html",
       "url": "atlas-v98.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "atlas-v99.html",
       "url": "atlas-v99.html",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "erdos-142-all-order-gowers-nilpotent-extremals",
       "url": "https://github.com/0thernes/erdos-142-all-order-gowers-nilpotent-extremals",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "erdos-142-battlespace-campaign-v67",
       "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v67",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "erdos-142-coset-derangement-z6-and-allk-gvn",
       "url": "https://github.com/0thernes/erdos-142-coset-derangement-z6-and-allk-gvn",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "erdos-142-eleven-blindspots",
       "url": "https://github.com/0thernes/erdos-142-eleven-blindspots",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "erdos-142-five-singularities-s1-s5",
       "url": "https://github.com/0thernes/erdos-142-five-singularities-s1-s5",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "erdos-142-freiman3k4-vosper-nullstellensatz-and-ruzsa-modeling",
       "url": "https://github.com/0thernes/erdos-142-freiman3k4-vosper-nullstellensatz-and-ruzsa-modeling",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "erdos-142-iter136-audited-lean4",
       "url": "https://github.com/0thernes/erdos-142-iter136-audited-lean4",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "erdos-142-karam-z4-exponential-and-extremals",
       "url": "https://github.com/0thernes/erdos-142-karam-z4-exponential-and-extremals",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "erdos-142-kneser-eg-all-tier-frontier",
       "url": "https://github.com/0thernes/erdos-142-kneser-eg-all-tier-frontier",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "erdos-142-linear-reverse-rank-tier8-frontier",
       "url": "https://github.com/0thernes/erdos-142-linear-reverse-rank-tier8-frontier",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "erdos-142-m03-f5-r4-effective",
       "url": "https://github.com/0thernes/erdos-142-m03-f5-r4-effective",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "erdos-142-m04-higher-order-frontier",
       "url": "https://github.com/0thernes/erdos-142-m04-higher-order-frontier",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "erdos-142-norm-varieties-schoen-bsg-and-qc5-obstructions",
       "url": "https://github.com/0thernes/erdos-142-norm-varieties-schoen-bsg-and-qc5-obstructions",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "erdos-142-ops10-to-21-campaign-v67",
       "url": "https://github.com/0thernes/erdos-142-ops10-to-21-campaign-v67",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "erdos-142-roth-shidong-heisenberg-tier8",
       "url": "https://github.com/0thernes/erdos-142-roth-shidong-heisenberg-tier8",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "erdos-142-sanders-bogolyubov-bonami-mann-and-sidon-extremals",
       "url": "https://github.com/0thernes/erdos-142-sanders-bogolyubov-bonami-mann-and-sidon-extremals",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "erdos-142-sarkozy-peluse-hardy-rttv-crowns",
       "url": "https://github.com/0thernes/erdos-142-sarkozy-peluse-hardy-rttv-crowns",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "erdos-142-seven-frontier-pillars",
       "url": "https://github.com/0thernes/erdos-142-seven-frontier-pillars",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "erdos-142-singularities-s1-s5-wave4",
       "url": "https://github.com/0thernes/erdos-142-singularities-s1-s5-wave4",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "erdos-142-ten-frontiers-sweep",
       "url": "https://github.com/0thernes/erdos-142-ten-frontiers-sweep",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "erdos-142-unconditional-analytic-crowns",
       "url": "https://github.com/0thernes/erdos-142-unconditional-analytic-crowns",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "erdos-142-unexplored-frontiers",
       "url": "https://github.com/0thernes/erdos-142-unexplored-frontiers",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "erdos142-mrst-all-prime",
       "url": "https://github.com/0thernes/erdos142-mrst-all-prime",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "erdos142-torus-reducibility-v3",
       "url": "https://github.com/0thernes/erdos142-torus-reducibility-v3",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v100",
       "url": "atlas-v100.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v100",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v100.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v101",
       "url": "atlas-v101.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v101",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v101.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v102",
       "url": "atlas-v102.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v102",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v102.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v103",
       "url": "atlas-v103.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v103",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v103.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v104",
       "url": "atlas-v104.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v104",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v104.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v105",
       "url": "atlas-v105.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v105",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v105.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v106",
       "url": "atlas-v106.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v106",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v106.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v108",
       "url": "atlas-v108.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v108",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v108.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v109 (historical snapshot)",
@@ -3306,567 +4566,893 @@
         "glossary-historical",
         "historical-links",
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1,
+        "historical-links": 1,
+        "navigation": 1
+      },
+      "occurrences": 3
     },
     {
       "label": "v57",
       "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v57",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v58",
       "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v58",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v59",
       "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v59",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v59 Atlas ↗",
       "url": "atlas-v59.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v60",
       "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v60",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v60 Atlas ↗",
       "url": "atlas-v60.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v61",
       "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v61",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v61 Atlas ↗",
       "url": "atlas-v61.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v62",
       "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v62",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v62 Atlas ↗",
       "url": "atlas-v62.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v63",
       "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v63",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v63 Atlas ↗",
       "url": "atlas-v63.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v64",
       "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v64",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v64 Atlas ↗",
       "url": "atlas-v64.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v65",
       "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v65",
       "origins": [
         "glossary-historical"
-      ]
+      ],
+      "originCounts": {
+        "glossary-historical": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v65 Atlas ↗",
       "url": "atlas-v65.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v66 Atlas ↗",
       "url": "atlas-v66.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v67",
       "url": "atlas-v67.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v67 Atlas + Dossier Hub ↗",
       "url": "atlas-v67.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v68",
       "url": "atlas-v68.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v68 Atlas (0TH-077) ↗",
       "url": "atlas-v68.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v70",
       "url": "atlas-v70.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v70 Atlas ↗",
       "url": "atlas-v70.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v71",
       "url": "atlas-v71.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v71",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v71.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v71 Atlas (0TH-080) ↗",
       "url": "atlas-v71.html",
       "origins": [
         "historical-links"
-      ]
+      ],
+      "originCounts": {
+        "historical-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v72",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v72.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v72 (S1–S5/M04)",
       "url": "atlas-v72.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v74",
       "url": "atlas-v74.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v74",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v74.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v75",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v75.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v75 (M03/M18 War-Room)",
       "url": "atlas-v75.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v76",
       "url": "atlas-v76.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v76",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v76.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v77",
       "url": "atlas-v77.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v77",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v77.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v78",
       "url": "atlas-v78.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v78",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v78.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v79",
       "url": "atlas-v79.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v79",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v79.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v80",
       "url": "atlas-v80.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v80",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v80.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v81",
       "url": "atlas-v81.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v81",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v81.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v82",
       "url": "atlas-v82.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v82",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v82.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v83",
       "url": "atlas-v83.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v83",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v83.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v84",
       "url": "atlas-v84.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v84",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v84.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v85",
       "url": "atlas-v85.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v85",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v85.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v86",
       "url": "atlas-v86.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v86",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v86.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v87",
       "url": "atlas-v87.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v87",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v87.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v88",
       "url": "atlas-v88.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v88",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v88.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v89",
       "url": "atlas-v89.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v89",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v89.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v90",
       "url": "atlas-v90.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v90",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v90.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v91",
       "url": "atlas-v91.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v91",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v91.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v92",
       "url": "atlas-v92.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v92",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v92.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v93",
       "url": "atlas-v93.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v93",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v93.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v94",
       "url": "atlas-v94.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v94",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v94.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v95",
       "url": "atlas-v95.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v95",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v95.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v96",
       "url": "atlas-v96.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v96",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v96.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v97",
       "url": "atlas-v97.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v97",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v97.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v98",
       "url": "atlas-v98.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v98",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v98.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v99",
       "url": "atlas-v99.html",
       "origins": [
         "navigation"
-      ]
+      ],
+      "originCounts": {
+        "navigation": 1
+      },
+      "occurrences": 1
     },
     {
       "label": "v99",
       "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v99.html",
       "origins": [
         "readme-links"
-      ]
+      ],
+      "originCounts": {
+        "readme-links": 1
+      },
+      "occurrences": 1
     }
   ],
   "rawReferenceOccurrences": 398,
