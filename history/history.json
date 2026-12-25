@@ -1,0 +1,3874 @@
+{
+  "schema": 1,
+  "scope": "Historical publication files and prior navigation references. Not current claims, not the private research archive, not a unique proof count.",
+  "files": [
+    {
+      "version": 109,
+      "file": "LEAN_THEOREM_GLOSSARY_v109.json",
+      "kind": "glossary",
+      "bytes": 2317527,
+      "sha256": "9ab701188be88b070ad69b4b4ef8606f112b735dd4d3a66a68b42f9ac5a225a2",
+      "gitBlob": "e2c26b0e2acc5d58dfc6113fabf3e247c17e8983",
+      "lastRevision": "60ef295dee2f17f2fddf0cb7c111518f34d85b44",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/60ef295dee2f17f2fddf0cb7c111518f34d85b44/LEAN_THEOREM_GLOSSARY_v109.json"
+    },
+    {
+      "version": 109,
+      "file": "LEAN_THEOREM_GLOSSARY_v109.md",
+      "kind": "glossary",
+      "bytes": 20479,
+      "sha256": "a05fc3c93f0478fd658590424be1e4a138f9401ce6e734896c5fdbbb04618c28",
+      "gitBlob": "9d89c4a8d87537d2f4d6f800085263145f2bcf5d",
+      "lastRevision": "60ef295dee2f17f2fddf0cb7c111518f34d85b44",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/60ef295dee2f17f2fddf0cb7c111518f34d85b44/LEAN_THEOREM_GLOSSARY_v109.md"
+    },
+    {
+      "version": 109,
+      "file": "atlas-v109.html",
+      "kind": "atlas",
+      "bytes": 3686664,
+      "sha256": "1cc63a5d54ea9def3a8a2d1a6ca7fd776bb108bc977008364d80131e1c6da618",
+      "gitBlob": "bc9d4ecff459f900f3a50b2f6044786232337386",
+      "lastRevision": "60ef295dee2f17f2fddf0cb7c111518f34d85b44",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/60ef295dee2f17f2fddf0cb7c111518f34d85b44/atlas-v109.html"
+    },
+    {
+      "version": 108,
+      "file": "LEAN_THEOREM_GLOSSARY_v108.json",
+      "kind": "glossary",
+      "bytes": 2310068,
+      "sha256": "ea2742029ab1fbf9cba59846f8210433c18e4ca520ab8e4576e496dc4c6306f4",
+      "gitBlob": "4a346c5f7f98d789896edc716750dc64efe4aad9",
+      "lastRevision": "ecd556289e269c0bae10da3a2010bd56150f96a2",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/ecd556289e269c0bae10da3a2010bd56150f96a2/LEAN_THEOREM_GLOSSARY_v108.json"
+    },
+    {
+      "version": 108,
+      "file": "LEAN_THEOREM_GLOSSARY_v108.md",
+      "kind": "glossary",
+      "bytes": 20278,
+      "sha256": "9ea14e2ad3a5627b9588c33bcc76e1b5a60357eaacbd57bf99aa683048f1ccc9",
+      "gitBlob": "15de7fab0db2397fe3cc1f3cd322f68bad53c0c6",
+      "lastRevision": "ecd556289e269c0bae10da3a2010bd56150f96a2",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/ecd556289e269c0bae10da3a2010bd56150f96a2/LEAN_THEOREM_GLOSSARY_v108.md"
+    },
+    {
+      "version": 108,
+      "file": "atlas-v108.html",
+      "kind": "atlas",
+      "bytes": 3650615,
+      "sha256": "a9e3f86f4b3c814d99f0b6a123d21a24c35633b2a0cb8c00364190a43df5df46",
+      "gitBlob": "cb514d9a6e9ad28110d6f21d6a147312344a7935",
+      "lastRevision": "ecd556289e269c0bae10da3a2010bd56150f96a2",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/ecd556289e269c0bae10da3a2010bd56150f96a2/atlas-v108.html"
+    },
+    {
+      "version": 106,
+      "file": "LEAN_THEOREM_GLOSSARY_v106.json",
+      "kind": "glossary",
+      "bytes": 2290750,
+      "sha256": "a8f4a79f2f576dd21b059c53f61ba5f07c41a6c7696bb40385e96c80b8c280d5",
+      "gitBlob": "16574e4169e27cea402a7eb4c47a881ef83a69c1",
+      "lastRevision": "feb15d7f582cabc16884b9ad6ee5cc6ca24777be",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/feb15d7f582cabc16884b9ad6ee5cc6ca24777be/LEAN_THEOREM_GLOSSARY_v106.json"
+    },
+    {
+      "version": 106,
+      "file": "LEAN_THEOREM_GLOSSARY_v106.md",
+      "kind": "glossary",
+      "bytes": 20217,
+      "sha256": "cb994339f639bf107a73fa85dd6d4612dfc7b0092869f82591faee9ad8ae508b",
+      "gitBlob": "ddb6b52b1d8ef144d2180ffb7f0b999787dce7df",
+      "lastRevision": "feb15d7f582cabc16884b9ad6ee5cc6ca24777be",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/feb15d7f582cabc16884b9ad6ee5cc6ca24777be/LEAN_THEOREM_GLOSSARY_v106.md"
+    },
+    {
+      "version": 106,
+      "file": "atlas-v106.html",
+      "kind": "atlas",
+      "bytes": 3593778,
+      "sha256": "c9b826ed68d2dae13ac11c3a191440707406e4218662e811dc113dc9e18df62f",
+      "gitBlob": "786f6c00908f7395ac110b14b96fbc54fac160c5",
+      "lastRevision": "feb15d7f582cabc16884b9ad6ee5cc6ca24777be",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/feb15d7f582cabc16884b9ad6ee5cc6ca24777be/atlas-v106.html"
+    },
+    {
+      "version": 105,
+      "file": "LEAN_THEOREM_GLOSSARY_v105.json",
+      "kind": "glossary",
+      "bytes": 2274093,
+      "sha256": "1b24fb71e811fb9ae31b11d69b2e8cdc23379994bf66bee911389046f53cabdd",
+      "gitBlob": "8975cdd38709769fcccc71bca709aa8b91be76c8",
+      "lastRevision": "56aa9d330397b8ebfe4e4a660d26afc7b4a75104",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/56aa9d330397b8ebfe4e4a660d26afc7b4a75104/LEAN_THEOREM_GLOSSARY_v105.json"
+    },
+    {
+      "version": 105,
+      "file": "LEAN_THEOREM_GLOSSARY_v105.md",
+      "kind": "glossary",
+      "bytes": 20053,
+      "sha256": "dc2d0c182dab7e90be5f777ae40c9878336c33c13e08ae0c20155d4492bfe0c0",
+      "gitBlob": "4bc4932180fe6a229a69a68f74539aab25441e85",
+      "lastRevision": "56aa9d330397b8ebfe4e4a660d26afc7b4a75104",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/56aa9d330397b8ebfe4e4a660d26afc7b4a75104/LEAN_THEOREM_GLOSSARY_v105.md"
+    },
+    {
+      "version": 105,
+      "file": "atlas-v105.html",
+      "kind": "atlas",
+      "bytes": 3548393,
+      "sha256": "7bd88298cc24d386ae56e3b6888c3606b2712c166ed7e5f1d7bc50320fb88e87",
+      "gitBlob": "8ad72f83c05a772b2c8ffbd966b1f639e1bb93d2",
+      "lastRevision": "56aa9d330397b8ebfe4e4a660d26afc7b4a75104",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/56aa9d330397b8ebfe4e4a660d26afc7b4a75104/atlas-v105.html"
+    },
+    {
+      "version": 104,
+      "file": "LEAN_THEOREM_GLOSSARY_v104.json",
+      "kind": "glossary",
+      "bytes": 2226379,
+      "sha256": "1d255a58bdf46d797c66f7bcfe4a29082ee97e7b317bbc03665bf90f8ab95c42",
+      "gitBlob": "402098ee2ca43f4912678d7a9fa1d6fbac03d4be",
+      "lastRevision": "6e07b7fd2a92274ec47e3e984bc1657b5a0ac0b3",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/6e07b7fd2a92274ec47e3e984bc1657b5a0ac0b3/LEAN_THEOREM_GLOSSARY_v104.json"
+    },
+    {
+      "version": 104,
+      "file": "LEAN_THEOREM_GLOSSARY_v104.md",
+      "kind": "glossary",
+      "bytes": 19334,
+      "sha256": "058c7ee1ff30d26a0d8e746b42942ef4d93b82b6b6f3bd6a8b0767e9d60a6b6f",
+      "gitBlob": "d6fed346e5ea7e5b36c75d2bea15182c5618b0ae",
+      "lastRevision": "6e07b7fd2a92274ec47e3e984bc1657b5a0ac0b3",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/6e07b7fd2a92274ec47e3e984bc1657b5a0ac0b3/LEAN_THEOREM_GLOSSARY_v104.md"
+    },
+    {
+      "version": 104,
+      "file": "atlas-v104.html",
+      "kind": "atlas",
+      "bytes": 3442950,
+      "sha256": "6df5b24e3ca53491ceb0f7a0d31fd09e539837d28546abdd0a2c685b9be480f2",
+      "gitBlob": "c1b3a02d49d81c8256b84534acef10d03eeefb8b",
+      "lastRevision": "6e07b7fd2a92274ec47e3e984bc1657b5a0ac0b3",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/6e07b7fd2a92274ec47e3e984bc1657b5a0ac0b3/atlas-v104.html"
+    },
+    {
+      "version": 103,
+      "file": "LEAN_THEOREM_GLOSSARY_v103.json",
+      "kind": "glossary",
+      "bytes": 2195144,
+      "sha256": "ba884e1c679a86b1482567e2c39fb951eb3bcf7d189f2d2849ee5a3b8ee39da4",
+      "gitBlob": "ef671004589a1a6ebbc11a36fb33371febccddc0",
+      "lastRevision": "8229e12686f93b70493f27651cbbca59ff0fbe4a",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/8229e12686f93b70493f27651cbbca59ff0fbe4a/LEAN_THEOREM_GLOSSARY_v103.json"
+    },
+    {
+      "version": 103,
+      "file": "LEAN_THEOREM_GLOSSARY_v103.md",
+      "kind": "glossary",
+      "bytes": 18723,
+      "sha256": "05322fbcfaf3608006d09794106c7f95de6e353f6dda8a49d1965dd7dd06acd2",
+      "gitBlob": "becc39bcaaf0a3660b10c2dc290dc7ae01a242e6",
+      "lastRevision": "8229e12686f93b70493f27651cbbca59ff0fbe4a",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/8229e12686f93b70493f27651cbbca59ff0fbe4a/LEAN_THEOREM_GLOSSARY_v103.md"
+    },
+    {
+      "version": 103,
+      "file": "atlas-v103.html",
+      "kind": "atlas",
+      "bytes": 3368497,
+      "sha256": "d090c79afc1b5bee4b9e9c200ffa96d4a9d3bfedfd586773cb985193a5af0b5d",
+      "gitBlob": "47e621ea219908b04c855dd7fd1f8baba1d6732e",
+      "lastRevision": "ce84ca94039bc3856afa8e69d68313d046c2ee15",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/ce84ca94039bc3856afa8e69d68313d046c2ee15/atlas-v103.html"
+    },
+    {
+      "version": 102,
+      "file": "atlas-v102.html",
+      "kind": "atlas",
+      "bytes": 3336856,
+      "sha256": "f4f2154e734d4542a5296aafd6d2c5d59c633f9cc1a5cc87635fe9e192a13e6b",
+      "gitBlob": "e6e9fc61150a34a64acbc25ed1c548f02415bbd3",
+      "lastRevision": "bf5c315be78df675ef9ab49d4515358ee8cc61bc",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/bf5c315be78df675ef9ab49d4515358ee8cc61bc/atlas-v102.html"
+    },
+    {
+      "version": 101,
+      "file": "atlas-v101.html",
+      "kind": "atlas",
+      "bytes": 3318877,
+      "sha256": "4e0e4ff31458717d82acf93f91da793f802e8102d51fe936a1ff3c7e0d69956c",
+      "gitBlob": "c99eedc44dc76f28f98d14bf747d8a2680a67fb2",
+      "lastRevision": "b1c137c3fee111e6020d4651dc3387f5fe8976ce",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/b1c137c3fee111e6020d4651dc3387f5fe8976ce/atlas-v101.html"
+    },
+    {
+      "version": 100,
+      "file": "LEAN_THEOREM_GLOSSARY_v100.json",
+      "kind": "glossary",
+      "bytes": 2182317,
+      "sha256": "72546a32729ab697a7e9109e6fbf2c44e5bd1489871ccb7bc0085d6cfa453da5",
+      "gitBlob": "91cd39598f8db36be00b268219176488f8337155",
+      "lastRevision": "ea6011995648a99fab92a5cf3f3325e92286921f",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/ea6011995648a99fab92a5cf3f3325e92286921f/LEAN_THEOREM_GLOSSARY_v100.json"
+    },
+    {
+      "version": 100,
+      "file": "LEAN_THEOREM_GLOSSARY_v100.md",
+      "kind": "glossary",
+      "bytes": 18568,
+      "sha256": "e0f587b974f4e46004103f5125ecc40a1846903b24dffea9acee2db464abb8d1",
+      "gitBlob": "61dfd82b922cb19c8c5c089b55d2ca9312928999",
+      "lastRevision": "ea6011995648a99fab92a5cf3f3325e92286921f",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/ea6011995648a99fab92a5cf3f3325e92286921f/LEAN_THEOREM_GLOSSARY_v100.md"
+    },
+    {
+      "version": 100,
+      "file": "atlas-v100.html",
+      "kind": "atlas",
+      "bytes": 3311953,
+      "sha256": "3de4995b298f5ecb42c07912dea0f5498c0f79a1f61043a76ddd78e5030ebbd8",
+      "gitBlob": "816b8b4a56fb5d4f3b4bbaae06e8146ab0ca40dd",
+      "lastRevision": "ea6011995648a99fab92a5cf3f3325e92286921f",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/ea6011995648a99fab92a5cf3f3325e92286921f/atlas-v100.html"
+    },
+    {
+      "version": 99,
+      "file": "LEAN_THEOREM_GLOSSARY_v99.json",
+      "kind": "glossary",
+      "bytes": 2134676,
+      "sha256": "1e134edbf2f3d381a536efb9ef073fa89d7f64a99afdb925f9d0f697b58c3eca",
+      "gitBlob": "a8f36c34a1aa442b826f5ffa2a91f49a27c7c049",
+      "lastRevision": "f5d16847d005e861ee7d2f5615a5380828868291",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/f5d16847d005e861ee7d2f5615a5380828868291/LEAN_THEOREM_GLOSSARY_v99.json"
+    },
+    {
+      "version": 99,
+      "file": "LEAN_THEOREM_GLOSSARY_v99.md",
+      "kind": "glossary",
+      "bytes": 18404,
+      "sha256": "4027a63338b037e206c335e496ecb3f6264075287d3f8ed106e5f9a970d4fa14",
+      "gitBlob": "1a515298cab2599eb0b0e0d4f7a5d484a720964a",
+      "lastRevision": "f5d16847d005e861ee7d2f5615a5380828868291",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/f5d16847d005e861ee7d2f5615a5380828868291/LEAN_THEOREM_GLOSSARY_v99.md"
+    },
+    {
+      "version": 99,
+      "file": "atlas-v99.html",
+      "kind": "atlas",
+      "bytes": 3228872,
+      "sha256": "9378ab9bd833528d03b2a3cb16e08c13656daa2135c456c7d1bf61c8918addb4",
+      "gitBlob": "e8f51cd8685ca027f9ccadac6a53130f7c7c8ade",
+      "lastRevision": "f5d16847d005e861ee7d2f5615a5380828868291",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/f5d16847d005e861ee7d2f5615a5380828868291/atlas-v99.html"
+    },
+    {
+      "version": 98,
+      "file": "atlas-v98.html",
+      "kind": "atlas",
+      "bytes": 3181960,
+      "sha256": "c17faef036b0da63a68b7212216ab3546694301ba3fa4267d726a9ede57f83f5",
+      "gitBlob": "c6481429b5b4fc76e935de87f9da7253f308782f",
+      "lastRevision": "529335dd2fb9f057a51f0fc295b726adc1fa580e",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/529335dd2fb9f057a51f0fc295b726adc1fa580e/atlas-v98.html"
+    },
+    {
+      "version": 97,
+      "file": "atlas-v97.html",
+      "kind": "atlas",
+      "bytes": 3185941,
+      "sha256": "aa44c8622c044298cef1d81c20822658b168af427f175ceaedaf2c67bd30858d",
+      "gitBlob": "d9917c4bd93f4b9af94d39002bf363969fedbf1f",
+      "lastRevision": "a98653e9a4c2c8a52b6b4d3d3e9224ab4a268891",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/a98653e9a4c2c8a52b6b4d3d3e9224ab4a268891/atlas-v97.html"
+    },
+    {
+      "version": 96,
+      "file": "LEAN_THEOREM_GLOSSARY_v96.json",
+      "kind": "glossary",
+      "bytes": 2121895,
+      "sha256": "54d4eb196eeffa629461416122076ae9b9fa9c389994d6d3aa1de8ad83f7c5df",
+      "gitBlob": "f2a8c553968fda723160bdc88effcb85654d0cc9",
+      "lastRevision": "da4618e28165dc0686e046fe610c2f9cbf1c0355",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/da4618e28165dc0686e046fe610c2f9cbf1c0355/LEAN_THEOREM_GLOSSARY_v96.json"
+    },
+    {
+      "version": 96,
+      "file": "LEAN_THEOREM_GLOSSARY_v96.md",
+      "kind": "glossary",
+      "bytes": 18128,
+      "sha256": "7d1aa57f68433d4bd6973bf74a1828d6df64f2dc6a003c54d7e838fea9c6b137",
+      "gitBlob": "038d124fcb5b5c11e1335ff0a7b145dc78d9a1db",
+      "lastRevision": "da4618e28165dc0686e046fe610c2f9cbf1c0355",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/da4618e28165dc0686e046fe610c2f9cbf1c0355/LEAN_THEOREM_GLOSSARY_v96.md"
+    },
+    {
+      "version": 96,
+      "file": "atlas-v96.html",
+      "kind": "atlas",
+      "bytes": 3173993,
+      "sha256": "0b3016465ecccae238f0756505dbaf415c6c3433a9b44b53832fb449fe7c28df",
+      "gitBlob": "1426a18c05d96ac0bc1331a5d7a308b91ad9bd3b",
+      "lastRevision": "da4618e28165dc0686e046fe610c2f9cbf1c0355",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/da4618e28165dc0686e046fe610c2f9cbf1c0355/atlas-v96.html"
+    },
+    {
+      "version": 95,
+      "file": "LEAN_THEOREM_GLOSSARY_v95.json",
+      "kind": "glossary",
+      "bytes": 2108599,
+      "sha256": "7d253eff78965c8d3258d25ed0c3dc84e184775b135385d2f7c2cebe61829566",
+      "gitBlob": "fe9906f62c72b0373b7158dc7411bdc265e3a7ed",
+      "lastRevision": "883a027fd44bbae96140773540cbfaa649203c3c",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/883a027fd44bbae96140773540cbfaa649203c3c/LEAN_THEOREM_GLOSSARY_v95.json"
+    },
+    {
+      "version": 95,
+      "file": "LEAN_THEOREM_GLOSSARY_v95.md",
+      "kind": "glossary",
+      "bytes": 17934,
+      "sha256": "01968e2b29e43e31ebde0bf0b0adfe887b6df9dfe5646977208a1220f4ef11f5",
+      "gitBlob": "757c5e38e1d30b3bb0605bae831c6a27676832a6",
+      "lastRevision": "883a027fd44bbae96140773540cbfaa649203c3c",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/883a027fd44bbae96140773540cbfaa649203c3c/LEAN_THEOREM_GLOSSARY_v95.md"
+    },
+    {
+      "version": 95,
+      "file": "atlas-v95.html",
+      "kind": "atlas",
+      "bytes": 3124460,
+      "sha256": "760e754ea87810e5feeb9871f770761b67d64d7db32be94f9e73ce085a7b498d",
+      "gitBlob": "07f9dc05db0c4514a6c4398a9c3541e4dbd7a8a6",
+      "lastRevision": "f1f7c49a10311ff0934d62e2a70061cf82742164",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/f1f7c49a10311ff0934d62e2a70061cf82742164/atlas-v95.html"
+    },
+    {
+      "version": 94,
+      "file": "atlas-v94.html",
+      "kind": "atlas",
+      "bytes": 3065534,
+      "sha256": "6b836104f9991897e482c7970cfa67cbab24fae5ddfce122be745f2e9d6ebc47",
+      "gitBlob": "0855851ec89b9dd4d7b6cfa4589885a4baabb7f2",
+      "lastRevision": "b6f60d0972e88144d979f500411f8518442236b2",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/b6f60d0972e88144d979f500411f8518442236b2/atlas-v94.html"
+    },
+    {
+      "version": 93,
+      "file": "LEAN_THEOREM_GLOSSARY_v93.json",
+      "kind": "glossary",
+      "bytes": 2090040,
+      "sha256": "534b8df239e713608cd09669c98685a0687bca416aa712878a54d7f074c35e7a",
+      "gitBlob": "b8571d035b7ad8128155a393fc8f32500a5e21fb",
+      "lastRevision": "37d54505283f5e6e10bfb267e8df3775fe329ed6",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/37d54505283f5e6e10bfb267e8df3775fe329ed6/LEAN_THEOREM_GLOSSARY_v93.json"
+    },
+    {
+      "version": 93,
+      "file": "LEAN_THEOREM_GLOSSARY_v93.md",
+      "kind": "glossary",
+      "bytes": 17742,
+      "sha256": "7f3d0f07d1174aea94f6c27fecac8ea42f326a20ca305419270261b81b5edc57",
+      "gitBlob": "5f7931108314ae5abcea1138cc0cf035c73ee649",
+      "lastRevision": "37d54505283f5e6e10bfb267e8df3775fe329ed6",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/37d54505283f5e6e10bfb267e8df3775fe329ed6/LEAN_THEOREM_GLOSSARY_v93.md"
+    },
+    {
+      "version": 93,
+      "file": "atlas-v93.html",
+      "kind": "atlas",
+      "bytes": 3061163,
+      "sha256": "5030b82d3ac54ccbda4e496c610d8945adcf4436fbbf0024764ab3abbb157a3e",
+      "gitBlob": "e9ea3683416a10b62c5db1264195983480106217",
+      "lastRevision": "37d54505283f5e6e10bfb267e8df3775fe329ed6",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/37d54505283f5e6e10bfb267e8df3775fe329ed6/atlas-v93.html"
+    },
+    {
+      "version": 92,
+      "file": "LEAN_THEOREM_GLOSSARY_v92.json",
+      "kind": "glossary",
+      "bytes": 2069279,
+      "sha256": "e2aad1521f9e5642e1f6655293441a2feb9e97f6c98e8b572fa2bf056c4fe00e",
+      "gitBlob": "fa89a91b9d1dbb313820e891fd5eff42faf3ea82",
+      "lastRevision": "5a1b976658eb63aa807a327c7d1be1bdd1e9cdb7",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/5a1b976658eb63aa807a327c7d1be1bdd1e9cdb7/LEAN_THEOREM_GLOSSARY_v92.json"
+    },
+    {
+      "version": 92,
+      "file": "LEAN_THEOREM_GLOSSARY_v92.md",
+      "kind": "glossary",
+      "bytes": 17622,
+      "sha256": "c9e0da458701af1614e149f1c55d7d4bfa597cee96ee036f04b0d496682550e5",
+      "gitBlob": "a50aaa8b7f4ffb9a8fd2060b5eccb0f91776c049",
+      "lastRevision": "5a1b976658eb63aa807a327c7d1be1bdd1e9cdb7",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/5a1b976658eb63aa807a327c7d1be1bdd1e9cdb7/LEAN_THEOREM_GLOSSARY_v92.md"
+    },
+    {
+      "version": 92,
+      "file": "atlas-v92.html",
+      "kind": "atlas",
+      "bytes": 2998922,
+      "sha256": "871b4caffe5a04e760729a196e3030b4841672fb9564cd7d9072ce11a5524e45",
+      "gitBlob": "f6c0b63f0bb9059c42f1e91bed31975664955d9a",
+      "lastRevision": "5a1b976658eb63aa807a327c7d1be1bdd1e9cdb7",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/5a1b976658eb63aa807a327c7d1be1bdd1e9cdb7/atlas-v92.html"
+    },
+    {
+      "version": 91,
+      "file": "LEAN_THEOREM_GLOSSARY_v91.json",
+      "kind": "glossary",
+      "bytes": 2060227,
+      "sha256": "aaf416b0f01deb248d6382c8c941fd6f4bff882c0c55809e890f34ba12996df8",
+      "gitBlob": "dcc77e27afd238da1ed58b6c66ca9e5a02f44a68",
+      "lastRevision": "4b1786037c40942ae9eb8fc4b540241b2bc250c8",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/4b1786037c40942ae9eb8fc4b540241b2bc250c8/LEAN_THEOREM_GLOSSARY_v91.json"
+    },
+    {
+      "version": 91,
+      "file": "LEAN_THEOREM_GLOSSARY_v91.md",
+      "kind": "glossary",
+      "bytes": 17673,
+      "sha256": "71d29d0382cda403a83f7b6626e611fbc419973990015fdd24fc128562b751ca",
+      "gitBlob": "e5d1453227d89d220bd43b636657a45a30124c33",
+      "lastRevision": "4b1786037c40942ae9eb8fc4b540241b2bc250c8",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/4b1786037c40942ae9eb8fc4b540241b2bc250c8/LEAN_THEOREM_GLOSSARY_v91.md"
+    },
+    {
+      "version": 91,
+      "file": "atlas-v91.html",
+      "kind": "atlas",
+      "bytes": 2957778,
+      "sha256": "01285d2fc532b0a51addb784be9f6e544240391c57577f2633fc72a8b041ef8e",
+      "gitBlob": "853d8846ffbeaec7c38c223616dd3c7b8f9709d4",
+      "lastRevision": "dd8a012dab894d6b6a36b68305be3eb815a55985",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/dd8a012dab894d6b6a36b68305be3eb815a55985/atlas-v91.html"
+    },
+    {
+      "version": 90,
+      "file": "LEAN_THEOREM_GLOSSARY_v90.json",
+      "kind": "glossary",
+      "bytes": 2039653,
+      "sha256": "0c5037403e9f19fd8e7a3fee495d39504f60666c4e777d3cb85c813ad951b984",
+      "gitBlob": "e6140991ec93eed9f8a4a79591c5e3dace569479",
+      "lastRevision": "6773acdbb343da8e4d78e72623222727de825b49",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/6773acdbb343da8e4d78e72623222727de825b49/LEAN_THEOREM_GLOSSARY_v90.json"
+    },
+    {
+      "version": 90,
+      "file": "LEAN_THEOREM_GLOSSARY_v90.md",
+      "kind": "glossary",
+      "bytes": 17131,
+      "sha256": "6fc8b4db7e82b07c14870db490fdc0daeecdde160098a34467342467a5db69df",
+      "gitBlob": "407bdf592e50941c72f6e0e1c4c8d286dd03b42f",
+      "lastRevision": "6773acdbb343da8e4d78e72623222727de825b49",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/6773acdbb343da8e4d78e72623222727de825b49/LEAN_THEOREM_GLOSSARY_v90.md"
+    },
+    {
+      "version": 90,
+      "file": "atlas-v90.html",
+      "kind": "atlas",
+      "bytes": 2904041,
+      "sha256": "d04ff50991dec86b0435b2790cc599577470d0fac10453f3d79ecfeedfe01cb4",
+      "gitBlob": "7b85244d551ab9b65c87b87a2c8517d45689b651",
+      "lastRevision": "6773acdbb343da8e4d78e72623222727de825b49",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/6773acdbb343da8e4d78e72623222727de825b49/atlas-v90.html"
+    },
+    {
+      "version": 89,
+      "file": "LEAN_THEOREM_GLOSSARY_v89.json",
+      "kind": "glossary",
+      "bytes": 2028977,
+      "sha256": "c9d877f724c899185e4b61163c392ac9bd9b82d826c60069eebb34beca44bed8",
+      "gitBlob": "b26761948ad0d584d97ff05d7740266e40f7edc4",
+      "lastRevision": "d0aa6bcfbaeba78276292313c2b568cadc5c62ad",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/d0aa6bcfbaeba78276292313c2b568cadc5c62ad/LEAN_THEOREM_GLOSSARY_v89.json"
+    },
+    {
+      "version": 89,
+      "file": "LEAN_THEOREM_GLOSSARY_v89.md",
+      "kind": "glossary",
+      "bytes": 19068,
+      "sha256": "c65f2a620f63bc8325b9837918b8544f3fadab00f416d72691e463f59d71379a",
+      "gitBlob": "97ca3b56537e1c1df9b39560b5b604453464403e",
+      "lastRevision": "d0aa6bcfbaeba78276292313c2b568cadc5c62ad",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/d0aa6bcfbaeba78276292313c2b568cadc5c62ad/LEAN_THEOREM_GLOSSARY_v89.md"
+    },
+    {
+      "version": 89,
+      "file": "atlas-v89.html",
+      "kind": "atlas",
+      "bytes": 2861248,
+      "sha256": "838d85ccf3d0a8cb5a8681b8a90c199611a1bc5cba144439c591e101d9c5c71e",
+      "gitBlob": "d87a4b5442fba02084ff25dfb754a8d918add62c",
+      "lastRevision": "20b423f12768069ef7033186fca105abbe439025",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/20b423f12768069ef7033186fca105abbe439025/atlas-v89.html"
+    },
+    {
+      "version": 88,
+      "file": "LEAN_THEOREM_GLOSSARY_v88.json",
+      "kind": "glossary",
+      "bytes": 2009111,
+      "sha256": "ed26556c1113f2e3b8a60f8d12cecced8be7da66b54d6d70cb9de569acaf6a6d",
+      "gitBlob": "f8d6697785acbf7fe835977fdad5a9b8143b0c20",
+      "lastRevision": "9ec54cd35ef2c6ea25078e3ecef711221607927c",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/9ec54cd35ef2c6ea25078e3ecef711221607927c/LEAN_THEOREM_GLOSSARY_v88.json"
+    },
+    {
+      "version": 88,
+      "file": "LEAN_THEOREM_GLOSSARY_v88.md",
+      "kind": "glossary",
+      "bytes": 18211,
+      "sha256": "0babeaaae22b24b03cbf0e2e14174b4e8158653128862607ef1b7b93e485680c",
+      "gitBlob": "f2392b9b6218a9ac313d8c9d1fe5088f31be580c",
+      "lastRevision": "9ec54cd35ef2c6ea25078e3ecef711221607927c",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/9ec54cd35ef2c6ea25078e3ecef711221607927c/LEAN_THEOREM_GLOSSARY_v88.md"
+    },
+    {
+      "version": 88,
+      "file": "atlas-v88.html",
+      "kind": "atlas",
+      "bytes": 2802686,
+      "sha256": "ff3c4767b0030490b27b30f69775abacc697cf41ac9edc460ff91c1858d728c2",
+      "gitBlob": "1e7bfc75a5cb140672751199a76df1c7cf0b281e",
+      "lastRevision": "1aa4180277f2adbec2f611f5eba65e277efe639d",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/1aa4180277f2adbec2f611f5eba65e277efe639d/atlas-v88.html"
+    },
+    {
+      "version": 87,
+      "file": "LEAN_THEOREM_GLOSSARY_v87.json",
+      "kind": "glossary",
+      "bytes": 1990844,
+      "sha256": "3cd01b792a11ff7b1e8b19304cb36e7ab5e8214174c68ea57ec4243657e3cae1",
+      "gitBlob": "ab6e5b93550d5e40e54bafb2987b2ceaa78bddc6",
+      "lastRevision": "f7391d0c6830c19f9635bda3dc1d7a9ef3bc277d",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/f7391d0c6830c19f9635bda3dc1d7a9ef3bc277d/LEAN_THEOREM_GLOSSARY_v87.json"
+    },
+    {
+      "version": 87,
+      "file": "LEAN_THEOREM_GLOSSARY_v87.md",
+      "kind": "glossary",
+      "bytes": 9882,
+      "sha256": "20cd2df461d150f1dec0ee0109dcab6bbe7735515c64ad452c7c9240d6834290",
+      "gitBlob": "e800c84a162e89c3d3294ed55284db360ab44b12",
+      "lastRevision": "f7391d0c6830c19f9635bda3dc1d7a9ef3bc277d",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/f7391d0c6830c19f9635bda3dc1d7a9ef3bc277d/LEAN_THEOREM_GLOSSARY_v87.md"
+    },
+    {
+      "version": 87,
+      "file": "atlas-v87.html",
+      "kind": "atlas",
+      "bytes": 2749270,
+      "sha256": "5bf7c2e6f0da1764dd07989dbe36762173bc375aeb66bc2bc23c9bde4919fae7",
+      "gitBlob": "d1cb266d2c89a1b9d3dffcb0523b32caa6e75d05",
+      "lastRevision": "f7391d0c6830c19f9635bda3dc1d7a9ef3bc277d",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/f7391d0c6830c19f9635bda3dc1d7a9ef3bc277d/atlas-v87.html"
+    },
+    {
+      "version": 86,
+      "file": "atlas-v86.html",
+      "kind": "atlas",
+      "bytes": 2712517,
+      "sha256": "2eddfb1caab14072df9bd67a07b143d25a4d8fbdec5fc8c8b7cabe367674401e",
+      "gitBlob": "d44feccc0dd309425a6400e53854bf8ddd50bb50",
+      "lastRevision": "a671d18e1ad8849217a60a531a5336cb88140289",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/a671d18e1ad8849217a60a531a5336cb88140289/atlas-v86.html"
+    },
+    {
+      "version": 85,
+      "file": "LEAN_THEOREM_GLOSSARY_v85.json",
+      "kind": "glossary",
+      "bytes": 1979099,
+      "sha256": "e7cdafe7361f35792ea5a6b6faca3531684349fc2beb1d3bce1e960373bcdef0",
+      "gitBlob": "08011765167451322d22da8ba9a9f47fddc76692",
+      "lastRevision": "c838c5be1db59d1b3f811532ee9a19d3d8743e32",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/c838c5be1db59d1b3f811532ee9a19d3d8743e32/LEAN_THEOREM_GLOSSARY_v85.json"
+    },
+    {
+      "version": 85,
+      "file": "LEAN_THEOREM_GLOSSARY_v85.md",
+      "kind": "glossary",
+      "bytes": 17269,
+      "sha256": "4d0b7efee27efb52f9c2b398f262ed176c67e326b854a5899f4a36263d79d8cd",
+      "gitBlob": "ff64dc83db904efa105d522d7470a6523109174e",
+      "lastRevision": "c838c5be1db59d1b3f811532ee9a19d3d8743e32",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/c838c5be1db59d1b3f811532ee9a19d3d8743e32/LEAN_THEOREM_GLOSSARY_v85.md"
+    },
+    {
+      "version": 85,
+      "file": "atlas-v85.html",
+      "kind": "atlas",
+      "bytes": 2703742,
+      "sha256": "7e27d9fa312373f0a023f0c34ec7a36daf18e3bb296f2166b6a29e4dd0b1860c",
+      "gitBlob": "0c7c2a737128a6ddfcbc440f0fd861e729239d01",
+      "lastRevision": "c838c5be1db59d1b3f811532ee9a19d3d8743e32",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/c838c5be1db59d1b3f811532ee9a19d3d8743e32/atlas-v85.html"
+    },
+    {
+      "version": 84,
+      "file": "atlas-v84.html",
+      "kind": "atlas",
+      "bytes": 2682722,
+      "sha256": "9d9904bcc87b6ea065466dd056a29bd5e876e6e897f8bb2ab4e0d512910bd49b",
+      "gitBlob": "8b6bbf30f2aa43ab4a611333df76e69ba5b55cb8",
+      "lastRevision": "7d8907bad9ca672accdd0e3773a5bc4ded3b183c",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/7d8907bad9ca672accdd0e3773a5bc4ded3b183c/atlas-v84.html"
+    },
+    {
+      "version": 83,
+      "file": "LEAN_THEOREM_GLOSSARY_v83.json",
+      "kind": "glossary",
+      "bytes": 1963819,
+      "sha256": "7d42bf1a0d137005ecd47be4deb1199d5ae168a93d6c11783ead747a969e67cf",
+      "gitBlob": "3dc3a900660d21a8071f2c971768bfeb2b02c164",
+      "lastRevision": "4dc66284d3fe5790ab9a2a5ad3764f00fb972542",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/4dc66284d3fe5790ab9a2a5ad3764f00fb972542/LEAN_THEOREM_GLOSSARY_v83.json"
+    },
+    {
+      "version": 83,
+      "file": "LEAN_THEOREM_GLOSSARY_v83.md",
+      "kind": "glossary",
+      "bytes": 17201,
+      "sha256": "e0074d4ca26a8e97957f9920974d37c391298dbd2ec771d9c91fd885356f1cfb",
+      "gitBlob": "f9655e94163ce25354a100b7b7ec78ac69f2e24d",
+      "lastRevision": "4dc66284d3fe5790ab9a2a5ad3764f00fb972542",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/4dc66284d3fe5790ab9a2a5ad3764f00fb972542/LEAN_THEOREM_GLOSSARY_v83.md"
+    },
+    {
+      "version": 83,
+      "file": "atlas-v83.html",
+      "kind": "atlas",
+      "bytes": 2660176,
+      "sha256": "fbf206da0f2f139548dc6844da3ebb91c685e69c7a87bb9d461490a0ceb8e239",
+      "gitBlob": "7015358c71be2416005852489707eb35e5418dad",
+      "lastRevision": "4dc66284d3fe5790ab9a2a5ad3764f00fb972542",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/4dc66284d3fe5790ab9a2a5ad3764f00fb972542/atlas-v83.html"
+    },
+    {
+      "version": 82,
+      "file": "atlas-v82.html",
+      "kind": "atlas",
+      "bytes": 2637346,
+      "sha256": "89ff86af31160e0731aa947a4ae9f92c97d2582f3513e089cc53f6e677e35058",
+      "gitBlob": "6fc4e99e11dddfde42dbc80e76103bc626aea4d4",
+      "lastRevision": "39341aca54044cf2c3dce5abbf5ad55db1e2b06f",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/39341aca54044cf2c3dce5abbf5ad55db1e2b06f/atlas-v82.html"
+    },
+    {
+      "version": 81,
+      "file": "atlas-v81.html",
+      "kind": "atlas",
+      "bytes": 2622675,
+      "sha256": "524e2abbc62651361525f60174b0d939ab348dc0975c8225d1b2654597213ada",
+      "gitBlob": "d794991714ae946730100228736d7ee24d9e2658",
+      "lastRevision": "a1a4e13ff40c5f4245c95f7a2f394680a3e566c6",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/a1a4e13ff40c5f4245c95f7a2f394680a3e566c6/atlas-v81.html"
+    },
+    {
+      "version": 80,
+      "file": "atlas-v80.html",
+      "kind": "atlas",
+      "bytes": 2596984,
+      "sha256": "fe6dd8baebcbcd191fab19c9ab683ebfa349bfc0a0ea8c8a9c8ea23a9ac8da9c",
+      "gitBlob": "4275b33288638d06a143389484c1fa34a2f61b6d",
+      "lastRevision": "6146bdf97837f05a2715b7b856376499b5a55019",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/6146bdf97837f05a2715b7b856376499b5a55019/atlas-v80.html"
+    },
+    {
+      "version": 79,
+      "file": "atlas-v79.html",
+      "kind": "atlas",
+      "bytes": 2570630,
+      "sha256": "8ab337d4088eeb2718fe978cb7db35434481edd588a3299881098e6de71fc93e",
+      "gitBlob": "729880590d0b320d4c98a413dda4ef73214d15a3",
+      "lastRevision": "338b46bb0307409e39dbc5b1097a2a690ccd145e",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/338b46bb0307409e39dbc5b1097a2a690ccd145e/atlas-v79.html"
+    },
+    {
+      "version": 78,
+      "file": "atlas-v78.html",
+      "kind": "atlas",
+      "bytes": 2551393,
+      "sha256": "590ab48fffb01acded2a89571a958e908eb97b86090663dabbff5f8432835b71",
+      "gitBlob": "a1180ce994615e214cc73b9aca3b10cb62d6814a",
+      "lastRevision": "4d52e91b2fa0c6f239a28143569a00d9a5a19f28",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/4d52e91b2fa0c6f239a28143569a00d9a5a19f28/atlas-v78.html"
+    },
+    {
+      "version": 77,
+      "file": "LEAN_THEOREM_GLOSSARY_v77.json",
+      "kind": "glossary",
+      "bytes": 1952393,
+      "sha256": "07fc1b576fedfdc8b02f0647b6294e0c22c4c5d03f8af3c6c2c76a15b6fc4734",
+      "gitBlob": "4d3aed85eaa35df5188cde44504cd80a1e6b13c8",
+      "lastRevision": "85453ebfa3f29b5d9eca9e41a1a3362a344b3259",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/85453ebfa3f29b5d9eca9e41a1a3362a344b3259/LEAN_THEOREM_GLOSSARY_v77.json"
+    },
+    {
+      "version": 77,
+      "file": "LEAN_THEOREM_GLOSSARY_v77.md",
+      "kind": "glossary",
+      "bytes": 16483,
+      "sha256": "0ce91416ac225bdf9c028728af47e9909c4340d38865cbe75f04f7a03d0c6b68",
+      "gitBlob": "a0cb4748953136130c3349cd8ddad11231351cf1",
+      "lastRevision": "85453ebfa3f29b5d9eca9e41a1a3362a344b3259",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/85453ebfa3f29b5d9eca9e41a1a3362a344b3259/LEAN_THEOREM_GLOSSARY_v77.md"
+    },
+    {
+      "version": 77,
+      "file": "atlas-v77.html",
+      "kind": "atlas",
+      "bytes": 2425671,
+      "sha256": "38496603ca289ba045c24529a3e2f094517a9a4998593a2785b556af937a9b8e",
+      "gitBlob": "6a686358476b9745551dec75ae08722fc5d205c1",
+      "lastRevision": "85453ebfa3f29b5d9eca9e41a1a3362a344b3259",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/85453ebfa3f29b5d9eca9e41a1a3362a344b3259/atlas-v77.html"
+    },
+    {
+      "version": 76,
+      "file": "atlas-v76.html",
+      "kind": "atlas",
+      "bytes": 2384443,
+      "sha256": "985b5b0beaa0fe2f9a680db836af4b77583ace09fb1e94679d378579d6dbcb1d",
+      "gitBlob": "686bcd10bf12ee425d619792ca58bd5f5acbd698",
+      "lastRevision": "b5001c8c114813619dc51d3c838b0080d0e4ee35",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/b5001c8c114813619dc51d3c838b0080d0e4ee35/atlas-v76.html"
+    },
+    {
+      "version": 75,
+      "file": "LEAN_THEOREM_GLOSSARY_v75.json",
+      "kind": "glossary",
+      "bytes": 1940983,
+      "sha256": "f24c29eafd74257f4bdac9ed80c02f519a541887ac30f47c59751e7e4f38614f",
+      "gitBlob": "c08ee689edd3d8d0977193606c38a2fc1c0dde38",
+      "lastRevision": "3fe7f574a3d93f3464ee70ad7ff1e30ee87cfa68",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/3fe7f574a3d93f3464ee70ad7ff1e30ee87cfa68/LEAN_THEOREM_GLOSSARY_v75.json"
+    },
+    {
+      "version": 75,
+      "file": "LEAN_THEOREM_GLOSSARY_v75.md",
+      "kind": "glossary",
+      "bytes": 16767,
+      "sha256": "91f40b8a758ae94459419d7d201655132c5d50a72649ab6d38bd8786d6ca38d9",
+      "gitBlob": "d3bdcaf1ddcf5a4ee1ab43f0e5d14132d9642118",
+      "lastRevision": "3fe7f574a3d93f3464ee70ad7ff1e30ee87cfa68",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/3fe7f574a3d93f3464ee70ad7ff1e30ee87cfa68/LEAN_THEOREM_GLOSSARY_v75.md"
+    },
+    {
+      "version": 75,
+      "file": "atlas-v75.html",
+      "kind": "atlas",
+      "bytes": 2449088,
+      "sha256": "31e80a54d22686e85bba50fe04f7132101f067a6802be4af32c389bef044db8c",
+      "gitBlob": "0ea97092b3365e5751bff7b557cf28b476881e3c",
+      "lastRevision": "3fe7f574a3d93f3464ee70ad7ff1e30ee87cfa68",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/3fe7f574a3d93f3464ee70ad7ff1e30ee87cfa68/atlas-v75.html"
+    },
+    {
+      "version": 74,
+      "file": "atlas-v74.html",
+      "kind": "atlas",
+      "bytes": 2317956,
+      "sha256": "8889ef5669b794386fa9ac2c5c3ab79871f147f8260d50bba0ceae016f0c5ae8",
+      "gitBlob": "ac63ced05b948f85a2985b5e6ed10119525ab16b",
+      "lastRevision": "83be500c6cfd7ea6f67a2f157f40e9d97a8e206f",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/83be500c6cfd7ea6f67a2f157f40e9d97a8e206f/atlas-v74.html"
+    },
+    {
+      "version": 72,
+      "file": "LEAN_THEOREM_GLOSSARY_v72.json",
+      "kind": "glossary",
+      "bytes": 1913142,
+      "sha256": "228ccd1989e5f0f7dd831aa4b93d4519c84ddc495ebde69ea5468e7f9de4636a",
+      "gitBlob": "9572495b9ccbee3dbec4099a7d645266dffbeca8",
+      "lastRevision": "65410fbd968f177e23fd34264444af3baffce8b9",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/65410fbd968f177e23fd34264444af3baffce8b9/LEAN_THEOREM_GLOSSARY_v72.json"
+    },
+    {
+      "version": 72,
+      "file": "LEAN_THEOREM_GLOSSARY_v72.md",
+      "kind": "glossary",
+      "bytes": 16118,
+      "sha256": "a20196d69bdfe43fc8bfb09b7fa388464cdd9750849718a4f4fc125db949a31f",
+      "gitBlob": "ac439158879ecc412b66e77b9037e93a8285755d",
+      "lastRevision": "65410fbd968f177e23fd34264444af3baffce8b9",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/65410fbd968f177e23fd34264444af3baffce8b9/LEAN_THEOREM_GLOSSARY_v72.md"
+    },
+    {
+      "version": 72,
+      "file": "atlas-v72.html",
+      "kind": "atlas",
+      "bytes": 2381094,
+      "sha256": "72da3d7ac48e16f94075f0b89b6d914854fcd7fe91182e82f178df7b35dae696",
+      "gitBlob": "20af1c2b0876d8480a9ac7f6ba440eabb8cad8a5",
+      "lastRevision": "65410fbd968f177e23fd34264444af3baffce8b9",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/65410fbd968f177e23fd34264444af3baffce8b9/atlas-v72.html"
+    },
+    {
+      "version": 71,
+      "file": "LEAN_THEOREM_GLOSSARY_v71.json",
+      "kind": "glossary",
+      "bytes": 1913142,
+      "sha256": "0537813d1f7bd3da0bc20d9c77f15d6e0f50eb807d1aa3106a79b4ec3dd657ae",
+      "gitBlob": "13078fe1a9b7b3f67491c1f3e6e834d55a5fbfb7",
+      "lastRevision": "c2fe97902e421412df1cc1d12f73f9ae1e4ff2b6",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/c2fe97902e421412df1cc1d12f73f9ae1e4ff2b6/LEAN_THEOREM_GLOSSARY_v71.json"
+    },
+    {
+      "version": 71,
+      "file": "LEAN_THEOREM_GLOSSARY_v71.md",
+      "kind": "glossary",
+      "bytes": 9412,
+      "sha256": "1e324a1db1e51a9ed0a3e35a454515f22467ebce78375a8203bd767fe33c7d89",
+      "gitBlob": "bf850ec537e72e94e2d3e7ecc5296381344dfcb4",
+      "lastRevision": "c2fe97902e421412df1cc1d12f73f9ae1e4ff2b6",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/c2fe97902e421412df1cc1d12f73f9ae1e4ff2b6/LEAN_THEOREM_GLOSSARY_v71.md"
+    },
+    {
+      "version": 71,
+      "file": "atlas-v71.html",
+      "kind": "atlas",
+      "bytes": 2295740,
+      "sha256": "a4a70533437ae41a7b56ec48e3b4bd216402aac7597f80ce6626624677878392",
+      "gitBlob": "734ab2362c65a487a5eb458c413a0c10a12e6f63",
+      "lastRevision": "6bfc99ece297cd28cbc890c2a04299c3d34b6a93",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/6bfc99ece297cd28cbc890c2a04299c3d34b6a93/atlas-v71.html"
+    },
+    {
+      "version": 70,
+      "file": "LEAN_THEOREM_GLOSSARY_v70.json",
+      "kind": "glossary",
+      "bytes": 1889606,
+      "sha256": "19ea8e98c4f70566802fc61266802c2f77fd6496f037b2b451e62bfee1858a40",
+      "gitBlob": "e273218db8f0c9550a061f0790af8767eedb29fb",
+      "lastRevision": "c37314babc84a85f8c807aaf30dffad5b19007b9",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/c37314babc84a85f8c807aaf30dffad5b19007b9/LEAN_THEOREM_GLOSSARY_v70.json"
+    },
+    {
+      "version": 70,
+      "file": "LEAN_THEOREM_GLOSSARY_v70.md",
+      "kind": "glossary",
+      "bytes": 15526,
+      "sha256": "7bc281c893ba57c81b33daa763b6d9e827da59a634f60a925001b60151a0c003",
+      "gitBlob": "35081b0676213c851e90ae5298fe890b1b15dd1b",
+      "lastRevision": "c37314babc84a85f8c807aaf30dffad5b19007b9",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/c37314babc84a85f8c807aaf30dffad5b19007b9/LEAN_THEOREM_GLOSSARY_v70.md"
+    },
+    {
+      "version": 70,
+      "file": "atlas-v70.html",
+      "kind": "atlas",
+      "bytes": 2319489,
+      "sha256": "a42e5abf39b961728e0fb1d8dc3b1a464d2883126bf82b960f374dba25c589e8",
+      "gitBlob": "c51c7b75b1ba61ab33f493f84d22af188910e72b",
+      "lastRevision": "857b9e19e220375dec71365fa68973bc6580e86b",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/857b9e19e220375dec71365fa68973bc6580e86b/atlas-v70.html"
+    },
+    {
+      "version": 68,
+      "file": "atlas-v68.html",
+      "kind": "atlas",
+      "bytes": 2208986,
+      "sha256": "27b859e38b2f3440a38dc51c4ef7c63d684ddccd86d5bf48acffb89f01c3d378",
+      "gitBlob": "c1f1ecb24fe15d3abcdf1c36dc8e816b168547a7",
+      "lastRevision": "65358507d7b71c56c44499cedf13d9eba3a8854d",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/65358507d7b71c56c44499cedf13d9eba3a8854d/atlas-v68.html"
+    },
+    {
+      "version": 67,
+      "file": "LEAN_THEOREM_GLOSSARY_v67.json",
+      "kind": "glossary",
+      "bytes": 1867819,
+      "sha256": "ec5d1e6323cc5f10a09a6becbb87368bf3466ebbf27bf4ba0607d0e8aa86023c",
+      "gitBlob": "2824f5b355d6d7f983c8ddb73b15d64fcf65aeda",
+      "lastRevision": "1c9a8660f623dbfd0e8bf87f9ff1b3d069f753e1",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/1c9a8660f623dbfd0e8bf87f9ff1b3d069f753e1/LEAN_THEOREM_GLOSSARY_v67.json"
+    },
+    {
+      "version": 67,
+      "file": "LEAN_THEOREM_GLOSSARY_v67.md",
+      "kind": "glossary",
+      "bytes": 9156,
+      "sha256": "da4109d5a50b3a709913d9b2f594330d44f7fdabd6019f9ce1c735ffa6d3fbf8",
+      "gitBlob": "97b60057f92c881e18d6fe72e56d3aa767d2d2d3",
+      "lastRevision": "1c9a8660f623dbfd0e8bf87f9ff1b3d069f753e1",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/1c9a8660f623dbfd0e8bf87f9ff1b3d069f753e1/LEAN_THEOREM_GLOSSARY_v67.md"
+    },
+    {
+      "version": 67,
+      "file": "atlas-v67.html",
+      "kind": "atlas",
+      "bytes": 2258480,
+      "sha256": "5052dd0746a088d842cf1fc706496efa21f508b5a91f1ec097cc5f4ff8273001",
+      "gitBlob": "c22d8abaf6366ca246726d9fae3633d619793a91",
+      "lastRevision": "1c9a8660f623dbfd0e8bf87f9ff1b3d069f753e1",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/1c9a8660f623dbfd0e8bf87f9ff1b3d069f753e1/atlas-v67.html"
+    },
+    {
+      "version": 66,
+      "file": "LEAN_THEOREM_GLOSSARY_v66.json",
+      "kind": "glossary",
+      "bytes": 1860834,
+      "sha256": "cab7b31e655daf330c058e909c90d1dd5288bbb1e248c6657289f0956587b8ea",
+      "gitBlob": "41eb53e3c613a90d6e9add5e1fc65c0c8a126ec4",
+      "lastRevision": "398900a2c9dd6fe4bb452a90083d066577d39f3f",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/398900a2c9dd6fe4bb452a90083d066577d39f3f/LEAN_THEOREM_GLOSSARY_v66.json"
+    },
+    {
+      "version": 66,
+      "file": "LEAN_THEOREM_GLOSSARY_v66.md",
+      "kind": "glossary",
+      "bytes": 9326,
+      "sha256": "8e1f0d5e276c40750d29705de2dc5f512d1340210bae2520ed0c4861cd00539d",
+      "gitBlob": "70c50a4619fc05fbc110f2b59e684dc19dd543db",
+      "lastRevision": "398900a2c9dd6fe4bb452a90083d066577d39f3f",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/398900a2c9dd6fe4bb452a90083d066577d39f3f/LEAN_THEOREM_GLOSSARY_v66.md"
+    },
+    {
+      "version": 66,
+      "file": "atlas-v66.html",
+      "kind": "atlas",
+      "bytes": 2203544,
+      "sha256": "7e0950c1efad87b691d5ef28030078709a9bf2df38495e14de42aa6bcfb74a2b",
+      "gitBlob": "5a28d76feed5c9c95e5b4ba57b5cd8083e164601",
+      "lastRevision": "60b450f2a99cf42817168b1f26330ae7f2dac55a",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/60b450f2a99cf42817168b1f26330ae7f2dac55a/atlas-v66.html"
+    },
+    {
+      "version": 65,
+      "file": "LEAN_THEOREM_GLOSSARY_v65.json",
+      "kind": "glossary",
+      "bytes": 1842750,
+      "sha256": "5431af7d1e5513fdb07a74c65a90cde5a29739a239b5a373c0d23e8c71bc0bad",
+      "gitBlob": "66cf25c5a7ae08149718b9b59c7e1fbeb776a6e0",
+      "lastRevision": "24e80a9bf2d7796f005048a8168febbff56a7e89",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/24e80a9bf2d7796f005048a8168febbff56a7e89/LEAN_THEOREM_GLOSSARY_v65.json"
+    },
+    {
+      "version": 65,
+      "file": "LEAN_THEOREM_GLOSSARY_v65.md",
+      "kind": "glossary",
+      "bytes": 13561,
+      "sha256": "0a8e823b45176e3a272a00bc10f90d9cf88175b15355bff146ae5ef491d931d7",
+      "gitBlob": "bc726d79ed984b32c46dc08b52bd7b82649bd88b",
+      "lastRevision": "24e80a9bf2d7796f005048a8168febbff56a7e89",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/24e80a9bf2d7796f005048a8168febbff56a7e89/LEAN_THEOREM_GLOSSARY_v65.md"
+    },
+    {
+      "version": 65,
+      "file": "atlas-v65.html",
+      "kind": "atlas",
+      "bytes": 2167663,
+      "sha256": "35c295753edbd67823fec8edc0b5e34c822deea95a065d82a203939048e5e493",
+      "gitBlob": "fa2e9eeb37e02397a13556e31dea310762e899ad",
+      "lastRevision": "24e80a9bf2d7796f005048a8168febbff56a7e89",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/24e80a9bf2d7796f005048a8168febbff56a7e89/atlas-v65.html"
+    },
+    {
+      "version": 64,
+      "file": "atlas-v64.html",
+      "kind": "atlas",
+      "bytes": 2157741,
+      "sha256": "2d22745036e95fda2646223ea40cb47b2fc952281d264147a2bcbeeaee52580f",
+      "gitBlob": "bd358bcbaf8ca276003326de79eec6c0ff718c7a",
+      "lastRevision": "b5252a05adbdc40d6ca28bcc22d26ace5ae835a8",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/b5252a05adbdc40d6ca28bcc22d26ace5ae835a8/atlas-v64.html"
+    },
+    {
+      "version": 63,
+      "file": "LEAN_THEOREM_GLOSSARY_v63.json",
+      "kind": "glossary",
+      "bytes": 1835009,
+      "sha256": "6309be3cb1b26fed8afe881a4f167223a1ba0b6709fb86848d7f8f1b492b95ce",
+      "gitBlob": "2fa577adad8f5690c57733823ceddd82d681e985",
+      "lastRevision": "59067b0f9dc91a5b8123ade36c4e802975f20f78",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/59067b0f9dc91a5b8123ade36c4e802975f20f78/LEAN_THEOREM_GLOSSARY_v63.json"
+    },
+    {
+      "version": 63,
+      "file": "LEAN_THEOREM_GLOSSARY_v63.md",
+      "kind": "glossary",
+      "bytes": 14099,
+      "sha256": "552274a41360a313563a57c079acd541ea8a09bb6e4a319b6a219a60a2f8512a",
+      "gitBlob": "4342fb630e33bac7a95943226f9aa1461140f673",
+      "lastRevision": "59067b0f9dc91a5b8123ade36c4e802975f20f78",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/59067b0f9dc91a5b8123ade36c4e802975f20f78/LEAN_THEOREM_GLOSSARY_v63.md"
+    },
+    {
+      "version": 63,
+      "file": "atlas-v63.html",
+      "kind": "atlas",
+      "bytes": 2123223,
+      "sha256": "4e847680ac33fa3972df8c1c1411acb943568b20b5f82e20c297b80c67868ee2",
+      "gitBlob": "b9f7eb5b66e22f34611d20ba6ed4dbee7f613ae3",
+      "lastRevision": "59067b0f9dc91a5b8123ade36c4e802975f20f78",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/59067b0f9dc91a5b8123ade36c4e802975f20f78/atlas-v63.html"
+    },
+    {
+      "version": 62,
+      "file": "LEAN_THEOREM_GLOSSARY_v62.json",
+      "kind": "glossary",
+      "bytes": 9658815,
+      "sha256": "4906a63a44f2355ae44a30bfb73d74237aa522be1e97d5dbad358c043d0d63d1",
+      "gitBlob": "ecef3dddfb104fb69da287017f757bd27a346cae",
+      "lastRevision": "7df0d9947c8209effb7c40439bbf191eb3664767",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/7df0d9947c8209effb7c40439bbf191eb3664767/LEAN_THEOREM_GLOSSARY_v62.json"
+    },
+    {
+      "version": 62,
+      "file": "LEAN_THEOREM_GLOSSARY_v62.md",
+      "kind": "glossary",
+      "bytes": 189682,
+      "sha256": "cfc4905dbe7674d060ba33675c9edb608f0a30db41bc2ae79131ddb9aec89f33",
+      "gitBlob": "d66f6decc53f55728a56e68557812ea3ac1ea976",
+      "lastRevision": "7df0d9947c8209effb7c40439bbf191eb3664767",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/7df0d9947c8209effb7c40439bbf191eb3664767/LEAN_THEOREM_GLOSSARY_v62.md"
+    },
+    {
+      "version": 62,
+      "file": "atlas-v62.html",
+      "kind": "atlas",
+      "bytes": 2126951,
+      "sha256": "ae51690490b1613fb710273c9f5152865632100025438a84e1e8f4b82fb5523a",
+      "gitBlob": "31c6ba213f0a5ed7d1f2a855d3ef73933fa1248e",
+      "lastRevision": "7df0d9947c8209effb7c40439bbf191eb3664767",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/7df0d9947c8209effb7c40439bbf191eb3664767/atlas-v62.html"
+    },
+    {
+      "version": 61,
+      "file": "atlas-v61.html",
+      "kind": "atlas",
+      "bytes": 6226064,
+      "sha256": "dfa138d2a8f69fa5561e52aa6fbd86e5f98adc1a6e38197913622cc6f5e38554",
+      "gitBlob": "5c83c36bac6e1b9c64bc32346ee835bae04ca50a",
+      "lastRevision": "2677c72e27f7f6ad0f50f750673d23c7c841c9d5",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/2677c72e27f7f6ad0f50f750673d23c7c841c9d5/atlas-v61.html"
+    },
+    {
+      "version": 60,
+      "file": "atlas-v60.html",
+      "kind": "atlas",
+      "bytes": 3411908,
+      "sha256": "e1718b9841118e3812ab89f835ab974c770a2f94f74ff7eff08ae17ee5cf3185",
+      "gitBlob": "c925df2eb518cfcdc4fc17dd8b17e058e7ba8a67",
+      "lastRevision": "202b5f65755a4bb4327777e4feb9ea755f4046f8",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/202b5f65755a4bb4327777e4feb9ea755f4046f8/atlas-v60.html"
+    },
+    {
+      "version": 59,
+      "file": "atlas-v59.html",
+      "kind": "atlas",
+      "bytes": 254734,
+      "sha256": "28497824449a4e17bd34a63aa7f95f254bf4d9b100aaeae55a0db86d09195439",
+      "gitBlob": "72165c092ccefe703470753b9f40fa355910c454",
+      "lastRevision": "bed1d8f3a1c7124463bc4cbbc6c733f90ae91cfe",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/bed1d8f3a1c7124463bc4cbbc6c733f90ae91cfe/atlas-v59.html"
+    },
+    {
+      "version": 58,
+      "file": "atlas-v58.html",
+      "kind": "atlas",
+      "bytes": 236482,
+      "sha256": "853e49f04912ab52ac36e763003990a02cad81a67d0368712170a15af0a94234",
+      "gitBlob": "155713373fbf966334808aa5eb13654d79153834",
+      "lastRevision": "b0c493218f86727eea5d5f734cc042926b5fa2fe",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/b0c493218f86727eea5d5f734cc042926b5fa2fe/atlas-v58.html"
+    },
+    {
+      "version": 57,
+      "file": "atlas-v57.html",
+      "kind": "atlas",
+      "bytes": 220874,
+      "sha256": "110a00a4d44e3103ab9148476f99163543a5c1ea588bf594f4393161ecd4ebc8",
+      "gitBlob": "181a30ab8d94b9bb4fd4b04d65172cbc76035ac7",
+      "lastRevision": "71850598ef40fd328c059b24159d982a41bb09e8",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/71850598ef40fd328c059b24159d982a41bb09e8/atlas-v57.html"
+    },
+    {
+      "version": 56,
+      "file": "atlas-v56.html",
+      "kind": "atlas",
+      "bytes": 215129,
+      "sha256": "74890886787574ed8c98ac960c995b1f2a175b876fcab18afa1950ad75d5e800",
+      "gitBlob": "e51f5f85e1fa570329a2ff39a0355e6763b47c27",
+      "lastRevision": "55aa609332f8cb0ede9989bb2443c8f4d566b19e",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/55aa609332f8cb0ede9989bb2443c8f4d566b19e/atlas-v56.html"
+    }
+  ],
+  "archivedReferences": [
+    {
+      "label": "131/131 Audited Lean 4 Suite",
+      "url": "https://github.com/0thernes/erdos-142-iter136-audited-lean4",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "131/131 Audited Lean 4 Suite ↗",
+      "url": "https://github.com/0thernes/erdos-142-iter136-audited-lean4",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "41 topics",
+      "url": "#topics",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "All-5-Pattern α⁸ Varieties, Natural Barriers, Flag PSD, Rosa & Korsky–Zhi–Rudin (0TH-2026-098 · Wave-6 #2 · v1.0.0 · CI #51412599280) ↗",
+      "url": "https://github.com/0thernes/erdos-142-u3-alpha8-flag-psd-barrier-rosa-korsky",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "All-5-Pattern α⁸ Varieties, Natural Barriers, Flag PSD, Rosa &amp; Korsky–Zhi–Rudin (0TH-2026-098 · Wave-6 #2 · v1.0.0)",
+      "url": "https://github.com/0thernes/erdos-142-u3-alpha8-flag-psd-barrier-rosa-korsky",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "All-Order Gowers &amp; Extremals (0TH-2026-080)",
+      "url": "https://github.com/0thernes/erdos-142-all-order-gowers-nilpotent-extremals",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "All-Order Gowers, UT_{s+1}(ℤ) & Extremals (0TH-2026-080) ↗",
+      "url": "https://github.com/0thernes/erdos-142-all-order-gowers-nilpotent-extremals",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Atlas",
+      "url": "https://github.com/0thernes/erdos-142-atlas",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Atlas PDF ↗",
+      "url": "https://0thernes.github.io/erdos-142-atlas/white-paper/ERDOS_142_ATLAS.pdf",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Atlas dossier ↗",
+      "url": "https://0thernes.github.io/erdos-142-atlas/dossier.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Campaign v57",
+      "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v57",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Campaign v57 ↗",
+      "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v57",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Campaign v58",
+      "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v58",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Campaign v58 ↗",
+      "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v58",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Campaign v59",
+      "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v59",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Campaign v59 ↗",
+      "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v59",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Campaign v60",
+      "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v60",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Campaign v60 ↗",
+      "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v60",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Campaign v61",
+      "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v61",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Campaign v61 ↗",
+      "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v61",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Campaign v62",
+      "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v62",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Campaign v62 ↗",
+      "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v62",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Campaign v63",
+      "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v63",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Campaign v63 ↗",
+      "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v63",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Campaign v64 Lean 4 Suite",
+      "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v64",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Campaign v64 Lean 4 Suite ↗",
+      "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v64",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Campaign v65 Lean 4 Suite (0TH-2026-077)",
+      "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v65",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Campaign v65 Lean 4 Suite (0TH-2026-077) ↗",
+      "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v65",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Campaign v67 17-Metric Strike (0TH-2026-082)",
+      "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v67",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Campaign v67 17-Metric Strike (0TH-2026-082) ↗",
+      "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v67",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Centennial PFR F₂ⁿ, Regular Bohr, Krachun 2026 Paley Chains &gt;3/4, Skew-Corners &amp; 4-AP SA_R2 (0TH-2026-100 · Wave-6 #1 · v1.0.0)",
+      "url": "https://github.com/0thernes/erdos-142-pfr-bohr-skew-corners-and-paley-chains",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Centennial PFR F₂ⁿ, Regular Bohr, Krachun 2026 Paley Chains >3/4, Skew-Corners & 4-AP SA_R2 (0TH-2026-100 · Wave-6 #1 · v1.0.0 · CI #51419108290) ↗",
+      "url": "https://github.com/0thernes/erdos-142-pfr-bohr-skew-corners-and-paley-chains",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Containers, Biased Beck, Sabatini Class-2, Shockwaves &amp; Entropic U³/Knapp (0TH-2026-102 · v1.0.0)",
+      "url": "https://github.com/0thernes/erdos-142-containers-beck-sabatini-supersat-and-entropic-u3",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Coset-Derangement (ℤ/6ℤ)ⁿ & All-k GvN (0TH-2026-090) ↗",
+      "url": "https://github.com/0thernes/erdos-142-coset-derangement-z6-and-allk-gvn",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Coset-Derangement (ℤ/6ℤ)ⁿ &amp; All-k GvN (0TH-2026-090)",
+      "url": "https://github.com/0thernes/erdos-142-coset-derangement-z6-and-allk-gvn",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Eleven-Blindspot Strike (0TH-2026-076)",
+      "url": "https://github.com/0thernes/erdos-142-eleven-blindspots",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Eleven-Blindspot Strike (0TH-2026-076) ↗",
+      "url": "https://github.com/0thernes/erdos-142-eleven-blindspots",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Finite bounds",
+      "url": "#bounds",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "Five Grand Singularities S1–S5 (0TH-2026-079) ↗",
+      "url": "https://github.com/0thernes/erdos-142-five-singularities-s1-s5",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Five Singularities S1–S5 (0TH-2026-079)",
+      "url": "https://github.com/0thernes/erdos-142-five-singularities-s1-s5",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Freiman 3k−4, Vosper, Nullstellensatz, Ruzsa Modeling & Positional Games (0TH-2026-095 · Wave-5 #1 · Z/8Z Density Paradox)",
+      "url": "https://github.com/0thernes/erdos-142-freiman3k4-vosper-nullstellensatz-and-ruzsa-modeling",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Freiman 3k−4, Vosper, Nullstellensatz, Ruzsa Modeling & Positional Games (0TH-2026-095 · Wave-5 #1 · Z/8Z Density Paradox) ↗",
+      "url": "https://github.com/0thernes/erdos-142-freiman3k4-vosper-nullstellensatz-and-ruzsa-modeling",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Frontier Dossier",
+      "url": "https://github.com/0thernes/erdos-142-frontier-dossier",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Frontier Dossier ↗",
+      "url": "https://github.com/0thernes/erdos-142-frontier-dossier",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Furstenberg–Sárközy ℤ, Peluse p^{11/12}, #10614 AST, RTTV & Order-8 Corners (0TH-2026-097 · Wave-5 #2 · v1.0.0 · CI #51360031831) ↗",
+      "url": "https://github.com/0thernes/erdos-142-sarkozy-peluse-hardy-rttv-crowns",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Furstenberg–Sárközy ℤ, Peluse p^{11/12}, #10614 AST, RTTV &amp; Order-8 Corners (0TH-2026-097 · Wave-5 #2 · v1.0.0)",
+      "url": "https://github.com/0thernes/erdos-142-sarkozy-peluse-hardy-rttv-crowns",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Glossary JSON (v100) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v100.json",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Glossary JSON (v103) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v103.json",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Glossary JSON (v104) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v104.json",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Glossary JSON (v105) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v105.json",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Glossary JSON (v106) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v106.json",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Glossary JSON (v108) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v108.json",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Glossary JSON (v109) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v109.json",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Glossary JSON (v67) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v67.json",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Glossary JSON (v70) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v70.json",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Glossary JSON (v71) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v71.json",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Glossary JSON (v72) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v72.json",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Glossary JSON (v75) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v75.json",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Glossary JSON (v77) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v77.json",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Glossary JSON (v83) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v83.json",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Glossary JSON (v85) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v85.json",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Glossary JSON (v87) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v87.json",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Glossary JSON (v88) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v88.json",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Glossary JSON (v89) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v89.json",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Glossary JSON (v90) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v90.json",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Glossary JSON (v91) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v91.json",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Glossary JSON (v92) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v92.json",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Glossary JSON (v93) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v93.json",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Glossary JSON (v95) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v95.json",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Glossary JSON (v96) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v96.json",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Glossary JSON (v99) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v99.json",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Hypergraph Containers, Biased Beck, Sabatini Class-2, Shockwaves & Entropic U³/Knapp (0TH-2026-102 · v1.0.0 · CI #51446102956) ↗",
+      "url": "https://github.com/0thernes/erdos-142-containers-beck-sabatini-supersat-and-entropic-u3",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v100.0 Atlas ↗",
+      "url": "atlas-v100.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v101.0 Atlas ↗",
+      "url": "atlas-v101.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v102.0 Atlas ↗",
+      "url": "atlas-v102.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v103.0 Atlas ↗",
+      "url": "atlas-v103.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v104.0 Atlas ↗",
+      "url": "atlas-v104.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v105.0 Atlas ↗",
+      "url": "atlas-v105.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v106.0 Atlas ↗",
+      "url": "atlas-v106.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v108.0 Atlas ↗",
+      "url": "atlas-v108.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v59.0 Atlas",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v59.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v60.0 Atlas",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v60.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v61.0 Atlas",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v61.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v62.0 Atlas",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v62.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v63.0 Atlas",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v63.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v64.0 Atlas",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v64.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v65.0 Atlas",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v65.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v66.0 Atlas",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v66.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v67.0 Atlas &amp; Frontier Dossier Hub",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v67.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v68.0 Atlas",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v68.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v70.0 Master Battlespace Atlas, Target M04 War-Room &amp; Frontier Dossier Hub (0TH-2026-078 + 86-Suite 48,412-Decl Glossary)",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v70.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v72.0 Unified 12-Tab Master Battlespace Atlas, Five Singularities S1–S5 + M04 War-Rooms & Frontier Dossier Hub (0TH-079 + 0TH-080 + 0TH-081 + 88-Suite 48,968-Decl Glossary) ↗",
+      "url": "atlas-v72.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v74.0 Unified 12-Tab Master Battlespace Atlas & Frontier Dossier Hub (0TH-081 7-Pillar OP-10..21 Inspector + 0TH-080 + 126/126 Rankin + 88-Suite 48,968-Decl Glossary) ↗",
+      "url": "atlas-v74.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v75.0 Apex Unified 12-Tab Master Battlespace Atlas, Target M03/M18 + S1–S5 + M04 War-Rooms & Frontier Dossier Hub (0TH-083 + 0TH-082 + 90-Suite 49,681-Decl Glossary) ↗",
+      "url": "atlas-v75.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v76.0 Unified 12-Tab Master Battlespace Atlas & Frontier Dossier Hub (0TH-082 17-Metric Strike + Interactive 3-Tool Lab + 0TH-083 + 0TH-081 + 90-Suite 49,681-Decl Glossary) ↗",
+      "url": "atlas-v76.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v77.0 Atlas (0TH-084 Ten-Frontiers) ↗",
+      "url": "atlas-v77.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v78.0 Atlas ↗",
+      "url": "atlas-v78.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v79.0 Atlas ↗",
+      "url": "atlas-v79.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v80.0 Atlas ↗",
+      "url": "atlas-v80.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v81.0 Atlas ↗",
+      "url": "atlas-v81.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v82.0 Hostile-Referee Red-Teamed Apex Unified 12-Tab Master Battlespace Atlas & Frontier Dossier Hub (7 Honest Downgrades: M02/08/09/15/25 & F02/06 → Split · Purged False \"ONLY Mathlib\" 4c Claim · 16 Contested H2H vs 13 Niche #1 · B29 Monorepo Sorry & Prose-Transfer Fence · 40 Ops P0–P7 · 06:20 UTC Wave-4 Radar (1/8 Graduated CI #51263813109 + 7 Local Staging [0 Flips]) · ALL 4 Interactive War-Rooms · 126/126 Exact Rankin · 91-Suite 49,956-Decl Glossary) ↗",
+      "url": "atlas-v82.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v83.0 Atlas ↗",
+      "url": "atlas-v83.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v84.0 Atlas ↗",
+      "url": "atlas-v84.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v85.0 Atlas ↗",
+      "url": "atlas-v85.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v86.0 Atlas ↗",
+      "url": "atlas-v86.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v87.0 Atlas ↗",
+      "url": "atlas-v87.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v88.0 Atlas ↗",
+      "url": "atlas-v88.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v89.0 Atlas ↗",
+      "url": "atlas-v89.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v90.0 Atlas ↗",
+      "url": "atlas-v90.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v91.0 Atlas ↗",
+      "url": "atlas-v91.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v92.0 Atlas ↗",
+      "url": "atlas-v92.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v93.0 Atlas ↗",
+      "url": "atlas-v93.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v94.0 Atlas ↗",
+      "url": "atlas-v94.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v95.0 Atlas ↗",
+      "url": "atlas-v95.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v96.0 Atlas ↗",
+      "url": "atlas-v96.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v97.0 Atlas ↗",
+      "url": "atlas-v97.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v98.0 Atlas ↗",
+      "url": "atlas-v98.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "ISR-IPB v99.0 Atlas ↗",
+      "url": "atlas-v99.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Karam (ℤ/4ℤ)ⁿ + c₃(ℤ/4ℤ)=42 + Heis₃(𝔽₃) (0TH-2026-085)",
+      "url": "https://github.com/0thernes/erdos-142-karam-z4-exponential-and-extremals",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Karam (ℤ/4ℤ)ⁿ + c₃(ℤ/4ℤ)=42 + Heis₃(𝔽₃) (0TH-2026-085) ↗",
+      "url": "https://github.com/0thernes/erdos-142-karam-z4-exponential-and-extremals",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Kneser, All-Prime EG & Tier-9 Rankin (0TH-2026-089) ↗",
+      "url": "https://github.com/0thernes/erdos-142-kneser-eg-all-tier-frontier",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Kneser, All-Prime EG &amp; Tier-9 Rankin (0TH-2026-089)",
+      "url": "https://github.com/0thernes/erdos-142-kneser-eg-all-tier-frontier",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "LEAN_THEOREM_GLOSSARY_v100.json",
+      "url": "LEAN_THEOREM_GLOSSARY_v100.json",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "LEAN_THEOREM_GLOSSARY_v103.json",
+      "url": "LEAN_THEOREM_GLOSSARY_v103.json",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "LEAN_THEOREM_GLOSSARY_v104.json",
+      "url": "LEAN_THEOREM_GLOSSARY_v104.json",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "LEAN_THEOREM_GLOSSARY_v105.json",
+      "url": "LEAN_THEOREM_GLOSSARY_v105.json",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "LEAN_THEOREM_GLOSSARY_v106.json",
+      "url": "LEAN_THEOREM_GLOSSARY_v106.json",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "LEAN_THEOREM_GLOSSARY_v108.json",
+      "url": "LEAN_THEOREM_GLOSSARY_v108.json",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "LEAN_THEOREM_GLOSSARY_v109.json",
+      "url": "LEAN_THEOREM_GLOSSARY_v109.json",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "LEAN_THEOREM_GLOSSARY_v77.json",
+      "url": "LEAN_THEOREM_GLOSSARY_v77.json",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "LEAN_THEOREM_GLOSSARY_v83.json",
+      "url": "LEAN_THEOREM_GLOSSARY_v83.json",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "LEAN_THEOREM_GLOSSARY_v85.json",
+      "url": "LEAN_THEOREM_GLOSSARY_v85.json",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "LEAN_THEOREM_GLOSSARY_v87.json",
+      "url": "LEAN_THEOREM_GLOSSARY_v87.json",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "LEAN_THEOREM_GLOSSARY_v88.json",
+      "url": "LEAN_THEOREM_GLOSSARY_v88.json",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "LEAN_THEOREM_GLOSSARY_v89.json",
+      "url": "LEAN_THEOREM_GLOSSARY_v89.json",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "LEAN_THEOREM_GLOSSARY_v90.json",
+      "url": "LEAN_THEOREM_GLOSSARY_v90.json",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "LEAN_THEOREM_GLOSSARY_v91.json",
+      "url": "LEAN_THEOREM_GLOSSARY_v91.json",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "LEAN_THEOREM_GLOSSARY_v92.json",
+      "url": "LEAN_THEOREM_GLOSSARY_v92.json",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "LEAN_THEOREM_GLOSSARY_v93.json",
+      "url": "LEAN_THEOREM_GLOSSARY_v93.json",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "LEAN_THEOREM_GLOSSARY_v95.json",
+      "url": "LEAN_THEOREM_GLOSSARY_v95.json",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "LEAN_THEOREM_GLOSSARY_v96.json",
+      "url": "LEAN_THEOREM_GLOSSARY_v96.json",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "LEAN_THEOREM_GLOSSARY_v99.json",
+      "url": "LEAN_THEOREM_GLOSSARY_v99.json",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "Lampert Linear Reverse Rank & Six Frontiers (0TH-2026-094 · B19 Closed · 61st Paley p=709 · ∀D=2b ∞ · SA_R3(17))",
+      "url": "https://github.com/0thernes/erdos-142-linear-reverse-rank-tier8-frontier",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Lampert Linear Reverse Rank & Six Frontiers (0TH-2026-094 · B19/OP-14B Closed · 61st Paley p=709 · ∀D=2b ∞ · SA_R3(17)) ↗",
+      "url": "https://github.com/0thernes/erdos-142-linear-reverse-rank-tier8-frontier",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Lean 4 Glossary TOC (v100 · 104 Suites / 55,560 Decls) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v100.md",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Lean 4 Glossary TOC (v103 · 105 Suites / 55,846 Decls) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v103.md",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Lean 4 Glossary TOC (v104 · 107 Suites / 56,539 Decls) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v104.md",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Lean 4 Glossary TOC (v105 · 110 Suites / 57,645 Decls) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v105.md",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Lean 4 Glossary TOC (v106 · 111 Suites / 58,049 Decls) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v106.md",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Lean 4 Glossary TOC (v108 · 112 Suites / 58,510 Decls) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v108.md",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Lean 4 Glossary TOC (v109 · 113 Suites / 58,672 Decls) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v109.md",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Lean 4 Glossary TOC (v67) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v67.md",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Lean 4 Glossary TOC (v70) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v70.md",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Lean 4 Glossary TOC (v71) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v71.md",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Lean 4 Glossary TOC (v72) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v72.md",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Lean 4 Glossary TOC (v75) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v75.md",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Lean 4 Glossary TOC (v77 · 91 Suites) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v77.md",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Lean 4 Glossary TOC (v83 · 92 Suites / 50,230 Thms) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v83.md",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Lean 4 Glossary TOC (v85 · 93 Suites / 50,625 Thms) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v85.md",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Lean 4 Glossary TOC (v87 · 94 Suites / 50,898 Thms) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v87.md",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Lean 4 Glossary TOC (v88 · 95 Suites / 51,379 Thms) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v88.md",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Lean 4 Glossary TOC (v89 · 96 Suites / 51,868 Decls) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v89.md",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Lean 4 Glossary TOC (v90 · 97 Suites / 52,120 Decls) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v90.md",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Lean 4 Glossary TOC (v91 · 98 Suites / 52,648 Decls) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v91.md",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Lean 4 Glossary TOC (v92 · 99 Suites / 52,850 Decls) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v92.md",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Lean 4 Glossary TOC (v93 · 100 Suites / 53,365 Decls) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v93.md",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Lean 4 Glossary TOC (v95 · 101 Suites / 53,806 Decls) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v95.md",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Lean 4 Glossary TOC (v96 · 102 Suites / 54,120 Decls) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v96.md",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Lean 4 Glossary TOC (v99 · 103 Suites / 54,404 Decls) ↗",
+      "url": "LEAN_THEOREM_GLOSSARY_v99.md",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Lean Glossary MD (v100 · 104 Suites / 55,560 Decls)",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v100.md",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Lean Glossary MD (v103 · 105 Suites / 55,846 Decls)",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v103.md",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Lean Glossary MD (v104 · 107 Suites / 56,539 Decls)",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v104.md",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Lean Glossary MD (v105 · 110 Suites / 57,645 Decls)",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v105.md",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Lean Glossary MD (v106 · 111 Suites / 58,049 Decls)",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v106.md",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Lean Glossary MD (v108 · 112 Suites / 58,510 Decls)",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v108.md",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Lean Glossary MD (v109 · 113 Suites / 58,672 Decls)",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v109.md",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Lean Glossary MD (v66)",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v66.md",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Lean Glossary MD (v67)",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v67.md",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Lean Glossary MD (v70)",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v70.md",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Lean Glossary MD (v77 · 91 Suites)",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v77.md",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Lean Glossary MD (v85 · 93 Suites / 50,625 Decls)",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v85.md",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Lean Glossary MD (v87 · 94 Suites / 50,898 Decls)",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v87.md",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Lean Glossary MD (v88 · 95 Suites / 51,379 Decls)",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v88.md",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Lean Glossary MD (v89 · 96 Suites / 51,868 Decls)",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v89.md",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Lean Glossary MD (v90 · 97 Suites / 52,120 Decls)",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v90.md",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Lean Glossary MD (v91 · 98 Suites / 52,648 Decls)",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v91.md",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Lean Glossary MD (v92 · 99 Suites / 52,850 Decls)",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v92.md",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Lean Glossary MD (v93 · 100 Suites / 53,365 Decls)",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v93.md",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Lean Glossary MD (v95 · 101 Suites / 53,806 Decls)",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v95.md",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Lean Glossary MD (v96 · 102 Suites / 54,120 Decls)",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v96.md",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Lean Glossary MD (v99 · 103 Suites / 54,404 Decls)",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v99.md",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "MRST v2.0.0 All-Prime (∀p≥5)",
+      "url": "https://github.com/0thernes/erdos142-mrst-all-prime",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "MRST v2.0.0 All-Prime (∀p≥5) ↗",
+      "url": "https://github.com/0thernes/erdos142-mrst-all-prime",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Meta-Barriers, U^{2,2r}/U^{3,2r} Sifting, Mixed VdW Primality Iff, Flag-SOS Non-Commonality & Odd-k=5 A₅ (0TH-2026-099 · Wave-6 #3 · v1.0.0 · CI #51417088630) ↗",
+      "url": "https://github.com/0thernes/erdos-142-metabarriers-u2r-vdw-flags-and-ramsey-multiplicity",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Meta-Barriers, U^{2,2r}/U^{3,2r} Sifting, Mixed VdW Primality Iff, Flag-SOS Non-Commonality &amp; Odd-k=5 A₅ (0TH-2026-099 · Wave-6 #3 · v1.0.0)",
+      "url": "https://github.com/0thernes/erdos-142-metabarriers-u2r-vdw-flags-and-ramsey-multiplicity",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Norm Varieties, Non-Abelian K⁴-BSG & QC₅ (0TH-2026-092 · Green #13 α⁶ & S₃ 44<48) ↗",
+      "url": "https://github.com/0thernes/erdos-142-norm-varieties-schoen-bsg-and-qc5-obstructions",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Norm Varieties, Non-Abelian K⁴-BSG &amp; QC₅ (0TH-2026-092 · Green #13 α⁶ &amp; S₃ 44&lt;48)",
+      "url": "https://github.com/0thernes/erdos-142-norm-varieties-schoen-bsg-and-qc5-obstructions",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Omnidomain Hubička FIN_k, Bochner–Delsarte, NOF Footnote-4, Quantum U³ CCZ & Curved Behrend (0TH-2026-101 · Wave-6 #4 · v1.0.0 · CI #51428587467) ↗",
+      "url": "https://github.com/0thernes/erdos-142-omnidomain-atg-nof-fink-dual-and-nonclassical-crowns",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Omnidomain Hubička FIN_k, Bochner–Delsarte, NOF Footnote-4, Quantum U³ CCZ &amp; Curved Behrend (0TH-2026-101 · Wave-6 #4 · v1.0.0)",
+      "url": "https://github.com/0thernes/erdos-142-omnidomain-atg-nof-fink-dual-and-nonclassical-crowns",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Open the research guide",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Ops 10–21 Campaign (0TH-2026-081)",
+      "url": "https://github.com/0thernes/erdos-142-ops10-to-21-campaign-v67",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Ops 10–21 Campaign v67 (0TH-2026-081) ↗",
+      "url": "https://github.com/0thernes/erdos-142-ops10-to-21-campaign-v67",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Problem statement ↗",
+      "url": "https://www.erdosproblems.com/142",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Read the source-pinned research and correction ledger",
+      "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/12676fdaa02196ed9e50866c80d2e02defadaffa/docs/TRIPLE_CROWN_VERIFICATION_2026-12-24.md",
+      "origins": [
+        "verification"
+      ]
+    },
+    {
+      "label": "Repositories",
+      "url": "#repositories",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "Research archive",
+      "url": "https://github.com/0thernes/0thernes-research-archive",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Sanders Bogolyubov–Ruzsa, Bonami–KKL, Mann–Lindström–Dirac, Cyclic B₂[2] Dip & Off-Diagonal p=13 Overtake (0TH-2026-096 · Wave-5 #3) ↗",
+      "url": "https://github.com/0thernes/erdos-142-sanders-bogolyubov-bonami-mann-and-sidon-extremals",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Seven Frontier Pillars (0TH-2026-086)",
+      "url": "https://github.com/0thernes/erdos-142-seven-frontier-pillars",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Seven Frontier Pillars (0TH-2026-086) ↗",
+      "url": "https://github.com/0thernes/erdos-142-seven-frontier-pillars",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Seven Zero-Mathlib Frontiers (0TH-2026-093 · Tier-10 1,022 · 60 Paley ω=12 · C₁₀₁ · Heis₅ Inv)",
+      "url": "https://github.com/0thernes/erdos-142-roth-shidong-heisenberg-tier8",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Seven Zero-Mathlib Frontiers (0TH-2026-093 · Tier-10 1,022 · 60 Paley ω=12 · C₁₀₁ · Heis₅ Inv) ↗",
+      "url": "https://github.com/0thernes/erdos-142-roth-shidong-heisenberg-tier8",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Six Unexplored Frontiers (0TH-2026-088)",
+      "url": "https://github.com/0thernes/erdos-142-unexplored-frontiers",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Six Unexplored Frontiers (0TH-2026-088) ↗",
+      "url": "https://github.com/0thernes/erdos-142-unexplored-frontiers",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Target M03 Effective r₄(𝔽₅ⁿ) & M18 (ℤ/4ℤ)ⁿ (0TH-2026-083) ↗",
+      "url": "https://github.com/0thernes/erdos-142-m03-f5-r4-effective",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Target M03 Effective r₄(𝔽₅ⁿ) &amp; M18 (ℤ/4ℤ)ⁿ (0TH-2026-083)",
+      "url": "https://github.com/0thernes/erdos-142-m03-f5-r4-effective",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Target M04 Higher-Order Frontier (0TH-2026-078)",
+      "url": "https://github.com/0thernes/erdos-142-m04-higher-order-frontier",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Target M04 Higher-Order Frontier (0TH-2026-078) ↗",
+      "url": "https://github.com/0thernes/erdos-142-m04-higher-order-frontier",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Ten-Frontier Pure-Kernel Sweep (0TH-2026-084)",
+      "url": "https://github.com/0thernes/erdos-142-ten-frontiers-sweep",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Ten-Frontier Pure-Kernel Sweep (0TH-2026-084) ↗",
+      "url": "https://github.com/0thernes/erdos-142-ten-frontiers-sweep",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Torus v2.0.0 Unconditional v₃≤74/243",
+      "url": "https://github.com/0thernes/erdos142-torus-reducibility-v3",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Torus v2.0.0 Unconditional v₃≤74/243 ↗",
+      "url": "https://github.com/0thernes/erdos142-torus-reducibility-v3",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Unconditional Analytic Crowns (0TH-2026-091 · #160 N^{1/4+ε} & Heis₅=25) ↗",
+      "url": "https://github.com/0thernes/erdos-142-unconditional-analytic-crowns",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Unconditional Analytic Crowns (0TH-2026-091 · #160 N^{1/4+ε} &amp; Heis₅=25)",
+      "url": "https://github.com/0thernes/erdos-142-unconditional-analytic-crowns",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Upstream records",
+      "url": "#records",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "Verification update for Tao 4a, 4b and 4c",
+      "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/12676fdaa02196ed9e50866c80d2e02defadaffa/docs/TRIPLE_CROWN_VERIFICATION_2026-12-24.md",
+      "origins": [
+        "readme-verification"
+      ]
+    },
+    {
+      "label": "Wave-4 Five Singularities S1–S5 (0TH-2026-087)",
+      "url": "https://github.com/0thernes/erdos-142-singularities-s1-s5-wave4",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Wave-4 Five Singularities S1–S5 (0TH-2026-087) ↗",
+      "url": "https://github.com/0thernes/erdos-142-singularities-s1-s5-wave4",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Wave-7 Apex: Unconditional Zero-ML Bourgain 1999 ℤ, BMS/Yang Containers & F₃(1..12), Biased Beck M_{MF}^{(1:2)}(3)=13, Sabatini Order-8 3-Way Separation, Han 𝔽_p⁵ & C₁₀₃..C₁₁₃ > 102T (0TH-2026-105 · v1.0.1 · CI #51460649747) ↗",
+      "url": "https://github.com/0thernes/erdos-142-bourgain1999-r3-z-containers-beck-sabatini-and-knapp-crowns",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Wave-7 Apex: Unconditional Zero-ML Bourgain 1999 ℤ, BMS/Yang Containers &amp; F₃(1..12), Biased Beck M_{MF}^{(1:2)}(3)=13, Sabatini Order-8, Han 𝔽_p⁵ &amp; C₁₀₃..C₁₁₃ &gt; 102T (0TH-2026-105 · v1.0.1)",
+      "url": "https://github.com/0thernes/erdos-142-bourgain1999-r3-z-containers-beck-sabatini-and-knapp-crowns",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Wave-7 Sovereign Crown Sweep: Erdős (1955) Mult. Table, Super-Kovács AG(3,p) &amp; Baer Cones, Two-Sided Pach–Palincza (ℤ/6ℤ)ⁿ (5.7084ⁿ &amp; 118&gt;117) &amp; All-N Sárközy &gt;0.7531 (0TH-2026-104 · v1.0.0)",
+      "url": "https://github.com/0thernes/erdos-142-superkovacs-ag3-pachpalincza-z6-and-krachun-lift",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Wave-7 Sovereign Crown Sweep: Pure-ℕ Erdős (1955) Mult. Table, All-Prime Super-Kovács AG(3,p) & All-q² Baer Cones, Two-Sided Pach–Palincza (ℤ/6ℤ)ⁿ (5.7084ⁿ & 118>117) & All-N Sárközy N^{7531}<|A|^{10000} (0TH-2026-104 · v1.0.0 · CI #51456147383) ↗",
+      "url": "https://github.com/0thernes/erdos-142-superkovacs-ag3-pachpalincza-z6-and-krachun-lift",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Wave-7 Sovereign Hadamard–ATG, All-Powers Energy, Cyclotomic Gauss, (ℤ/p²ℤ)ⁿ Slice Rank &amp; Lovász Θ(C₅)=√5 + C₇..C₁₅ (0TH-2026-103 · v1.0.0)",
+      "url": "https://github.com/0thernes/erdos-142-hadamard-atg-powers-gauss-z9-and-lovasz-cycles",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Wave-7 Sovereign Hadamard–ATG, All-Powers Energy, Cyclotomic Gauss, All-Prime (ℤ/p²ℤ)ⁿ Slice Rank (7.847ⁿ) & Lovász Exact Θ(C₅)=√5 + C₇..C₁₅ (0TH-2026-103 · v1.0.0 · CI #51447931604) ↗",
+      "url": "https://github.com/0thernes/erdos-142-hadamard-atg-powers-gauss-z9-and-lovasz-cycles",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "Wave-8 Sovereign Conquest: Curvature-Sound DP1 Behrend M09 Takeover (&lt;2.584595*), Interval-Moment CRT Sárközy (0.75336), AGL(3,7) Non-Isomorphism &amp; PG(2,13) 38-Pt 2-Blocker, Exact 2-(N,k,λ) SA/Lasserre (0TH-2026-106 · v1.0.0)",
+      "url": "https://github.com/0thernes/erdos-142-dp1-behrend-sarkozy-crt-ag3-and-sa-duals",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "Wave-8 Sovereign Conquest: Curvature-Sound DP1 Behrend M09 Takeover (<2.584595*), Interval-Moment CRT Sárközy (0.75336), AGL(3,7) Non-Isomorphism & PG(2,13) 38-Pt 2-Blocker, Exact 2-(N,k,λ) SA/Lasserre (0TH-2026-106 · v1.0.0 · CI #51483708506) ↗",
+      "url": "https://github.com/0thernes/erdos-142-dp1-behrend-sarkozy-crt-ag3-and-sa-duals",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "atlas-v100.html",
+      "url": "atlas-v100.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v101.html",
+      "url": "atlas-v101.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v102.html",
+      "url": "atlas-v102.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v103.html",
+      "url": "atlas-v103.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v104.html",
+      "url": "atlas-v104.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v105.html",
+      "url": "atlas-v105.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v106.html",
+      "url": "atlas-v106.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v108.html",
+      "url": "atlas-v108.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v56.html",
+      "url": "atlas-v56.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v67.html",
+      "url": "atlas-v67.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v68.html",
+      "url": "atlas-v68.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v70.html",
+      "url": "atlas-v70.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v71.html",
+      "url": "atlas-v71.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v72.html",
+      "url": "atlas-v72.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v74.html",
+      "url": "atlas-v74.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v75.html",
+      "url": "atlas-v75.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v76.html",
+      "url": "atlas-v76.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v77.html",
+      "url": "atlas-v77.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v78.html",
+      "url": "atlas-v78.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v79.html",
+      "url": "atlas-v79.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v80.html",
+      "url": "atlas-v80.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v81.html",
+      "url": "atlas-v81.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v82.html",
+      "url": "atlas-v82.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v83.html",
+      "url": "atlas-v83.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v84.html",
+      "url": "atlas-v84.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v85.html",
+      "url": "atlas-v85.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v86.html",
+      "url": "atlas-v86.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v87.html",
+      "url": "atlas-v87.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v88.html",
+      "url": "atlas-v88.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v89.html",
+      "url": "atlas-v89.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v90.html",
+      "url": "atlas-v90.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v91.html",
+      "url": "atlas-v91.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v92.html",
+      "url": "atlas-v92.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v93.html",
+      "url": "atlas-v93.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v94.html",
+      "url": "atlas-v94.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v95.html",
+      "url": "atlas-v95.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v96.html",
+      "url": "atlas-v96.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v97.html",
+      "url": "atlas-v97.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v98.html",
+      "url": "atlas-v98.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "atlas-v99.html",
+      "url": "atlas-v99.html",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "erdos-142-all-order-gowers-nilpotent-extremals",
+      "url": "https://github.com/0thernes/erdos-142-all-order-gowers-nilpotent-extremals",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "erdos-142-battlespace-campaign-v67",
+      "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v67",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "erdos-142-coset-derangement-z6-and-allk-gvn",
+      "url": "https://github.com/0thernes/erdos-142-coset-derangement-z6-and-allk-gvn",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "erdos-142-eleven-blindspots",
+      "url": "https://github.com/0thernes/erdos-142-eleven-blindspots",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "erdos-142-five-singularities-s1-s5",
+      "url": "https://github.com/0thernes/erdos-142-five-singularities-s1-s5",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "erdos-142-freiman3k4-vosper-nullstellensatz-and-ruzsa-modeling",
+      "url": "https://github.com/0thernes/erdos-142-freiman3k4-vosper-nullstellensatz-and-ruzsa-modeling",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "erdos-142-iter136-audited-lean4",
+      "url": "https://github.com/0thernes/erdos-142-iter136-audited-lean4",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "erdos-142-karam-z4-exponential-and-extremals",
+      "url": "https://github.com/0thernes/erdos-142-karam-z4-exponential-and-extremals",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "erdos-142-kneser-eg-all-tier-frontier",
+      "url": "https://github.com/0thernes/erdos-142-kneser-eg-all-tier-frontier",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "erdos-142-linear-reverse-rank-tier8-frontier",
+      "url": "https://github.com/0thernes/erdos-142-linear-reverse-rank-tier8-frontier",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "erdos-142-m03-f5-r4-effective",
+      "url": "https://github.com/0thernes/erdos-142-m03-f5-r4-effective",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "erdos-142-m04-higher-order-frontier",
+      "url": "https://github.com/0thernes/erdos-142-m04-higher-order-frontier",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "erdos-142-norm-varieties-schoen-bsg-and-qc5-obstructions",
+      "url": "https://github.com/0thernes/erdos-142-norm-varieties-schoen-bsg-and-qc5-obstructions",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "erdos-142-ops10-to-21-campaign-v67",
+      "url": "https://github.com/0thernes/erdos-142-ops10-to-21-campaign-v67",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "erdos-142-roth-shidong-heisenberg-tier8",
+      "url": "https://github.com/0thernes/erdos-142-roth-shidong-heisenberg-tier8",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "erdos-142-sanders-bogolyubov-bonami-mann-and-sidon-extremals",
+      "url": "https://github.com/0thernes/erdos-142-sanders-bogolyubov-bonami-mann-and-sidon-extremals",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "erdos-142-sarkozy-peluse-hardy-rttv-crowns",
+      "url": "https://github.com/0thernes/erdos-142-sarkozy-peluse-hardy-rttv-crowns",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "erdos-142-seven-frontier-pillars",
+      "url": "https://github.com/0thernes/erdos-142-seven-frontier-pillars",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "erdos-142-singularities-s1-s5-wave4",
+      "url": "https://github.com/0thernes/erdos-142-singularities-s1-s5-wave4",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "erdos-142-ten-frontiers-sweep",
+      "url": "https://github.com/0thernes/erdos-142-ten-frontiers-sweep",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "erdos-142-unconditional-analytic-crowns",
+      "url": "https://github.com/0thernes/erdos-142-unconditional-analytic-crowns",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "erdos-142-unexplored-frontiers",
+      "url": "https://github.com/0thernes/erdos-142-unexplored-frontiers",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "erdos142-mrst-all-prime",
+      "url": "https://github.com/0thernes/erdos142-mrst-all-prime",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "erdos142-torus-reducibility-v3",
+      "url": "https://github.com/0thernes/erdos142-torus-reducibility-v3",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "v100",
+      "url": "atlas-v100.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v100",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v100.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v101",
+      "url": "atlas-v101.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v101",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v101.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v102",
+      "url": "atlas-v102.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v102",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v102.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v103",
+      "url": "atlas-v103.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v103",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v103.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v104",
+      "url": "atlas-v104.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v104",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v104.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v105",
+      "url": "atlas-v105.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v105",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v105.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v106",
+      "url": "atlas-v106.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v106",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v106.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v108",
+      "url": "atlas-v108.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v108",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v108.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v109 (historical snapshot)",
+      "url": "atlas-v109.html",
+      "origins": [
+        "glossary-historical",
+        "historical-links",
+        "navigation"
+      ]
+    },
+    {
+      "label": "v57",
+      "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v57",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "v58",
+      "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v58",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "v59",
+      "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v59",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "v59 Atlas ↗",
+      "url": "atlas-v59.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "v60",
+      "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v60",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "v60 Atlas ↗",
+      "url": "atlas-v60.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "v61",
+      "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v61",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "v61 Atlas ↗",
+      "url": "atlas-v61.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "v62",
+      "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v62",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "v62 Atlas ↗",
+      "url": "atlas-v62.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "v63",
+      "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v63",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "v63 Atlas ↗",
+      "url": "atlas-v63.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "v64",
+      "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v64",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "v64 Atlas ↗",
+      "url": "atlas-v64.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "v65",
+      "url": "https://github.com/0thernes/erdos-142-battlespace-campaign-v65",
+      "origins": [
+        "glossary-historical"
+      ]
+    },
+    {
+      "label": "v65 Atlas ↗",
+      "url": "atlas-v65.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "v66 Atlas ↗",
+      "url": "atlas-v66.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "v67",
+      "url": "atlas-v67.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v67 Atlas + Dossier Hub ↗",
+      "url": "atlas-v67.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "v68",
+      "url": "atlas-v68.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v68 Atlas (0TH-077) ↗",
+      "url": "atlas-v68.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "v70",
+      "url": "atlas-v70.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v70 Atlas ↗",
+      "url": "atlas-v70.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "v71",
+      "url": "atlas-v71.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v71",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v71.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v71 Atlas (0TH-080) ↗",
+      "url": "atlas-v71.html",
+      "origins": [
+        "historical-links"
+      ]
+    },
+    {
+      "label": "v72",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v72.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v72 (S1–S5/M04)",
+      "url": "atlas-v72.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v74",
+      "url": "atlas-v74.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v74",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v74.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v75",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v75.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v75 (M03/M18 War-Room)",
+      "url": "atlas-v75.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v76",
+      "url": "atlas-v76.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v76",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v76.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v77",
+      "url": "atlas-v77.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v77",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v77.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v78",
+      "url": "atlas-v78.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v78",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v78.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v79",
+      "url": "atlas-v79.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v79",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v79.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v80",
+      "url": "atlas-v80.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v80",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v80.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v81",
+      "url": "atlas-v81.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v81",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v81.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v82",
+      "url": "atlas-v82.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v82",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v82.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v83",
+      "url": "atlas-v83.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v83",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v83.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v84",
+      "url": "atlas-v84.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v84",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v84.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v85",
+      "url": "atlas-v85.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v85",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v85.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v86",
+      "url": "atlas-v86.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v86",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v86.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v87",
+      "url": "atlas-v87.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v87",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v87.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v88",
+      "url": "atlas-v88.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v88",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v88.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v89",
+      "url": "atlas-v89.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v89",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v89.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v90",
+      "url": "atlas-v90.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v90",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v90.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v91",
+      "url": "atlas-v91.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v91",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v91.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v92",
+      "url": "atlas-v92.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v92",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v92.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v93",
+      "url": "atlas-v93.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v93",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v93.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v94",
+      "url": "atlas-v94.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v94",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v94.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v95",
+      "url": "atlas-v95.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v95",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v95.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v96",
+      "url": "atlas-v96.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v96",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v96.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v97",
+      "url": "atlas-v97.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v97",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v97.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v98",
+      "url": "atlas-v98.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v98",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v98.html",
+      "origins": [
+        "readme-links"
+      ]
+    },
+    {
+      "label": "v99",
+      "url": "atlas-v99.html",
+      "origins": [
+        "navigation"
+      ]
+    },
+    {
+      "label": "v99",
+      "url": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v99.html",
+      "origins": [
+        "readme-links"
+      ]
+    }
+  ],
+  "rawReferenceOccurrences": 398,
+  "sourceCommit": "e3ff458ec2a380bd22b05a53d685e05695268752"
+}
