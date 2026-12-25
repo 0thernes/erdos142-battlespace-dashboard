@@ -5455,6 +5455,1790 @@
       "occurrences": 1
     }
   ],
+  "destinationIndex": [
+    {
+      "destination": "https://0thernes.github.io/erdos-142-atlas/dossier.html",
+      "href": "https://0thernes.github.io/erdos-142-atlas/dossier.html",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        9
+      ],
+      "occurrences": 1
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos-142-atlas/white-paper/ERDOS_142_ATLAS.pdf",
+      "href": "https://0thernes.github.io/erdos-142-atlas/white-paper/ERDOS_142_ATLAS.pdf",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        8
+      ],
+      "occurrences": 1
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/",
+      "href": "https://0thernes.github.io/erdos142-battlespace-dashboard/",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        199
+      ],
+      "occurrences": 1
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v100.json",
+      "href": "../LEAN_THEOREM_GLOSSARY_v100.json",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v100.json",
+      "aliasIndices": [
+        46,
+        122
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v100.md",
+      "href": "../LEAN_THEOREM_GLOSSARY_v100.md",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v100.md",
+      "aliasIndices": [
+        144,
+        169
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v103.json",
+      "href": "../LEAN_THEOREM_GLOSSARY_v103.json",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v103.json",
+      "aliasIndices": [
+        47,
+        123
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v103.md",
+      "href": "../LEAN_THEOREM_GLOSSARY_v103.md",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v103.md",
+      "aliasIndices": [
+        145,
+        170
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v104.json",
+      "href": "../LEAN_THEOREM_GLOSSARY_v104.json",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v104.json",
+      "aliasIndices": [
+        48,
+        124
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v104.md",
+      "href": "../LEAN_THEOREM_GLOSSARY_v104.md",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v104.md",
+      "aliasIndices": [
+        146,
+        171
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v105.json",
+      "href": "../LEAN_THEOREM_GLOSSARY_v105.json",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v105.json",
+      "aliasIndices": [
+        49,
+        125
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v105.md",
+      "href": "../LEAN_THEOREM_GLOSSARY_v105.md",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v105.md",
+      "aliasIndices": [
+        147,
+        172
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v106.json",
+      "href": "../LEAN_THEOREM_GLOSSARY_v106.json",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v106.json",
+      "aliasIndices": [
+        50,
+        126
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v106.md",
+      "href": "../LEAN_THEOREM_GLOSSARY_v106.md",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v106.md",
+      "aliasIndices": [
+        148,
+        173
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v108.json",
+      "href": "../LEAN_THEOREM_GLOSSARY_v108.json",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v108.json",
+      "aliasIndices": [
+        51,
+        127
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v108.md",
+      "href": "../LEAN_THEOREM_GLOSSARY_v108.md",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v108.md",
+      "aliasIndices": [
+        149,
+        174
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v109.json",
+      "href": "../LEAN_THEOREM_GLOSSARY_v109.json",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v109.json",
+      "aliasIndices": [
+        52,
+        128
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v109.md",
+      "href": "../LEAN_THEOREM_GLOSSARY_v109.md",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v109.md",
+      "aliasIndices": [
+        150,
+        175
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v66.md",
+      "href": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v66.md",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v66.md",
+      "aliasIndices": [
+        176
+      ],
+      "occurrences": 1
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v67.json",
+      "href": "../LEAN_THEOREM_GLOSSARY_v67.json",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v67.json",
+      "aliasIndices": [
+        53
+      ],
+      "occurrences": 1
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v67.md",
+      "href": "../LEAN_THEOREM_GLOSSARY_v67.md",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v67.md",
+      "aliasIndices": [
+        151,
+        177
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v70.json",
+      "href": "../LEAN_THEOREM_GLOSSARY_v70.json",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v70.json",
+      "aliasIndices": [
+        54
+      ],
+      "occurrences": 1
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v70.md",
+      "href": "../LEAN_THEOREM_GLOSSARY_v70.md",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v70.md",
+      "aliasIndices": [
+        152,
+        178
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v71.json",
+      "href": "../LEAN_THEOREM_GLOSSARY_v71.json",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v71.json",
+      "aliasIndices": [
+        55
+      ],
+      "occurrences": 1
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v71.md",
+      "href": "../LEAN_THEOREM_GLOSSARY_v71.md",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v71.md",
+      "aliasIndices": [
+        153
+      ],
+      "occurrences": 1
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v72.json",
+      "href": "../LEAN_THEOREM_GLOSSARY_v72.json",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v72.json",
+      "aliasIndices": [
+        56
+      ],
+      "occurrences": 1
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v72.md",
+      "href": "../LEAN_THEOREM_GLOSSARY_v72.md",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v72.md",
+      "aliasIndices": [
+        154
+      ],
+      "occurrences": 1
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v75.json",
+      "href": "../LEAN_THEOREM_GLOSSARY_v75.json",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v75.json",
+      "aliasIndices": [
+        57
+      ],
+      "occurrences": 1
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v75.md",
+      "href": "../LEAN_THEOREM_GLOSSARY_v75.md",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v75.md",
+      "aliasIndices": [
+        155
+      ],
+      "occurrences": 1
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v77.json",
+      "href": "../LEAN_THEOREM_GLOSSARY_v77.json",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v77.json",
+      "aliasIndices": [
+        58,
+        129
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v77.md",
+      "href": "../LEAN_THEOREM_GLOSSARY_v77.md",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v77.md",
+      "aliasIndices": [
+        156,
+        179
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v83.json",
+      "href": "../LEAN_THEOREM_GLOSSARY_v83.json",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v83.json",
+      "aliasIndices": [
+        59,
+        130
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v83.md",
+      "href": "../LEAN_THEOREM_GLOSSARY_v83.md",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v83.md",
+      "aliasIndices": [
+        157
+      ],
+      "occurrences": 1
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v85.json",
+      "href": "../LEAN_THEOREM_GLOSSARY_v85.json",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v85.json",
+      "aliasIndices": [
+        60,
+        131
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v85.md",
+      "href": "../LEAN_THEOREM_GLOSSARY_v85.md",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v85.md",
+      "aliasIndices": [
+        158,
+        180
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v87.json",
+      "href": "../LEAN_THEOREM_GLOSSARY_v87.json",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v87.json",
+      "aliasIndices": [
+        61,
+        132
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v87.md",
+      "href": "../LEAN_THEOREM_GLOSSARY_v87.md",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v87.md",
+      "aliasIndices": [
+        159,
+        181
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v88.json",
+      "href": "../LEAN_THEOREM_GLOSSARY_v88.json",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v88.json",
+      "aliasIndices": [
+        62,
+        133
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v88.md",
+      "href": "../LEAN_THEOREM_GLOSSARY_v88.md",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v88.md",
+      "aliasIndices": [
+        160,
+        182
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v89.json",
+      "href": "../LEAN_THEOREM_GLOSSARY_v89.json",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v89.json",
+      "aliasIndices": [
+        63,
+        134
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v89.md",
+      "href": "../LEAN_THEOREM_GLOSSARY_v89.md",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v89.md",
+      "aliasIndices": [
+        161,
+        183
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v90.json",
+      "href": "../LEAN_THEOREM_GLOSSARY_v90.json",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v90.json",
+      "aliasIndices": [
+        64,
+        135
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v90.md",
+      "href": "../LEAN_THEOREM_GLOSSARY_v90.md",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v90.md",
+      "aliasIndices": [
+        162,
+        184
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v91.json",
+      "href": "../LEAN_THEOREM_GLOSSARY_v91.json",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v91.json",
+      "aliasIndices": [
+        65,
+        136
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v91.md",
+      "href": "../LEAN_THEOREM_GLOSSARY_v91.md",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v91.md",
+      "aliasIndices": [
+        163,
+        185
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v92.json",
+      "href": "../LEAN_THEOREM_GLOSSARY_v92.json",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v92.json",
+      "aliasIndices": [
+        66,
+        137
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v92.md",
+      "href": "../LEAN_THEOREM_GLOSSARY_v92.md",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v92.md",
+      "aliasIndices": [
+        164,
+        186
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v93.json",
+      "href": "../LEAN_THEOREM_GLOSSARY_v93.json",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v93.json",
+      "aliasIndices": [
+        67,
+        138
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v93.md",
+      "href": "../LEAN_THEOREM_GLOSSARY_v93.md",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v93.md",
+      "aliasIndices": [
+        165,
+        187
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v95.json",
+      "href": "../LEAN_THEOREM_GLOSSARY_v95.json",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v95.json",
+      "aliasIndices": [
+        68,
+        139
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v95.md",
+      "href": "../LEAN_THEOREM_GLOSSARY_v95.md",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v95.md",
+      "aliasIndices": [
+        166,
+        188
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v96.json",
+      "href": "../LEAN_THEOREM_GLOSSARY_v96.json",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v96.json",
+      "aliasIndices": [
+        69,
+        140
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v96.md",
+      "href": "../LEAN_THEOREM_GLOSSARY_v96.md",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v96.md",
+      "aliasIndices": [
+        167,
+        189
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v99.json",
+      "href": "../LEAN_THEOREM_GLOSSARY_v99.json",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v99.json",
+      "aliasIndices": [
+        70,
+        141
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/LEAN_THEOREM_GLOSSARY_v99.md",
+      "href": "../LEAN_THEOREM_GLOSSARY_v99.md",
+      "unlinkedRawUrl": null,
+      "assetFile": "LEAN_THEOREM_GLOSSARY_v99.md",
+      "aliasIndices": [
+        168,
+        190
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v100.html",
+      "href": "../atlas-v100.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v100.html",
+      "aliasIndices": [
+        72,
+        235,
+        299,
+        300
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v101.html",
+      "href": "../atlas-v101.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v101.html",
+      "aliasIndices": [
+        73,
+        236,
+        301,
+        302
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v102.html",
+      "href": "../atlas-v102.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v102.html",
+      "aliasIndices": [
+        74,
+        237,
+        303,
+        304
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v103.html",
+      "href": "../atlas-v103.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v103.html",
+      "aliasIndices": [
+        75,
+        238,
+        305,
+        306
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v104.html",
+      "href": "../atlas-v104.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v104.html",
+      "aliasIndices": [
+        76,
+        239,
+        307,
+        308
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v105.html",
+      "href": "../atlas-v105.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v105.html",
+      "aliasIndices": [
+        77,
+        240,
+        309,
+        310
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v106.html",
+      "href": "../atlas-v106.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v106.html",
+      "aliasIndices": [
+        78,
+        241,
+        311,
+        312
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v108.html",
+      "href": "../atlas-v108.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v108.html",
+      "aliasIndices": [
+        79,
+        242,
+        313,
+        314
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v109.html",
+      "href": "../atlas-v109.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v109.html",
+      "aliasIndices": [
+        315
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v56.html",
+      "href": "../atlas-v56.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v56.html",
+      "aliasIndices": [
+        243
+      ],
+      "occurrences": 1
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v59.html",
+      "href": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v59.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v59.html",
+      "aliasIndices": [
+        80,
+        319
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v60.html",
+      "href": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v60.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v60.html",
+      "aliasIndices": [
+        81,
+        321
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v61.html",
+      "href": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v61.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v61.html",
+      "aliasIndices": [
+        82,
+        323
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v62.html",
+      "href": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v62.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v62.html",
+      "aliasIndices": [
+        83,
+        325
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v63.html",
+      "href": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v63.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v63.html",
+      "aliasIndices": [
+        84,
+        327
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v64.html",
+      "href": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v64.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v64.html",
+      "aliasIndices": [
+        85,
+        329
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v65.html",
+      "href": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v65.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v65.html",
+      "aliasIndices": [
+        86,
+        331
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v66.html",
+      "href": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v66.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v66.html",
+      "aliasIndices": [
+        87,
+        332
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v67.html",
+      "href": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v67.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v67.html",
+      "aliasIndices": [
+        88,
+        244,
+        333,
+        334
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v68.html",
+      "href": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v68.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v68.html",
+      "aliasIndices": [
+        89,
+        245,
+        335,
+        336
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v70.html",
+      "href": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v70.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v70.html",
+      "aliasIndices": [
+        90,
+        246,
+        337,
+        338
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v71.html",
+      "href": "../atlas-v71.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v71.html",
+      "aliasIndices": [
+        247,
+        339,
+        340,
+        341
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v72.html",
+      "href": "../atlas-v72.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v72.html",
+      "aliasIndices": [
+        91,
+        248,
+        342,
+        343
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v74.html",
+      "href": "../atlas-v74.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v74.html",
+      "aliasIndices": [
+        92,
+        249,
+        344,
+        345
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v75.html",
+      "href": "../atlas-v75.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v75.html",
+      "aliasIndices": [
+        93,
+        250,
+        346,
+        347
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v76.html",
+      "href": "../atlas-v76.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v76.html",
+      "aliasIndices": [
+        94,
+        251,
+        348,
+        349
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v77.html",
+      "href": "../atlas-v77.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v77.html",
+      "aliasIndices": [
+        95,
+        252,
+        350,
+        351
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v78.html",
+      "href": "../atlas-v78.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v78.html",
+      "aliasIndices": [
+        96,
+        253,
+        352,
+        353
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v79.html",
+      "href": "../atlas-v79.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v79.html",
+      "aliasIndices": [
+        97,
+        254,
+        354,
+        355
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v80.html",
+      "href": "../atlas-v80.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v80.html",
+      "aliasIndices": [
+        98,
+        255,
+        356,
+        357
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v81.html",
+      "href": "../atlas-v81.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v81.html",
+      "aliasIndices": [
+        99,
+        256,
+        358,
+        359
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v82.html",
+      "href": "../atlas-v82.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v82.html",
+      "aliasIndices": [
+        100,
+        257,
+        360,
+        361
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v83.html",
+      "href": "../atlas-v83.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v83.html",
+      "aliasIndices": [
+        101,
+        258,
+        362,
+        363
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v84.html",
+      "href": "../atlas-v84.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v84.html",
+      "aliasIndices": [
+        102,
+        259,
+        364,
+        365
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v85.html",
+      "href": "../atlas-v85.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v85.html",
+      "aliasIndices": [
+        103,
+        260,
+        366,
+        367
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v86.html",
+      "href": "../atlas-v86.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v86.html",
+      "aliasIndices": [
+        104,
+        261,
+        368,
+        369
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v87.html",
+      "href": "../atlas-v87.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v87.html",
+      "aliasIndices": [
+        105,
+        262,
+        370,
+        371
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v88.html",
+      "href": "../atlas-v88.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v88.html",
+      "aliasIndices": [
+        106,
+        263,
+        372,
+        373
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v89.html",
+      "href": "../atlas-v89.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v89.html",
+      "aliasIndices": [
+        107,
+        264,
+        374,
+        375
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v90.html",
+      "href": "../atlas-v90.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v90.html",
+      "aliasIndices": [
+        108,
+        265,
+        376,
+        377
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v91.html",
+      "href": "../atlas-v91.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v91.html",
+      "aliasIndices": [
+        109,
+        266,
+        378,
+        379
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v92.html",
+      "href": "../atlas-v92.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v92.html",
+      "aliasIndices": [
+        110,
+        267,
+        380,
+        381
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v93.html",
+      "href": "../atlas-v93.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v93.html",
+      "aliasIndices": [
+        111,
+        268,
+        382,
+        383
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v94.html",
+      "href": "../atlas-v94.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v94.html",
+      "aliasIndices": [
+        112,
+        269,
+        384,
+        385
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v95.html",
+      "href": "../atlas-v95.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v95.html",
+      "aliasIndices": [
+        113,
+        270,
+        386,
+        387
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v96.html",
+      "href": "../atlas-v96.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v96.html",
+      "aliasIndices": [
+        114,
+        271,
+        388,
+        389
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v97.html",
+      "href": "../atlas-v97.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v97.html",
+      "aliasIndices": [
+        115,
+        272,
+        390,
+        391
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v98.html",
+      "href": "../atlas-v98.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v98.html",
+      "aliasIndices": [
+        116,
+        273,
+        392,
+        393
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/atlas-v99.html",
+      "href": "../atlas-v99.html",
+      "unlinkedRawUrl": null,
+      "assetFile": "atlas-v99.html",
+      "aliasIndices": [
+        117,
+        274,
+        394,
+        395
+      ],
+      "occurrences": 4
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/index.html#bounds",
+      "href": "../index.html#bounds",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        37
+      ],
+      "occurrences": 1
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/index.html#records",
+      "href": "../index.html#records",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        223
+      ],
+      "occurrences": 1
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/index.html#repositories",
+      "href": "../index.html#repositories",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        204
+      ],
+      "occurrences": 1
+    },
+    {
+      "destination": "https://0thernes.github.io/erdos142-battlespace-dashboard/index.html#topics",
+      "href": "../index.html#topics",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        2
+      ],
+      "occurrences": 1
+    },
+    {
+      "destination": "https://github.com/0thernes/0thernes-research-archive",
+      "href": "https://github.com/0thernes/0thernes-research-archive",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        205
+      ],
+      "occurrences": 1
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-all-order-gowers-nilpotent-extremals",
+      "href": "https://github.com/0thernes/erdos-142-all-order-gowers-nilpotent-extremals",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        5,
+        6,
+        275
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-atlas",
+      "href": "https://github.com/0thernes/erdos-142-atlas",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        7
+      ],
+      "occurrences": 1
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-battlespace-campaign-v57",
+      "href": "https://github.com/0thernes/erdos-142-battlespace-campaign-v57",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        10,
+        11,
+        316
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-battlespace-campaign-v58",
+      "href": "https://github.com/0thernes/erdos-142-battlespace-campaign-v58",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        12,
+        13,
+        317
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-battlespace-campaign-v59",
+      "href": "https://github.com/0thernes/erdos-142-battlespace-campaign-v59",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        14,
+        15,
+        318
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-battlespace-campaign-v60",
+      "href": "https://github.com/0thernes/erdos-142-battlespace-campaign-v60",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        16,
+        17,
+        320
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-battlespace-campaign-v61",
+      "href": "https://github.com/0thernes/erdos-142-battlespace-campaign-v61",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        18,
+        19,
+        322
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-battlespace-campaign-v62",
+      "href": "https://github.com/0thernes/erdos-142-battlespace-campaign-v62",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        20,
+        21,
+        324
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-battlespace-campaign-v63",
+      "href": "https://github.com/0thernes/erdos-142-battlespace-campaign-v63",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        22,
+        23,
+        326
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-battlespace-campaign-v64",
+      "href": "https://github.com/0thernes/erdos-142-battlespace-campaign-v64",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        24,
+        25,
+        328
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-battlespace-campaign-v65",
+      "href": "https://github.com/0thernes/erdos-142-battlespace-campaign-v65",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        26,
+        27,
+        330
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-battlespace-campaign-v67",
+      "href": "https://github.com/0thernes/erdos-142-battlespace-campaign-v67",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        28,
+        29,
+        276
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-bourgain1999-r3-z-containers-beck-sabatini-and-knapp-crowns",
+      "href": "https://github.com/0thernes/erdos-142-bourgain1999-r3-z-containers-beck-sabatini-and-knapp-crowns",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        227,
+        228
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-containers-beck-sabatini-supersat-and-entropic-u3",
+      "href": "https://github.com/0thernes/erdos-142-containers-beck-sabatini-supersat-and-entropic-u3",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        32,
+        71
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-coset-derangement-z6-and-allk-gvn",
+      "href": "https://github.com/0thernes/erdos-142-coset-derangement-z6-and-allk-gvn",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        33,
+        34,
+        277
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-dp1-behrend-sarkozy-crt-ag3-and-sa-duals",
+      "href": "https://github.com/0thernes/erdos-142-dp1-behrend-sarkozy-crt-ag3-and-sa-duals",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        233,
+        234
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-eleven-blindspots",
+      "href": "https://github.com/0thernes/erdos-142-eleven-blindspots",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        35,
+        36,
+        278
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-five-singularities-s1-s5",
+      "href": "https://github.com/0thernes/erdos-142-five-singularities-s1-s5",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        38,
+        39,
+        279
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-freiman3k4-vosper-nullstellensatz-and-ruzsa-modeling",
+      "href": "https://github.com/0thernes/erdos-142-freiman3k4-vosper-nullstellensatz-and-ruzsa-modeling",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        40,
+        41,
+        280
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-frontier-dossier",
+      "href": "https://github.com/0thernes/erdos-142-frontier-dossier",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        42,
+        43
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/12676fdaa02196ed9e50866c80d2e02defadaffa/docs/TRIPLE_CROWN_VERIFICATION_2026-12-24.md",
+      "href": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/12676fdaa02196ed9e50866c80d2e02defadaffa/docs/TRIPLE_CROWN_VERIFICATION_2026-12-24.md",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        203,
+        224
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-hadamard-atg-powers-gauss-z9-and-lovasz-cycles",
+      "href": "https://github.com/0thernes/erdos-142-hadamard-atg-powers-gauss-z9-and-lovasz-cycles",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        231,
+        232
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-iter136-audited-lean4",
+      "href": "https://github.com/0thernes/erdos-142-iter136-audited-lean4",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        0,
+        1,
+        281
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-karam-z4-exponential-and-extremals",
+      "href": "https://github.com/0thernes/erdos-142-karam-z4-exponential-and-extremals",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        118,
+        119,
+        282
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-kneser-eg-all-tier-frontier",
+      "href": "https://github.com/0thernes/erdos-142-kneser-eg-all-tier-frontier",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        120,
+        121,
+        283
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-linear-reverse-rank-tier8-frontier",
+      "href": "https://github.com/0thernes/erdos-142-linear-reverse-rank-tier8-frontier",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        142,
+        143,
+        284
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-m03-f5-r4-effective",
+      "href": "https://github.com/0thernes/erdos-142-m03-f5-r4-effective",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        213,
+        214,
+        285
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-m04-higher-order-frontier",
+      "href": "https://github.com/0thernes/erdos-142-m04-higher-order-frontier",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        215,
+        216,
+        286
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-metabarriers-u2r-vdw-flags-and-ramsey-multiplicity",
+      "href": "https://github.com/0thernes/erdos-142-metabarriers-u2r-vdw-flags-and-ramsey-multiplicity",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        193,
+        194
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-norm-varieties-schoen-bsg-and-qc5-obstructions",
+      "href": "https://github.com/0thernes/erdos-142-norm-varieties-schoen-bsg-and-qc5-obstructions",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        195,
+        196,
+        287
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-omnidomain-atg-nof-fink-dual-and-nonclassical-crowns",
+      "href": "https://github.com/0thernes/erdos-142-omnidomain-atg-nof-fink-dual-and-nonclassical-crowns",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        197,
+        198
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-ops10-to-21-campaign-v67",
+      "href": "https://github.com/0thernes/erdos-142-ops10-to-21-campaign-v67",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        200,
+        201,
+        288
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-pfr-bohr-skew-corners-and-paley-chains",
+      "href": "https://github.com/0thernes/erdos-142-pfr-bohr-skew-corners-and-paley-chains",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        30,
+        31
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-roth-shidong-heisenberg-tier8",
+      "href": "https://github.com/0thernes/erdos-142-roth-shidong-heisenberg-tier8",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        209,
+        210,
+        289
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-sanders-bogolyubov-bonami-mann-and-sidon-extremals",
+      "href": "https://github.com/0thernes/erdos-142-sanders-bogolyubov-bonami-mann-and-sidon-extremals",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        206,
+        290
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-sarkozy-peluse-hardy-rttv-crowns",
+      "href": "https://github.com/0thernes/erdos-142-sarkozy-peluse-hardy-rttv-crowns",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        44,
+        45,
+        291
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-seven-frontier-pillars",
+      "href": "https://github.com/0thernes/erdos-142-seven-frontier-pillars",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        207,
+        208,
+        292
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-singularities-s1-s5-wave4",
+      "href": "https://github.com/0thernes/erdos-142-singularities-s1-s5-wave4",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        225,
+        226,
+        293
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-superkovacs-ag3-pachpalincza-z6-and-krachun-lift",
+      "href": "https://github.com/0thernes/erdos-142-superkovacs-ag3-pachpalincza-z6-and-krachun-lift",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        229,
+        230
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-ten-frontiers-sweep",
+      "href": "https://github.com/0thernes/erdos-142-ten-frontiers-sweep",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        217,
+        218,
+        294
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-u3-alpha8-flag-psd-barrier-rosa-korsky",
+      "href": "https://github.com/0thernes/erdos-142-u3-alpha8-flag-psd-barrier-rosa-korsky",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        3,
+        4
+      ],
+      "occurrences": 2
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-unconditional-analytic-crowns",
+      "href": "https://github.com/0thernes/erdos-142-unconditional-analytic-crowns",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        221,
+        222,
+        295
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos-142-unexplored-frontiers",
+      "href": "https://github.com/0thernes/erdos-142-unexplored-frontiers",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        211,
+        212,
+        296
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos142-mrst-all-prime",
+      "href": "https://github.com/0thernes/erdos142-mrst-all-prime",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        191,
+        192,
+        297
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://github.com/0thernes/erdos142-torus-reducibility-v3",
+      "href": "https://github.com/0thernes/erdos142-torus-reducibility-v3",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        219,
+        220,
+        298
+      ],
+      "occurrences": 3
+    },
+    {
+      "destination": "https://www.erdosproblems.com/142",
+      "href": "https://www.erdosproblems.com/142",
+      "unlinkedRawUrl": null,
+      "assetFile": null,
+      "aliasIndices": [
+        202
+      ],
+      "occurrences": 1
+    }
+  ],
   "rawReferenceOccurrences": 398,
   "sourceCommit": "e3ff458ec2a380bd22b05a53d685e05695268752"
 }
