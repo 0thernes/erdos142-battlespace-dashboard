@@ -26,11 +26,11 @@
       "version": 115,
       "file": "atlas-v115.html",
       "kind": "atlas",
-      "bytes": 4447692,
-      "sha256": "6ba0492745372621144e7e61487b02ea16a3d768e737936bfcfd2b62b8176f5f",
-      "gitBlob": "68a43b3e43a3f89e16173ff0e5c08f63fad480a0",
-      "lastRevision": "b7083fcf23ba64d7a4a64310c436e24d278aa581",
-      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/b7083fcf23ba64d7a4a64310c436e24d278aa581/atlas-v115.html"
+      "bytes": 4447816,
+      "sha256": "f5727be14dcb9a3a110a5d24a8fae08a058fe977762ce0a0990d51719af3a8ca",
+      "gitBlob": "e5de603a395f9c38a9592521c60a6318db07c71d",
+      "lastRevision": "f70c2dbec4659f7401d114cfe5c6145a49797e8f",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/f70c2dbec4659f7401d114cfe5c6145a49797e8f/atlas-v115.html"
     },
     {
       "version": 114,
