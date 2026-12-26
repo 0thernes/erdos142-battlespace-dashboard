@@ -4,6 +4,10 @@ from html.parser import HTMLParser
 import argparse,hashlib,html,json,re,subprocess
 from collections import Counter
 from urllib.parse import urljoin,urlparse
+if __package__:
+    from . import glossary_audit
+else:
+    import glossary_audit
 D=Path(__file__).resolve().parent
 R=D.parent
 def git(*args):return subprocess.check_output(['git','-C',str(R),*args])
@@ -95,7 +99,13 @@ function render(reset=false){const x=q.value.trim().toLowerCase();let total=0,sh
 for(const g of groups){for(const [k,d] of [["prev",-1],["next",1]])document.getElementById(g.name+"-"+k).addEventListener("click",()=>{g.page+=d;render()});}q.addEventListener("input",()=>render(true));render();'''
     def controls(group):return '<div class="paging"><button type="button" id="'+group+'-prev">Previous</button> <button type="button" id="'+group+'-next">Next</button> <span id="'+group+'-result" role="status"></span></div>'
     page='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ISR archive database</title><style>'+css+'</style></head><body><main><nav><a href="../index.html">Observatory</a> · <a href="../atlas-suite/index.html">Current ISR evidence</a> · <a href="history.json">Machine-readable history</a></nav><h1>ISR edition history</h1><p>One searchable historical database inside the existing repository. All retained version files keep their original URLs. Dated standings and lexical counts below are not current certification.</p><label>Filter version, file, source, or historical link <input id="q" type="search"></label><p id="status" role="status"></p><section><h2>'+str(len(rows))+' historical assets</h2>'+controls('assets')+'<div class="scroll" tabindex="0" aria-label="Scrollable historical asset table"><table><thead><tr><th>Edition</th><th>Type</th><th>File</th><th>Bytes</th><th>SHA-256</th><th>Immutable source</th></tr></thead><tbody>'+tr+'</tbody></table></div></section><section id="historical-links"><h2>'+str(len(ls))+' additional destinations</h2><p>'+str(len(data['destinationIndex']))+' resolved reference destinations, of which '+str(len(by_asset))+' are already in the asset table above. '+str(len(unique))+' distinct original alias/URL pairs and '+str(len(links))+' original occurrences retained. Expand aliases for their source locations and counts; all original labels are in history.json.</p>'+controls('references')+'<ul>'+''.join(ls)+'</ul></section><section><h2>Verbatim historical context</h2><p>Original navigation, source notes and verification context remain accessible; these fragments are not reclassified as current claims.</p>'+raw+'</section></main><script>'+js+'</script></body></html>\n'
-    return {'history.json':json.dumps(data,ensure_ascii=False,indent=2).encode()+b"\n",'index.html':page.encode()}
+    corrections, counts = glossary_audit.outputs(rows)
+    marker = '<label>Filter version'
+    if page.count(marker) != 1:
+        raise ValueError("Missing archive search form")
+    page = page.replace(marker, corrections + marker)
+    return {'history.json':json.dumps(data,ensure_ascii=False,indent=2).encode()+b"\n",
+            'glossary-counts.json': counts, 'index.html':page.encode()}
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--check',action='store_true');a=ap.parse_args()
     outputs=render(sources(),entries())

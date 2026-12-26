@@ -176,6 +176,7 @@ if __name__ == "__main__":
     files = ['observations.json', 'inventory.json', 'topics.json', 'page.html.in', 'build.py', 'capture.py', 'catalogue.py', 'README.md', 'test_build.py', 'test_calc.cjs', 'CITATION.cff', 'LICENSE', 'audit_suite.py', 'check_sources.py', 'test_sources.py', '.github/workflows/verify.yml', '.nojekyll', '.gitattributes', '.gitignore']
     files += [entry["file"] for entry in json.loads(read("history/history.json"))["files"]]
     files += ["atlas-suite/README.md","atlas-suite/index.html","atlas-suite/SHA256SUMS"]
+    files += ["history/glossary_audit.py", "history/glossary-counts.json", "test_glossary.py"]
     files += ["history/README.md","history/history.json","history/index.html","history/legacy-navigation.json","history/build_history.py","history/test_history.py"]
     payload = {name:payload_bytes(name) for name in files}
     payload.update(outputs)
