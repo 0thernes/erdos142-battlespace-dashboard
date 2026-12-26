@@ -1,6 +1,6 @@
 {
   "started": "2026-12-23T06:51:17+00:00",
-  "captured": "2026-12-26T17:20:00Z",
+  "captured": "2026-12-26T18:25:00Z",
   "repositories": [
     {
       "name": "capset-4a-world-record-lean4",
@@ -841,6 +841,22 @@
         "publishedAt": "2026-12-21T02:31:59Z",
         "tagCommit": {
           "oid": "41d1c9194d3a68a6b521e645dd9264f0184e90d2"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-triple-crown-dflow-cube-and-obstruction-engine",
+      "branch": "main",
+      "commit": "c330d2595a41358d7e0f4e9e926188027bc6aa2a",
+      "date": "2026-12-26T18:09:46Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-26T18:10:08Z",
+        "tagCommit": {
+          "oid": "c330d2595a41358d7e0f4e9e926188027bc6aa2a"
         }
       }
     },

@@ -649,6 +649,19 @@
       "Checksums": 1
     }
   },
+  "erdos-142-triple-crown-dflow-cube-and-obstruction-engine": {
+    "commit": "c330d2595a41358d7e0f4e9e926188027bc6aa2a",
+    "files": 33,
+    "inventory": "56d0497db66e510615b529948da2d88192e5ba114fe89d08f4035a7ea171016f",
+    "groups": {
+      "Lean": 12,
+      "TeX": 1,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
   "erdos-142-unexplored-frontiers": {
     "commit": "35630914cc4ee41d7a2fd4200d58b18fe34a3d39",
     "files": 40,
