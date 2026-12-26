@@ -884,11 +884,11 @@
     }
   },
   "erdos142-m03-m04-explicit-upper-bounds": {
-    "commit": "5bb09d11c7ddc6caf0731ce1529f1a7e4aca1058",
-    "files": 21,
-    "inventory": "c1a9d4052768a598d4a7f34bfeacbb436d3794141de925758cccf78be36a5e16",
+    "commit": "8dd0439fbf7db64c43ba38af1af2305678694451",
+    "files": 24,
+    "inventory": "1de5b2ce2540813e231973352700afb037aa94c061775b315f8a76d66c76ca4e",
     "groups": {
-      "Lean": 6,
+      "Lean": 8,
       "TeX": 1,
       "PDF": 1,
       "Workflows": 1,

@@ -14,14 +14,14 @@
   {
     "id": "M03",
     "name": "Four-term upper bounds",
-    "scope": "Lean proves 29 r₄(N) ≤ 17N + 841 for every N and gives a 17-point witness at N = 29; companion 36 audited zero-Mathlib M03 modules (38,221 lines) and the fixed-field M03 v6 working paper (erdos-142-m03-shared-shift-draft) are published separately. Green–Tao (2017) leads over ℤ.",
-    "url": "https://github.com/0thernes/erdos142-m03-m04-explicit-upper-bounds/blob/657667884bb48c924db6e81d41972fb333bad642/lean/CertsM03M04.lean#L61-L74"
+    "scope": "Release v2.0.0 (222 zero-Mathlib Lean 4.36.0 theorems, 32 pinned statement tests, CI run 51943941677) proves 29 r₄(N) ≤ 17N + 841, the exact 4-AP Gowers U³ Generalized von Neumann bound and quantitative 4-AP-free large-U³ obstruction (|A|⁴ − N²|A|)⁸ ≤ 256 N²⁰ E₃(f_A) with exponential F₂^{2m} U²-vs-U³ separation, and the F₅ⁿ finite-field model r₄(F₅²) = 11 ⇒ r₄(F₅ⁿ) ≤ 11·5ⁿ⁻² (2,787-node kernel certificate). Green–Tao (2017) remains the asymptotic prose leader over ℤ.",
+    "url": "https://github.com/0thernes/erdos142-m03-m04-explicit-upper-bounds/blob/8dd0439fbf7db64c43ba38af1af2305678694451/lean/FiniteFieldF5.lean"
   },
   {
     "id": "M04",
     "name": "Explicit upper bounds for longer progressions",
-    "scope": "The block argument gives k² rₖ(N) ≤ (k² − k − 1)N + k⁴ for k ≥ 3. This controls the linear coefficient and leaves the asymptotic decay rate open.",
-    "url": "https://github.com/0thernes/erdos142-m03-m04-explicit-upper-bounds/blob/657667884bb48c924db6e81d41972fb333bad642/lean/KFreeUpperBounds.lean"
+    "scope": "Release v2.0.0 proves the two-scale interval bound rₖ(N) + ⌊N/k⌋ + ⌊N/k²⌋ ≤ N (yielding k rₖ(N) < (k−1)N for N ≥ k² and k² rₖ(N) ≤ (k²−k−1)N + 2k²−k−1 for all k ≥ 3), exact finite bases for k ∈ {5,6,8}, and the all-k ≥ 2 higher-order Gowers U^{k−1} Generalized von Neumann theorem (Λₖ)ˆ(2^{k−1}) ≤ N^{2^k−k} M^{(k−1)2^{k−1}} E_{k−1} in zero-Mathlib Lean 4.36.0. Leng–Sah–Sawhney (2024) remains the asymptotic prose leader.",
+    "url": "https://github.com/0thernes/erdos142-m03-m04-explicit-upper-bounds/blob/8dd0439fbf7db64c43ba38af1af2305678694451/lean/GowersHigherOrder.lean"
   },
   {
     "id": "M05",

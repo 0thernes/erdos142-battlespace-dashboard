@@ -1,6 +1,6 @@
 {
   "started": "2026-12-23T06:51:17+00:00",
-  "captured": "2026-12-23T08:05:23+00:00",
+  "captured": "2026-12-26T11:56:00Z",
   "repositories": [
     {
       "name": "capset-4a-world-record-lean4",
@@ -1168,16 +1168,16 @@
     {
       "name": "erdos142-m03-m04-explicit-upper-bounds",
       "branch": "main",
-      "commit": "5bb09d11c7ddc6caf0731ce1529f1a7e4aca1058",
-      "date": "2026-12-21T19:15:37Z",
+      "commit": "8dd0439fbf7db64c43ba38af1af2305678694451",
+      "date": "2026-12-26T11:53:53Z",
       "archived": false,
       "signature": null,
       "checks": "SUCCESS",
       "release": {
-        "tagName": "v1.0.0",
-        "publishedAt": "2026-12-18T08:35:13Z",
+        "tagName": "v2.0.0",
+        "publishedAt": "2026-12-26T11:55:32Z",
         "tagCommit": {
-          "oid": "657667884bb48c924db6e81d41972fb333bad642"
+          "oid": "8dd0439fbf7db64c43ba38af1af2305678694451"
         }
       }
     },
