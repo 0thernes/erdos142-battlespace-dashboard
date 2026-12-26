@@ -1,6 +1,6 @@
 {
   "started": "2026-12-23T06:51:17+00:00",
-  "captured": "2026-12-26T18:25:00Z",
+  "captured": "2026-12-26T20:15:00Z",
   "repositories": [
     {
       "name": "capset-4a-world-record-lean4",
@@ -41,6 +41,22 @@
       }
     },
     {
+      "name": "erdos-142-all-odd-shannon-sa3-dflow-and-m19-m21-crowns",
+      "branch": "main",
+      "commit": "e216c373db3f4e6182f4dcea5ae47fd6d4c19a4b",
+      "date": "2026-12-26T18:28:45Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-26T18:34:00Z",
+        "tagCommit": {
+          "oid": "e216c373db3f4e6182f4dcea5ae47fd6d4c19a4b"
+        }
+      }
+    },
+    {
       "name": "erdos-142-all-order-gowers-nilpotent-extremals",
       "branch": "main",
       "commit": "992ed610bdc942b7c2e06cc4fb84213482e84d8c",
@@ -69,6 +85,22 @@
         "publishedAt": "2026-12-15T16:00:07Z",
         "tagCommit": {
           "oid": "1967f52c5b1f5a5ad24dabb8bf87ed03e443a7d3"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-allpower-crt-r4-k4d5-c2z7-and-nonabelian-3ap",
+      "branch": "main",
+      "commit": "c839e6872d9fc9c38dbfaa03a0e0a37a9af25128",
+      "date": "2026-12-26T18:10:05Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-26T18:18:16Z",
+        "tagCommit": {
+          "oid": "c839e6872d9fc9c38dbfaa03a0e0a37a9af25128"
         }
       }
     },
@@ -120,6 +152,22 @@
         "publishedAt": "2026-12-15T15:59:21Z",
         "tagCommit": {
           "oid": "40245a946caf833a8db44f5215d552ca2c97790d"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-base9-cyclotomic-alltier-rankin-crowns",
+      "branch": "main",
+      "commit": "bde4db31f6a20b08964bae4d7d992367ae221398",
+      "date": "2026-12-26T12:20:35Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-26T12:20:53Z",
+        "tagCommit": {
+          "oid": "bde4db31f6a20b08964bae4d7d992367ae221398"
         }
       }
     },
@@ -430,6 +478,70 @@
       }
     },
     {
+      "name": "erdos-142-dflow-allk-shannon-allodd-4cbarriers-eg2755-tier11",
+      "branch": "main",
+      "commit": "fac65c4a43240135e71f3bfb00b802fa5bef9511",
+      "date": "2026-12-26T18:41:07Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-26T18:49:52Z",
+        "tagCommit": {
+          "oid": "fac65c4a43240135e71f3bfb00b802fa5bef9511"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-dflow-c07-bernstein-triple-crown-paley-and-160-inverse",
+      "branch": "main",
+      "commit": "28916aa308b267fa340a90325a7ee539ab144897",
+      "date": "2026-12-26T19:27:30Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.1",
+        "publishedAt": "2026-12-26T19:27:39Z",
+        "tagCommit": {
+          "oid": "28916aa308b267fa340a90325a7ee539ab144897"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-dflow-c07-m03mix-m04cubic-and-triple-crown-bridges",
+      "branch": "main",
+      "commit": "a8f532ec481a3bb2be540231871b2f493481b2ed",
+      "date": "2026-12-26T17:40:00Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-26T17:43:32Z",
+        "tagCommit": {
+          "oid": "a8f532ec481a3bb2be540231871b2f493481b2ed"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-dflow-chromatic-rainbow-capset-and-sarkozy-crowns",
+      "branch": "main",
+      "commit": "3821845f1de63db338a71aac6cb9fd55a69e7c7f",
+      "date": "2026-12-26T17:49:02Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-26T18:01:43Z",
+        "tagCommit": {
+          "oid": "3821845f1de63db338a71aac6cb9fd55a69e7c7f"
+        }
+      }
+    },
+    {
       "name": "erdos-142-dflow-duals-spectral-escape-zhi-flag-psd-and-rosa-crowns",
       "branch": "main",
       "commit": "0aced4d47dd028a9d9d7b501a33641f988d6aeee",
@@ -446,6 +558,22 @@
       }
     },
     {
+      "name": "erdos-142-dflow-leng-milicevic-green-peluse-and-4c-scope-gates",
+      "branch": "main",
+      "commit": "b805735b1d671bf4f92f287532acb5150b855352",
+      "date": "2026-12-26T12:21:23Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-26T12:21:41Z",
+        "tagCommit": {
+          "oid": "b805735b1d671bf4f92f287532acb5150b855352"
+        }
+      }
+    },
+    {
       "name": "erdos-142-direct-k4-signed-asymmetric-tower",
       "branch": "main",
       "commit": "f57c39e2b12a1384224270f0b474a860f554b988",
@@ -458,6 +586,22 @@
         "publishedAt": "2026-12-16T15:17:24Z",
         "tagCommit": {
           "oid": "43c44edf300d07d0b8b9856f6970a11a05b66903"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-e35-universal-bridge-lean4",
+      "branch": "main",
+      "commit": "a63e6f03eb29fd30ea8a127bf0e7f618cd6da77c",
+      "date": "2026-12-26T18:28:59Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-26T18:11:31Z",
+        "tagCommit": {
+          "oid": "83a988d1f30aba387a297d4903ff6d5fa3424623"
         }
       }
     },
@@ -676,6 +820,22 @@
       }
     },
     {
+      "name": "erdos-142-multiroot-cyclotomic-lifts",
+      "branch": "main",
+      "commit": "08d909d967156d08211d39782c27f2e7af9019aa",
+      "date": "2026-12-26T18:17:00Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-26T18:28:19Z",
+        "tagCommit": {
+          "oid": "08d909d967156d08211d39782c27f2e7af9019aa"
+        }
+      }
+    },
+    {
       "name": "erdos-142-next-100-frontiers-and-sharper-bounds",
       "branch": "main",
       "commit": "8b43ea88d505f0a8aa41bf2f6e41eff35f44511f",
@@ -730,6 +890,22 @@
       }
     },
     {
+      "name": "erdos-142-period6-cyclotomic-rankin-and-m01-apex",
+      "branch": "main",
+      "commit": "856c39baf0f6f85c26814a6022593ddd54cd4870",
+      "date": "2026-12-26T17:46:57Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-26T18:02:10Z",
+        "tagCommit": {
+          "oid": "856c39baf0f6f85c26814a6022593ddd54cd4870"
+        }
+      }
+    },
+    {
       "name": "erdos-142-planar-notch-obstruction",
       "branch": "main",
       "commit": "80bff34dc30e412029db988dc61d56583f53aa65",
@@ -758,6 +934,22 @@
         "publishedAt": "2026-12-23T06:42:24Z",
         "tagCommit": {
           "oid": "81ae74bbece99161bf899949c8552820649d8065"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-shannon-all-odd-cycles-and-shifted-expansion",
+      "branch": "main",
+      "commit": "2fb28eabe9a65a0f2567c2192ac345ab1ad4a0c0",
+      "date": "2026-12-26T17:25:59Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.2",
+        "publishedAt": "2026-12-26T17:26:12Z",
+        "tagCommit": {
+          "oid": "2fb28eabe9a65a0f2567c2192ac345ab1ad4a0c0"
         }
       }
     },
@@ -949,6 +1141,22 @@
         "publishedAt": "2026-12-16T14:29:36Z",
         "tagCommit": {
           "oid": "2a2db3578cc66c60c13be772386f04d5e957aa64"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-wave9-dflow-allk-spectral-crowns-and-f7-exact22",
+      "branch": "main",
+      "commit": "89d42dd3286c7b544ad1d005fe322118c384c1cc",
+      "date": "2026-12-26T12:23:33Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-26T12:24:47Z",
+        "tagCommit": {
+          "oid": "89d42dd3286c7b544ad1d005fe322118c384c1cc"
         }
       }
     },
@@ -1468,6 +1676,22 @@
         "publishedAt": "2026-12-18T08:20:51Z",
         "tagCommit": {
           "oid": "c91e61735aaf5adc8ef18faf9923168050e954a5"
+        }
+      }
+    },
+    {
+      "name": "erdos142-sarkozy-4b-window-automaton",
+      "branch": "main",
+      "commit": "01181be686e1d529fe65a704ed4c2142137bc0b7",
+      "date": "2026-12-26T17:47:30Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-26T17:48:56Z",
+        "tagCommit": {
+          "oid": "01181be686e1d529fe65a704ed4c2142137bc0b7"
         }
       }
     },

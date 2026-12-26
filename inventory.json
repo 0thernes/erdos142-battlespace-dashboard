@@ -25,6 +25,19 @@
       "Checksums": 2
     }
   },
+  "erdos-142-all-odd-shannon-sa3-dflow-and-m19-m21-crowns": {
+    "commit": "e216c373db3f4e6182f4dcea5ae47fd6d4c19a4b",
+    "files": 38,
+    "inventory": "357813812b6094b2d457a7870385dc4ec2d19b41596b24cee08ab1658cbb27ef",
+    "groups": {
+      "Lean": 12,
+      "TeX": 1,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
   "erdos-142-all-order-gowers-nilpotent-extremals": {
     "commit": "992ed610bdc942b7c2e06cc4fb84213482e84d8c",
     "files": 35,
@@ -47,6 +60,19 @@
       "TeX": 1,
       "PDF": 1,
       "Workflows": 2,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
+  "erdos-142-allpower-crt-r4-k4d5-c2z7-and-nonabelian-3ap": {
+    "commit": "c839e6872d9fc9c38dbfaa03a0e0a37a9af25128",
+    "files": 37,
+    "inventory": "617276288fc3cdc269aa23c0d9064ea661e486df552b68ed65bada5edda6a0f6",
+    "groups": {
+      "Lean": 11,
+      "TeX": 1,
+      "PDF": 1,
+      "Workflows": 1,
       "Citation": 1,
       "Checksums": 1
     }
@@ -88,6 +114,19 @@
       "Workflows": 25,
       "Citation": 1,
       "Checksums": 119
+    }
+  },
+  "erdos-142-base9-cyclotomic-alltier-rankin-crowns": {
+    "commit": "bde4db31f6a20b08964bae4d7d992367ae221398",
+    "files": 30,
+    "inventory": "c5d791095cc6e88b0dc6dc736d67dc1984cb4db9b68dc9657c36f7b3812b921c",
+    "groups": {
+      "Lean": 8,
+      "TeX": 1,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
     }
   },
   "erdos-142-battlespace-campaign-v57": {
@@ -324,6 +363,58 @@
       "Checksums": 1
     }
   },
+  "erdos-142-dflow-allk-shannon-allodd-4cbarriers-eg2755-tier11": {
+    "commit": "fac65c4a43240135e71f3bfb00b802fa5bef9511",
+    "files": 40,
+    "inventory": "491a8860c6bdf5d4e382f02c1b12309be48069c657b6c24cfd7fc7b2c1e9e9d2",
+    "groups": {
+      "Lean": 18,
+      "TeX": 1,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
+  "erdos-142-dflow-c07-bernstein-triple-crown-paley-and-160-inverse": {
+    "commit": "28916aa308b267fa340a90325a7ee539ab144897",
+    "files": 158,
+    "inventory": "302e8cc691d75765dbc6d1702021ef3aaef057deecc439dac467e42d4789896c",
+    "groups": {
+      "Lean": 138,
+      "TeX": 1,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
+  "erdos-142-dflow-c07-m03mix-m04cubic-and-triple-crown-bridges": {
+    "commit": "a8f532ec481a3bb2be540231871b2f493481b2ed",
+    "files": 38,
+    "inventory": "c5c1ef87ecf5d44128d997b9c1543a9f3370a09fe27e2fa71564ba99b275b8c7",
+    "groups": {
+      "Lean": 11,
+      "TeX": 1,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
+  "erdos-142-dflow-chromatic-rainbow-capset-and-sarkozy-crowns": {
+    "commit": "3821845f1de63db338a71aac6cb9fd55a69e7c7f",
+    "files": 31,
+    "inventory": "8cf6261bb08286a7d5f9c7d97f1a2d59ed05b1cf765d9c3517d5871cf0c222aa",
+    "groups": {
+      "Lean": 10,
+      "TeX": 1,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
   "erdos-142-dflow-duals-spectral-escape-zhi-flag-psd-and-rosa-crowns": {
     "commit": "0aced4d47dd028a9d9d7b501a33641f988d6aeee",
     "files": 35,
@@ -337,12 +428,38 @@
       "Checksums": 1
     }
   },
+  "erdos-142-dflow-leng-milicevic-green-peluse-and-4c-scope-gates": {
+    "commit": "b805735b1d671bf4f92f287532acb5150b855352",
+    "files": 35,
+    "inventory": "2cda56470dcca334b9837c3d16198d9313350c0e4d38a667939445d24377981d",
+    "groups": {
+      "Lean": 11,
+      "TeX": 1,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
   "erdos-142-direct-k4-signed-asymmetric-tower": {
     "commit": "f57c39e2b12a1384224270f0b474a860f554b988",
     "files": 45,
     "inventory": "eddf037899da393f4f4e42d4487dd81db0ebc02a455ee6e94f870e4797fc571c",
     "groups": {
       "Lean": 13,
+      "TeX": 1,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
+  "erdos-142-e35-universal-bridge-lean4": {
+    "commit": "a63e6f03eb29fd30ea8a127bf0e7f618cd6da77c",
+    "files": 46,
+    "inventory": "60121d9259f3721900f693a19e29ad9616c5cc3781997fb8483e103a0744efc4",
+    "groups": {
+      "Lean": 29,
       "TeX": 1,
       "PDF": 1,
       "Workflows": 1,
@@ -519,6 +636,19 @@
       "Checksums": 1
     }
   },
+  "erdos-142-multiroot-cyclotomic-lifts": {
+    "commit": "08d909d967156d08211d39782c27f2e7af9019aa",
+    "files": 28,
+    "inventory": "96bc66302e38438e7b27c96dfcbbeba7a74d8ba733856d8d1112797dc18b1ca9",
+    "groups": {
+      "Lean": 9,
+      "TeX": 1,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
   "erdos-142-next-100-frontiers-and-sharper-bounds": {
     "commit": "8b43ea88d505f0a8aa41bf2f6e41eff35f44511f",
     "files": 82,
@@ -558,6 +688,19 @@
       "Checksums": 1
     }
   },
+  "erdos-142-period6-cyclotomic-rankin-and-m01-apex": {
+    "commit": "856c39baf0f6f85c26814a6022593ddd54cd4870",
+    "files": 32,
+    "inventory": "f181bd3fdaa385a93fb2b949e35777a6b21dd36029a821a3903e420c076c44b0",
+    "groups": {
+      "Lean": 9,
+      "TeX": 1,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
   "erdos-142-planar-notch-obstruction": {
     "commit": "80bff34dc30e412029db988dc61d56583f53aa65",
     "files": 55,
@@ -577,6 +720,19 @@
     "inventory": "ebefe273bf070f670db4f087e911f7a25703215ffdf4055c22aa6fc26dc2ad2b",
     "groups": {
       "Lean": 13,
+      "TeX": 1,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
+  "erdos-142-shannon-all-odd-cycles-and-shifted-expansion": {
+    "commit": "2fb28eabe9a65a0f2567c2192ac345ab1ad4a0c0",
+    "files": 27,
+    "inventory": "d34d58d951eea29ed9530f2567391a770f89d28798b27634dc631f8a4521c680",
+    "groups": {
+      "Lean": 7,
       "TeX": 1,
       "PDF": 1,
       "Workflows": 1,
@@ -722,6 +878,19 @@
       "Lean": 15,
       "TeX": 1,
       "PDF": 2,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
+  "erdos-142-wave9-dflow-allk-spectral-crowns-and-f7-exact22": {
+    "commit": "89d42dd3286c7b544ad1d005fe322118c384c1cc",
+    "files": 35,
+    "inventory": "6fde81255e6bcc23df7c6a812f31e1fd4e745d8f5c1749169a6282c492182e85",
+    "groups": {
+      "Lean": 12,
+      "TeX": 1,
+      "PDF": 1,
       "Workflows": 1,
       "Citation": 1,
       "Checksums": 1
@@ -1111,6 +1280,19 @@
     "groups": {
       "Lean": 3,
       "TeX": 2,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
+  "erdos142-sarkozy-4b-window-automaton": {
+    "commit": "01181be686e1d529fe65a704ed4c2142137bc0b7",
+    "files": 34,
+    "inventory": "55e4701da0dfee6ade91d1a56454dbe2ca94009d8a5bb26b2edb8d58b1b61e9e",
+    "groups": {
+      "Lean": 8,
+      "TeX": 1,
       "PDF": 1,
       "Workflows": 1,
       "Citation": 1,

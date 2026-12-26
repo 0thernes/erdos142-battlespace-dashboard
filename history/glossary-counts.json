@@ -1,5 +1,30 @@
 [
   {
+    "edition": 117,
+    "source": "LEAN_THEOREM_GLOSSARY_v117.json",
+    "sha256": "88182abcbdbcb573627eb446534a1a2efec1afe1805a19dd60eceaef2d617908",
+    "files": 4120,
+    "lines": 2084564,
+    "theorems": 64598,
+    "lemmas": 993,
+    "total": 65591,
+    "repos": 136,
+    "zero_ml_repos": 126,
+    "zero_ml_decls": 31478,
+    "campaign_repos": 59,
+    "campaign_decls": 22560,
+    "mathlib_repos": 10,
+    "mathlib_decls": 34113,
+    "markdown": "LEAN_THEOREM_GLOSSARY_v117.md",
+    "markdown_sha256": "3dab088f5d0a6966de229f8852020ce3a24d7f348f3c88f8bbac38e2bdfb05cd",
+    "markdown_pair": [
+      64598,
+      993
+    ],
+    "entry_minus_pair": 0,
+    "numbered_table_rows": 136
+  },
+  {
     "edition": 116,
     "source": "LEAN_THEOREM_GLOSSARY_v116.json",
     "sha256": "d09e1d5f06160108f9192738724ee3768cff97d3747b1a979d9f3276ccfaf98a",
