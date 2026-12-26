@@ -324,6 +324,19 @@
       "Checksums": 1
     }
   },
+  "erdos-142-dflow-duals-spectral-escape-zhi-flag-psd-and-rosa-crowns": {
+    "commit": "0aced4d47dd028a9d9d7b501a33641f988d6aeee",
+    "files": 35,
+    "inventory": "043e3401a8cba2b83857ca8d50827370ede71607efd6813b1c5c17eaea9e00d5",
+    "groups": {
+      "Lean": 14,
+      "TeX": 1,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
   "erdos-142-direct-k4-signed-asymmetric-tower": {
     "commit": "f57c39e2b12a1384224270f0b474a860f554b988",
     "files": 45,
@@ -489,6 +502,19 @@
       "TeX": 2,
       "PDF": 2,
       "Workflows": 2,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
+  "erdos-142-multicutoff-coupled-skipping-roth": {
+    "commit": "3d9a2aa0382daf9b40a6071db9496a00bd5bd88e",
+    "files": 40,
+    "inventory": "823486e8a5b711c9873810cb8bc3969a80235174f59c5ef303b087fd5ca32121",
+    "groups": {
+      "Lean": 12,
+      "TeX": 1,
+      "PDF": 1,
+      "Workflows": 1,
       "Citation": 1,
       "Checksums": 1
     }

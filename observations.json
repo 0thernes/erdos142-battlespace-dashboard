@@ -1,6 +1,6 @@
 {
   "started": "2026-12-23T06:51:17+00:00",
-  "captured": "2026-12-26T12:30:00Z",
+  "captured": "2026-12-26T17:20:00Z",
   "repositories": [
     {
       "name": "capset-4a-world-record-lean4",
@@ -430,6 +430,22 @@
       }
     },
     {
+      "name": "erdos-142-dflow-duals-spectral-escape-zhi-flag-psd-and-rosa-crowns",
+      "branch": "main",
+      "commit": "0aced4d47dd028a9d9d7b501a33641f988d6aeee",
+      "date": "2026-12-26T12:15:12Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-26T12:15:12Z",
+        "tagCommit": {
+          "oid": "0aced4d47dd028a9d9d7b501a33641f988d6aeee"
+        }
+      }
+    },
+    {
       "name": "erdos-142-direct-k4-signed-asymmetric-tower",
       "branch": "main",
       "commit": "f57c39e2b12a1384224270f0b474a860f554b988",
@@ -640,6 +656,22 @@
         "publishedAt": "2026-12-21T02:21:56Z",
         "tagCommit": {
           "oid": "d819798e972da27e4a399e5797e2280ccd0a6e0d"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-multicutoff-coupled-skipping-roth",
+      "branch": "main",
+      "commit": "3d9a2aa0382daf9b40a6071db9496a00bd5bd88e",
+      "date": "2026-12-26T11:59:54Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-26T11:59:54Z",
+        "tagCommit": {
+          "oid": "3d9a2aa0382daf9b40a6071db9496a00bd5bd88e"
         }
       }
     },

@@ -3,6 +3,36 @@
   "scope": "Historical publication files and prior navigation references. Not current claims, not the private research archive, not a unique proof count.",
   "files": [
     {
+      "version": 115,
+      "file": "LEAN_THEOREM_GLOSSARY_v115.json",
+      "kind": "glossary",
+      "bytes": 2416482,
+      "sha256": "006eb08b6d92e13f58a947125db43bc2cc724c9faa17d4618c6cefff3950a33a",
+      "gitBlob": "2c72294ece96901dd1dbea8a1354cfc8495b49ab",
+      "lastRevision": "95eb249a727fdb92cb58b5368cf1b6ab4b22b6c4",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/95eb249a727fdb92cb58b5368cf1b6ab4b22b6c4/LEAN_THEOREM_GLOSSARY_v115.json"
+    },
+    {
+      "version": 115,
+      "file": "LEAN_THEOREM_GLOSSARY_v115.md",
+      "kind": "glossary",
+      "bytes": 22025,
+      "sha256": "964aab68cf8c6c71231ce4eb02100ca0d9c5478f81f8c29cc8fdf5f3ca0bd85d",
+      "gitBlob": "c4746decafb8cf68a9c2025cc6e11f89fdf7ace9",
+      "lastRevision": "95eb249a727fdb92cb58b5368cf1b6ab4b22b6c4",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/95eb249a727fdb92cb58b5368cf1b6ab4b22b6c4/LEAN_THEOREM_GLOSSARY_v115.md"
+    },
+    {
+      "version": 115,
+      "file": "atlas-v115.html",
+      "kind": "atlas",
+      "bytes": 4443762,
+      "sha256": "86693d2171e32556317b529feef8efb83ea9b59b4d038984fe5975b922b8cc08",
+      "gitBlob": "6823a1489d82f7fdb55411a86f0b8543974491b8",
+      "lastRevision": "95eb249a727fdb92cb58b5368cf1b6ab4b22b6c4",
+      "source": "https://github.com/0thernes/erdos142-battlespace-dashboard/blob/95eb249a727fdb92cb58b5368cf1b6ab4b22b6c4/atlas-v115.html"
+    },
+    {
       "version": 114,
       "file": "LEAN_THEOREM_GLOSSARY_v114.json",
       "kind": "glossary",
