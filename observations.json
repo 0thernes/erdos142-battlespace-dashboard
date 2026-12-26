@@ -1,6 +1,6 @@
 {
   "started": "2026-12-23T06:51:17+00:00",
-  "captured": "2026-12-26T11:56:00Z",
+  "captured": "2026-12-26T12:30:00Z",
   "repositories": [
     {
       "name": "capset-4a-world-record-lean4",
@@ -69,6 +69,22 @@
         "publishedAt": "2026-12-15T16:00:07Z",
         "tagCommit": {
           "oid": "1967f52c5b1f5a5ad24dabb8bf87ed03e443a7d3"
+        }
+      }
+    },
+    {
+      "name": "erdos-142-allpower-sarkozy-allprime-sanders-lasserre-u3-and-3dcorners",
+      "branch": "main",
+      "commit": "eed99874df7bd8b2c32b0cccf64f78bc02622c72",
+      "date": "2026-12-26T11:20:26Z",
+      "archived": false,
+      "signature": null,
+      "checks": "SUCCESS",
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-26T11:21:00Z",
+        "tagCommit": {
+          "oid": "eed99874df7bd8b2c32b0cccf64f78bc02622c72"
         }
       }
     },

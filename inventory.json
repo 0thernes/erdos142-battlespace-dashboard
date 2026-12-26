@@ -51,6 +51,19 @@
       "Checksums": 1
     }
   },
+  "erdos-142-allpower-sarkozy-allprime-sanders-lasserre-u3-and-3dcorners": {
+    "commit": "eed99874df7bd8b2c32b0cccf64f78bc02622c72",
+    "files": 45,
+    "inventory": "267f7ed191c30a3d6972d0e542930b36ab34354d0e22312fe114c8fa783d1699",
+    "groups": {
+      "Lean": 19,
+      "TeX": 1,
+      "PDF": 1,
+      "Workflows": 1,
+      "Citation": 1,
+      "Checksums": 1
+    }
+  },
   "erdos-142-arithmetic-tensor-geometry": {
     "commit": "adcba23a2cb17c0adfb5ecee9688940eb0738b39",
     "files": 41,
